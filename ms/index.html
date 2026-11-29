@@ -298,6 +298,11 @@ nav a:hover{color:var(--ink);text-decoration:none}
 
 /* ---------- books ---------- */
 .book-grid{display:grid;grid-template-columns:1fr;gap:0}
+/* ---------- apps: two-column grid ---------- */
+@media(min-width:641px){
+  #apps .book-grid{grid-template-columns:1fr 1fr;gap:0 44px}
+  #apps .book:nth-child(2){border-top:none;padding-top:26px}
+}
 .book{padding:40px 0 36px;border-top:1px solid var(--line-soft)}
 .book:first-child{border-top:none;padding-top:26px}
 .book .b-tag{font-size:11px;letter-spacing:.3em;color:var(--ink);font-weight:600;margin-bottom:10px}
@@ -499,7 +504,6 @@ html.jsa .rv.in{opacity:1;transform:none}
   <div class="wrap">
     <div class="kicker">Ahli Falsafah</div>
     <h1>もりー <span class="by">/ Molly</span></h1>
-    <div class="role">Ahli Falsafah</div>
     <div class="cta-row">
       <a class="btn btn-primary" href="#contact">Permohonan Jemputan &amp; Syarahan</a>
     </div>
@@ -591,10 +595,10 @@ html.jsa .rv.in{opacity:1;transform:none}
         <div class="l-name">TikTok</div>
         <div class="l-desc">Siaran langsung dari perjalanan</div>
       </a>
-      <a class="link-card" href="https://yuichiro-morimoto.github.io/world-alarm/" target="_blank" rel="noopener">
+      <a class="link-card" href="https://yuichiro-morimoto.github.io/asanone/" target="_blank" rel="noopener">
         <span class="l-arrow">→</span>
-        <div class="l-name">Aplikasi | Daybreak Atlas</div>
-        <div class="l-desc">Aplikasi penggera dengan rakaman bunyi pagi sebenar dari seluruh dunia yang berubah setiap kali (Daybreak Atlas)</div>
+        <div class="l-name">Aplikasi | Dawn Atlas</div>
+        <div class="l-desc">Aplikasi penggera dengan rakaman bunyi pagi sebenar dari seluruh dunia yang berubah setiap kali (Dawn Atlas)</div>
       </a>
       <a class="link-card" href="https://forms.gle/zE4YzwwzfKtPaZGYA" target="_blank" rel="noopener">
         <span class="l-arrow">→</span>
@@ -719,14 +723,14 @@ html.jsa .rv.in{opacity:1;transform:none}
       </div>
       <div class="book">
         <div class="b-tag">ALARM / RANTAU</div>
-        <a href="https://yuichiro-morimoto.github.io/world-alarm/" target="_blank" rel="noopener"><img class="app-icon" src="/app-world-alarm.png" alt="Daybreak Atlas"></a>
-        <h3>Daybreak Atlas</h3>
-        <p>Aplikasi penggera dengan rakaman bunyi pagi sebenar dari seluruh dunia yang berubah setiap kali (Daybreak Atlas)</p>
-        <a class="b-link" href="https://yuichiro-morimoto.github.io/world-alarm/" target="_blank" rel="noopener">Buka aplikasi →</a>
+        <a href="https://yuichiro-morimoto.github.io/asanone/" target="_blank" rel="noopener"><img class="app-icon" src="/app-asanone.png" alt="Dawn Atlas (Asanone)"></a>
+        <h3>Dawn Atlas (Asanone)</h3>
+        <p>Penggera dengan rakaman bunyi pagi sebenar dari seluruh dunia yang berubah setiap kali. Semua bunyi dirakam sendiri oleh Molly semasa perjalanannya — bangun dengan sembilan pagi, dari Ho Chi Minh, Bali dan Phnom Penh hingga Ubud.</p>
+        <a class="b-link" href="https://yuichiro-morimoto.github.io/asanone/" target="_blank" rel="noopener">Buka aplikasi →</a>
       </div>
       <div class="book">
         <div class="b-tag">CHAT / HOBISAYA</div>
-        <a href="https://yuichiro-morimoto.github.io/hobisaya-ai/" target="_blank" rel="noopener"><img class="app-icon" src="/cat.png" alt="AI Molly"></a>
+        <a href="https://yuichiro-morimoto.github.io/hobisaya-ai/" target="_blank" rel="noopener"><img class="app-icon" src="/app-aimori.png" alt="AI Molly"></a>
         <h3>AI Molly</h3>
         <p>Sembang di mana kucing putih menjawab dengan cara melihat Hobisaya (bahasa Jepun)</p>
         <a class="b-link" href="https://yuichiro-morimoto.github.io/hobisaya-ai/" target="_blank" rel="noopener">Buka aplikasi →</a>
