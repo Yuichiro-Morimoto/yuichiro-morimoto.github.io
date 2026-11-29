@@ -238,8 +238,9 @@ nav a:hover{color:var(--ink);text-decoration:none}
 
 @media(max-width:900px){.profile-photo{width:140px;height:140px}}
 .hobisaya-head{display:flex;gap:28px;align-items:flex-start;justify-content:space-between}
-.hobisaya-cat{width:148px;height:148px;object-fit:cover;border-radius:20px;flex:none}
-@media(max-width:640px){.hobisaya-cat{width:104px;height:104px}}
+.hobisaya-head-text{flex:1;min-width:0}
+.hobisaya-cat{width:132px;height:132px;object-fit:cover;border-radius:20px;flex:none}
+@media(max-width:640px){.hobisaya-cat{width:96px;height:96px}}
 .btn{
   display:inline-block;padding:16px 38px;border-radius:0;font-weight:600;font-size:14px;letter-spacing:.14em;
   transition:background .2s ease,color .2s ease,box-shadow .2s ease;
@@ -490,6 +491,8 @@ html.jsa .rv.in{opacity:1;transform:none}
 
 .hero-intro{margin-top:28px;font-size:16.5px;line-height:1.9;color:var(--text);max-width:640px}
 .hobisaya-actions{display:flex;flex-wrap:wrap;gap:14px;margin:28px 0 4px}
+.hobisaya-actions .btn{border:1px solid var(--line-dark);background:#fff;color:var(--text);box-shadow:none;padding:14px 30px}
+.hobisaya-actions .btn:hover{border-color:var(--ink);color:var(--ink);background:rgba(1,161,221,.06);box-shadow:none}
 .b-meta{font-size:12.5px;color:var(--muted);letter-spacing:.03em}
 .yp-channels{margin-top:24px;font-size:14px;color:var(--muted)}
 details.law-fold>summary,details.ach-fold>summary{cursor:pointer;color:var(--ink);font-weight:600;font-size:14.5px;letter-spacing:.05em;padding:12px 0 4px;list-style:none}
@@ -703,7 +706,7 @@ details.law-fold[open]>summary::after,details.ach-fold[open]>summary::after{cont
     <p class="hero-intro">ខ្ញុំធ្វើ HOBISAYA ដែលជាផតខាស់សម្រាប់ចុះពីរង្វាស់របស់អ្នកដទៃ និង RANTAU ដែលជាដំណើរបង្ហាញពិភពលោកតាមសភាពពិតរបស់វា។</p>
     <div class="cta-row">
       <a class="btn btn-primary" href="#contact">ស្នើសុំការចូលរួម និងឡើងឆាក</a>
-      <a class="btn btn-ghost" href="#hobisaya">ស្តាប់</a>
+      <a class="btn btn-ghost" href="https://stand.fm/channels/687f93ed2d8270496ec18d41" target="_blank" rel="noopener">ស្តាប់</a>
       <a class="btn btn-ghost" href="#yobimizu">មើល</a>
       <a class="btn btn-ghost" href="#books">អាន</a>
     </div>
@@ -795,11 +798,6 @@ details.law-fold[open]>summary::after,details.ach-fold[open]>summary::after{cont
         <div class="l-name">TikTok</div>
         <div class="l-desc">ការផ្សាយផ្ទាល់ពីទីកន្លែងធ្វើដំណើរ</div>
       </a>
-      <a class="link-card" href="https://yuichiro-morimoto.github.io/asanone/" target="_blank" rel="noopener">
-        <span class="l-arrow">→</span>
-        <div class="l-name">កម្មវិធី｜ភ្ញាក់ជាមួយសំឡេងនៃពិភពលោក</div>
-        <div class="l-desc">កម្មវិធីម៉ោងរោទិ៍ដែលសំឡេងថតពិតនៃពេលព្រឹកពីជុំវិញពិភពលោកប្រែប្រួលរាល់ពេល (Dawn Atlas)</div>
-      </a>
       <a class="link-card" href="https://forms.gle/zE4YzwwzfKtPaZGYA" target="_blank" rel="noopener">
         <span class="l-arrow">→</span>
         <div class="l-name">ស្នើកន្លែងដែលចង់ឱ្យទៅ</div>
@@ -826,11 +824,10 @@ details.law-fold[open]>summary::after,details.ach-fold[open]>summary::after{cont
       <img class="hobisaya-cat" src="/cat-hero.png" alt="ឆ្មាពណ៌សរបស់ HOBISAYA">
     </div>
     <div class="hobisaya-actions">
-      <a class="btn btn-primary" href="https://stand.fm/channels/687f93ed2d8270496ec18d41" target="_blank" rel="noopener">ស្តាប់</a>
+      <a class="btn btn-ghost" href="https://stand.fm/channels/687f93ed2d8270496ec18d41" target="_blank" rel="noopener">ស្តាប់</a>
       <a class="btn btn-ghost" href="https://stand.fm/channels/687f93ed2d8270496ec18d41" target="_blank" rel="noopener">ផ្ញើសារ</a>
       <a class="btn btn-ghost" href="https://hobisaya.beehiiv.com/" target="_blank" rel="noopener">ចុះឈ្មោះ Letter</a>
     </div>
-        <p class="sec-lead">លំហូរនៃការបោះពុម្ពផ្សាយ៖ កំណត់ហេតុឆៅប្រចាំថ្ងៃនៅលើ stand.fm សេចក្តីសង្ខេបប្រចាំថ្ងៃនៅលើ YouTube សេចក្តីសង្ខេបប្រចាំសប្តាហ៍នៅក្នុងព្រឹត្តិបត្រ បណ្តុំទ្រឹស្តីនៅលើ Spotify អត្ថបទដែលរៀបចំឡើងវិញសម្រាប់អាននៅលើ note — ហើយនៅពេលប្រមូលបានគ្រប់គ្រាន់ ទ្រឹស្តីទាំងនោះនឹងក្លាយជាសៀវភៅ HOBISAYA។</p>
 <div class="distill-diagram" style="max-width:760px;margin:28px auto 8px;">
       <style>.distill-diagram a,.distill-diagram a:hover{text-decoration:none}.distill-diagram a:hover polygon{filter:brightness(1.08)}</style>
       <svg class="distill" viewBox="0 0 1080 740" width="100%" role="img" aria-label="Distillation diagram" style="display:block;height:auto;">
@@ -839,7 +836,7 @@ details.law-fold[open]>summary::after,details.ach-fold[open]>summary::after{cont
       <a href="https://www.youtube.com/playlist?list=PL0a3grFpJiXozPLUQfHsiFO2tWbHLJ1iO" target="_blank" rel="noopener"><polygon points="165,178 915,178 853,256 227,256" fill="#3FB4E9"/><text x="220" y="225" font-size="24" font-weight="700" fill="#ffffff">YouTube</text><text x="862" y="224" font-size="23" fill="#ffffff" text-anchor="end">សង្ខេបមួយថ្ងៃ</text></a>
       <a href="https://hobisaya.beehiiv.com/" target="_blank" rel="noopener"><polygon points="229,259 851,259 789,337 291,337" fill="#01A1DD"/><text x="284" y="306" font-size="24" font-weight="700" fill="#ffffff">ព្រឹត្តិបត្រ</text><text x="798" y="305" font-size="23" fill="#ffffff" text-anchor="end">សង្ខេបមួយសប្តាហ៍</text></a>
       <a href="https://open.spotify.com/show/2Oml261e22eWThP2hbKcse" target="_blank" rel="noopener"><polygon points="293,340 787,340 725,418 355,418" fill="#0178B8"/><text x="348" y="387" font-size="24" font-weight="700" fill="#ffffff">Spotify</text><text x="734" y="386" font-size="23" fill="#ffffff" text-anchor="end">សង្ខេបទ្រឹស្តី</text></a>
-      <a href="https://note.com/yuichiro_morimo" target="_blank" rel="noopener"><polygon points="357,421 723,421 660,500 420,500" fill="#0A3E96"/><text x="412" y="468" font-size="24" font-weight="700" fill="#ffffff">note</text><text x="670" y="467" font-size="23" fill="#ffffff" text-anchor="end">សង្ខេបទ្រឹស្តី</text></a>
+      <a href="https://note.com/yuichiro_morimo" target="_blank" rel="noopener"><polygon points="357,421 723,421 660,500 420,500" fill="#0A3E96"/><text x="412" y="468" font-size="24" font-weight="700" fill="#ffffff">note</text><text x="670" y="467" font-size="23" fill="#ffffff" text-anchor="end">ការអាន</text></a>
       
       <a href="https://www.amazon.com/dp/B0HS71WVY5" target="_blank" rel="noopener"><image href="../book-hobisaya.jpg" x="474" y="548" width="132" height="188"/><rect x="474" y="548" width="132" height="188" fill="none" stroke="#0F1596" stroke-width="2"/><text x="628" y="622" font-size="25" font-weight="700" fill="#0F1596">សៀវភៅ "HOBISAYA"</text><text x="628" y="652" font-size="21" fill="#222222">បណ្តុំទ្រឹស្តី</text></a>
       </svg></div>
@@ -1102,6 +1099,7 @@ details.law-fold[open]>summary::after,details.ach-fold[open]>summary::after{cont
 
       </div>
       <p class="fee-note">ការបង្រៀន និងការនិយាយជាសាធារណៈ៖ ចាប់ពី ¥50,000 ក្នុងមួយវគ្គ (អាស្រ័យលើខ្លឹមសារ និងរយៈពេល — សូមសាកសួរ)</p>
+      <p class="sample-video"><a class="btn btn-ghost" href="https://www.youtube.com/playlist?list=PLPQCtXNqXQgmcmhrh1J-ALXb5xVnrxiyw" target="_blank" rel="noopener">មើលខ្ញុំនិយាយ (វីដេអូសន្ទនា)</a></p>
       <div class="advisory">
         <h3>ការប្រឹក្សា ¥50,000</h3>
         <p>ខ្ញុំនឹងចូលរួមការប្រជុំរបស់ក្រុមហ៊ុនអ្នកដោយភ្នែករបស់អ្នកសង្កេត និងផ្តល់នូវទស្សនៈដែលជួយឲ្យមើលឃើញភាពលំអៀងនៅក្នុងរឿងដែលគេចាត់ទុកថា «ជាធម្មតា» ដែលពិបាកមើលឃើញពីខាងក្នុង។</p>
