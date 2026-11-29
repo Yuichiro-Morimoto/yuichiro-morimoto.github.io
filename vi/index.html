@@ -251,6 +251,7 @@ nav a:hover{color:var(--ink);text-decoration:none}
 .profile-grid{display:grid;grid-template-columns:1fr;gap:6px}
 .profile-photo{width:190px;height:190px;object-fit:cover;border-radius:20px;display:block;margin:0 0 26px}
 .book-cover{width:170px;height:auto;display:block;margin-bottom:18px}
+.app-icon{width:120px;height:120px;object-fit:cover;border-radius:26px;display:block;margin-bottom:18px}
 .yp-covers{display:flex;gap:20px;flex-wrap:wrap}
 .yp-cover{width:128px}
 .art-duo{display:grid;grid-template-columns:1fr 1fr;gap:14px;max-width:560px;margin-bottom:18px}.art-duo a{display:block;text-decoration:none;color:inherit}.art-duo img{width:100%;aspect-ratio:4/5;object-fit:cover;display:block}.art-duo span{display:block;margin-top:8px;font-size:13px;color:#6b7280}
@@ -310,6 +311,7 @@ nav a:hover{color:var(--ink);text-decoration:none}
 }
 .law-box .l-kicker{font-size:11px;letter-spacing:.42em;color:var(--ink);font-weight:600;margin-bottom:18px}
 .law-box h3{font-size:clamp(20px,4.2vw,26px);font-weight:700;letter-spacing:.12em;margin-bottom:20px}
+#hobisaya .law-box h3{font-size:clamp(17px,3.6vw,22px)}
 .law-box p{font-size:15px;color:var(--muted);max-width:560px;margin:0 auto;line-height:2.05}
 @media(max-width:560px){.law-box{padding:52px 20px}}
 
@@ -632,34 +634,37 @@ html.jsa .rv.in{opacity:1;transform:none}
       
       <a href="https://www.amazon.com/dp/B0HS71WVY5" target="_blank" rel="noopener"><image href="../book-hobisaya.jpg" x="474" y="548" width="132" height="188"/><rect x="474" y="548" width="132" height="188" fill="none" stroke="#0F1596" stroke-width="2"/><text x="628" y="622" font-size="25" font-weight="700" fill="#0F1596">Sách "HOBISAYA"</text><text x="628" y="652" font-size="21" fill="#222222">Tuyển tập lý thuyết</text></a>
       </svg></div>
-      <div class="link-grid">
-      <a class="link-card" href="https://stand.fm/channels/687f93ed2d8270496ec18d41/letter" target="_blank" rel="noopener">
-        <span class="l-arrow">→</span>
-        <div class="l-name">Thư｜stand.fm Letter</div>
-        <div class="l-desc">Gửi thư và câu hỏi cho podcast tại đây — luôn chào đón thư của bạn</div>
-      </a>
-
-      <a class="link-card" href="https://medium.com/@molly.hobisaya" target="_blank" rel="noopener">
-        <span class="l-arrow">→</span>
-        <div class="l-name">Medium</div>
-        <div class="l-desc">Bài luận tiếng Anh hằng tuần</div>
-      </a>
-      <a class="link-card" href="https://www.youtube.com/playlist?list=PL0a3grFpJiXozPLUQfHsiFO2tWbHLJ1iO" target="_blank" rel="noopener">
-        <span class="l-arrow">→</span>
-        <div class="l-name">YouTube</div>
-        <div class="l-desc">Kênh chính cho podcast và du lịch</div>
-      </a>
-      <a class="link-card" href="https://yuichiro-morimoto.github.io/hobisaya-ai/" target="_blank" rel="noopener">
-        <span class="l-arrow">→</span>
-        <div class="l-name">AI Molly</div>
-        <div class="l-desc">Trò chuyện nơi chú mèo trắng trả lời bằng những cách nhìn của Hobisaya (tiếng Nhật)</div>
-      </a>
-      <a class="link-card" href="https://hobisaya.beehiiv.com/" target="_blank" rel="noopener">
-        <span class="l-arrow">→</span>
-        <div class="l-name">Bản tin | HOBISAYA Letter</div>
-        <div class="l-desc">Gợi ý sống rút ra từ một tuần HOBISAYA, gửi mỗi tuần một lần</div>
-      </a>
+      <section id="law">
+  <div class="wrap">
+    <div class="law-box">
+      <div class="l-kicker">MOLLY'S LAW</div>
+            <h3>Ưu điểm và nhược điểm chỉ là ảo tưởng</h3>
+      <p>Ưu điểm và nhược điểm không phải hai thứ tách biệt, mà là cùng một 'đặc điểm'. Khi nơi chốn, thời đại hay người nhìn thay đổi, điều bị gọi là nhược điểm có thể trở thành ưu điểm, và ngược lại.</p>
+      <h3 class="law-more">Có Hai Loại "Suy Nghĩ"</h3>
+      <p>"Suy nghĩ" có hai loại: "Suy nghĩ A" — trở nên mạnh hơn trong những quy tắc cố định, và "Suy nghĩ B" — chất vấn chính các quy tắc và tạo ra quy tắc mới. Gộp cả hai vào một từ "thông minh" khiến cuộc trò chuyện lệch hướng. Hãy tách chúng thành A và B trước, và độ phân giải của cuộc thảo luận sẽ tăng lên.</p>
+      <h3 class="law-more">Năng lực giao tiếp là Force</h3>
+      <p>Khả năng giao tiếp là một sức mạnh như "Force". Vì có thể dễ dàng điều khiển người khác, sức mạnh này đôi khi có thể trở thành mặt tối.</p>
+            <h3 class="law-more">Thế Giới Là "Trò Đóng Vai"</h3>
+      <p>"Giám đốc" hay "trưởng phòng" chỉ là những vai diễn mà người ta đảm nhận. Thế giới được xây trên một lớp đóng vai, nơi mỗi người diễn phần của mình. Khi đối diện với con người bình thường đằng sau vai diễn, nỗi sợ danh xưng sẽ tan biến.</p>
+      <h3 class="law-more">Không Có Khái Niệm "Giỏi"</h3>
+      <p>"Giỏi" không thể đo bằng một thước đo duy nhất. Khả năng ghi nhớ, khả năng ứng dụng, khả năng đọc tình huống — các năng lực tồn tại riêng biệt, và thước đo thay đổi thì đánh giá cũng thay đổi. Bản thân khái niệm "giỏi" chỉ là ảo tưởng.</p>
+      <h3 class="law-more">Hòa Bình Không Phải Sự Tĩnh Lặng, Mà Là Sự Cân Bằng</h3>
+      <p>Hòa bình không phải là sự tĩnh lặng của một thế giới đã dừng lại. Thế giới luôn chuyển động, và nếu dừng lại, nó sẽ kết thúc. Hòa bình là sự cân bằng của nhiều lực lượng đang chuyển động và kiềm chế lẫn nhau.</p>
+<h3 class="law-more">Có một nơi không phải A cũng chẳng phải B</h3>
+      <p>Thế giới thích chia mọi thứ thành "không phải A thì là B." Nhưng những phân chia như khối xã hội/khối tự nhiên chỉ là sự tiện lợi để vận hành xã hội, không phải bản chất.</p>
+      <h3 class="law-more">Thứ Ta Mang Theo Không Phải Ý Nghĩa, Mà Là Ảnh Hưởng</h3>
+      <p>Thứ con người thực sự mang theo không phải là "ý nghĩa cuộc sống", mà là "ảnh hưởng" ta gây ra cho những người xung quanh. Dù cố ý hay không, lời nói và hành động của ta vẫn lan sang người gần nhất, và 99% đời sống của ta được tái sản xuất ra thế giới. Câu hỏi không phải là "có ý nghĩa không?", mà là "ta đang truyền đi ảnh hưởng gì?".</p>
+      <h3 class="law-more">Có Bao Nhiêu Hạn Chót, Có Bấy Nhiêu Tác Phẩm</h3>
+      <p>Hạn chót là sức mạnh "kết thúc" một tác phẩm. Không có hạn chót, tác phẩm sẽ dừng lại dở dang. Có bao nhiêu hạn chót, có bấy nhiêu tác phẩm được hoàn thành và ra mắt.</p>
+      <h3 class="law-more">Lời Hay Chỉ Nói Được Khi Lòng Còn Dư Dả</h3>
+      <p>Lời hay tự nó không xấu. Chỉ là, nó chỉ có thể được nói ra khi trong lòng còn sự dư dả. Mang nó vào một hoàn cảnh không còn dư dả, dù đúng cũng trở nên lạc chỗ.</p>
+      <h3 class="law-more">Quy tắc giữ lại 20%</h3>
+      <p>"20% công việc không muốn làm" trong công việc không phải là thứ cần loại bỏ, mà là thứ ta tự chọn để cố ý giữ lại. Dù loại bỏ công việc mình ghét, một 20% mới lại trở thành "không thích". Chính vì vậy, quyền làm chủ nằm ở việc tự mình chọn 20% sẽ giữ lại.</p>
+      <h3 class="law-more">Ý nghĩa cuộc sống có bốn loại</h3>
+      <p>“Ý nghĩa cuộc sống” có thể được sắp xếp thành bốn góc phần tư, bằng cách kết hợp trục nguồn gốc (đã được định sẵn trước khi ta sinh ra / bắt đầu ấp ủ về sau) với trục đối tượng (đối với tôi với tư cách cá nhân / đối với tôi với tư cách thành viên của nhân loại). Những cuộc trò chuyện về ý nghĩa cuộc sống thường không khớp nhau vì mỗi người đang nói từ một góc phần tư khác nhau. Chỉ cần ý thức được mình đang nói từ góc phần tư nào, sự lệch pha trong thảo luận sẽ giảm đi rất nhiều.</p>
     </div>
+  </div>
+</section>
     <div class="support-box">
       <h3>Ủng hộ HOBISAYA</h3>
       <p>Sự ủng hộ này không phải để nhận lại điều gì, mà là sự ủng hộ dành cho chính hoạt động này. Podcast và video sẽ luôn miễn phí và mở cho tất cả mọi người. Để cảm ơn, thành viên cũng nhận được thông báo sớm về sách mới và được đọc trước bản thảo.Thành viên là những người tiếp tục cùng tôi giữ gìn các cách nhìn của Hobisaya.</p>
@@ -705,18 +710,21 @@ html.jsa .rv.in{opacity:1;transform:none}
     <div class="book-grid">
       <div class="book">
         <div class="b-tag">COFFEE</div>
+        <a href="https://yuichiro-morimoto.github.io/mamexmame/" target="_blank" rel="noopener"><img class="app-icon" src="/app-mamexmame.png" alt="MAME×MAME"></a>
         <h3>MAME×MAME</h3>
-        <p>Trình mô phỏng so sánh hương vị của 10 loại cà phê kinh điển như Blue Mountain và Kilimanjaro trên sáu trục vị: đắng, chua, ngọt, đậm đà, hương thơm và trong trẻo. Phối trộn hai loại theo tỉ lệ để dự đoán hương vị trên biểu đồ radar, hoặc vẽ vị mong muốn để nhận gợi ý phối trộn kèm món ăn phù hợp. (giao diện tiếng Nhật)</p>
+        <p>Một trình mô phỏng so sánh 13 loại hạt cà phê kinh điển trên sáu trục hương vị và dự đoán hương vị của hỗn hợp hai loại hạt trên biểu đồ radar. Vẽ hương vị bạn muốn, nó sẽ gợi ý hỗn hợp phù hợp.</p>
         <a class="b-link" href="https://yuichiro-morimoto.github.io/mamexmame/" target="_blank" rel="noopener">Mở ứng dụng →</a>
       </div>
       <div class="book">
         <div class="b-tag">ALARM / RANTAU</div>
+        <a href="https://yuichiro-morimoto.github.io/world-alarm/" target="_blank" rel="noopener"><img class="app-icon" src="/app-world-alarm.png" alt="Thức dậy cùng âm thanh thế giới"></a>
         <h3>Thức dậy cùng âm thanh thế giới</h3>
         <p>Ứng dụng báo thức với âm thanh buổi sáng ghi âm thực tế khắp thế giới, thay đổi mỗi lần (Daybreak Atlas)</p>
         <a class="b-link" href="https://yuichiro-morimoto.github.io/world-alarm/" target="_blank" rel="noopener">Mở ứng dụng →</a>
       </div>
       <div class="book">
         <div class="b-tag">CHAT / HOBISAYA</div>
+        <a href="https://yuichiro-morimoto.github.io/hobisaya-ai/" target="_blank" rel="noopener"><img class="app-icon" src="/cat.png" alt="AI Molly"></a>
         <h3>AI Molly</h3>
         <p>Trò chuyện nơi chú mèo trắng trả lời bằng những cách nhìn của Hobisaya (tiếng Nhật)</p>
         <a class="b-link" href="https://yuichiro-morimoto.github.io/hobisaya-ai/" target="_blank" rel="noopener">Mở ứng dụng →</a>
@@ -724,39 +732,22 @@ html.jsa .rv.in{opacity:1;transform:none}
     </div>
   </div>
 </section>
-
-<!-- ============ THEMES ============ -->
-<section id="law">
+<section id="art">
   <div class="wrap">
-    <div class="law-box">
-      <div class="l-kicker">MOLLY'S LAW</div>
-            <h3>Ưu điểm và nhược điểm chỉ là ảo tưởng</h3>
-      <p>Ưu điểm và nhược điểm không phải hai thứ tách biệt, mà là cùng một 'đặc điểm'. Khi nơi chốn, thời đại hay người nhìn thay đổi, điều bị gọi là nhược điểm có thể trở thành ưu điểm, và ngược lại.</p>
-      <h3 class="law-more">Có Hai Loại "Suy Nghĩ"</h3>
-      <p>"Suy nghĩ" có hai loại: "Suy nghĩ A" — trở nên mạnh hơn trong những quy tắc cố định, và "Suy nghĩ B" — chất vấn chính các quy tắc và tạo ra quy tắc mới. Gộp cả hai vào một từ "thông minh" khiến cuộc trò chuyện lệch hướng. Hãy tách chúng thành A và B trước, và độ phân giải của cuộc thảo luận sẽ tăng lên.</p>
-      <h3 class="law-more">Năng lực giao tiếp là Force</h3>
-      <p>Khả năng giao tiếp là một sức mạnh như "Force". Vì có thể dễ dàng điều khiển người khác, sức mạnh này đôi khi có thể trở thành mặt tối.</p>
-            <h3 class="law-more">Thế Giới Là "Trò Đóng Vai"</h3>
-      <p>"Giám đốc" hay "trưởng phòng" chỉ là những vai diễn mà người ta đảm nhận. Thế giới được xây trên một lớp đóng vai, nơi mỗi người diễn phần của mình. Khi đối diện với con người bình thường đằng sau vai diễn, nỗi sợ danh xưng sẽ tan biến.</p>
-      <h3 class="law-more">Không Có Khái Niệm "Giỏi"</h3>
-      <p>"Giỏi" không thể đo bằng một thước đo duy nhất. Khả năng ghi nhớ, khả năng ứng dụng, khả năng đọc tình huống — các năng lực tồn tại riêng biệt, và thước đo thay đổi thì đánh giá cũng thay đổi. Bản thân khái niệm "giỏi" chỉ là ảo tưởng.</p>
-      <h3 class="law-more">Hòa Bình Không Phải Sự Tĩnh Lặng, Mà Là Sự Cân Bằng</h3>
-      <p>Hòa bình không phải là sự tĩnh lặng của một thế giới đã dừng lại. Thế giới luôn chuyển động, và nếu dừng lại, nó sẽ kết thúc. Hòa bình là sự cân bằng của nhiều lực lượng đang chuyển động và kiềm chế lẫn nhau.</p>
-<h3 class="law-more">Có một nơi không phải A cũng chẳng phải B</h3>
-      <p>Thế giới thích chia mọi thứ thành "không phải A thì là B." Nhưng những phân chia như khối xã hội/khối tự nhiên chỉ là sự tiện lợi để vận hành xã hội, không phải bản chất.</p>
-      <h3 class="law-more">Thứ Ta Mang Theo Không Phải Ý Nghĩa, Mà Là Ảnh Hưởng</h3>
-      <p>Thứ con người thực sự mang theo không phải là "ý nghĩa cuộc sống", mà là "ảnh hưởng" ta gây ra cho những người xung quanh. Dù cố ý hay không, lời nói và hành động của ta vẫn lan sang người gần nhất, và 99% đời sống của ta được tái sản xuất ra thế giới. Câu hỏi không phải là "có ý nghĩa không?", mà là "ta đang truyền đi ảnh hưởng gì?".</p>
-      <h3 class="law-more">Có Bao Nhiêu Hạn Chót, Có Bấy Nhiêu Tác Phẩm</h3>
-      <p>Hạn chót là sức mạnh "kết thúc" một tác phẩm. Không có hạn chót, tác phẩm sẽ dừng lại dở dang. Có bao nhiêu hạn chót, có bấy nhiêu tác phẩm được hoàn thành và ra mắt.</p>
-      <h3 class="law-more">Lời Hay Chỉ Nói Được Khi Lòng Còn Dư Dả</h3>
-      <p>Lời hay tự nó không xấu. Chỉ là, nó chỉ có thể được nói ra khi trong lòng còn sự dư dả. Mang nó vào một hoàn cảnh không còn dư dả, dù đúng cũng trở nên lạc chỗ.</p>
-      <h3 class="law-more">Quy tắc giữ lại 20%</h3>
-      <p>"20% công việc không muốn làm" trong công việc không phải là thứ cần loại bỏ, mà là thứ ta tự chọn để cố ý giữ lại. Dù loại bỏ công việc mình ghét, một 20% mới lại trở thành "không thích". Chính vì vậy, quyền làm chủ nằm ở việc tự mình chọn 20% sẽ giữ lại.</p>
-      <h3 class="law-more">Ý nghĩa cuộc sống có bốn loại</h3>
-      <p>“Ý nghĩa cuộc sống” có thể được sắp xếp thành bốn góc phần tư, bằng cách kết hợp trục nguồn gốc (đã được định sẵn trước khi ta sinh ra / bắt đầu ấp ủ về sau) với trục đối tượng (đối với tôi với tư cách cá nhân / đối với tôi với tư cách thành viên của nhân loại). Những cuộc trò chuyện về ý nghĩa cuộc sống thường không khớp nhau vì mỗi người đang nói từ một góc phần tư khác nhau. Chỉ cần ý thức được mình đang nói từ góc phần tư nào, sự lệch pha trong thảo luận sẽ giảm đi rất nhiều.</p>
+    <div class="book-grid">
+      <div class="book">
+        <div class="b-tag">ART</div>
+        <div class="art-duo"><a href="https://morimotoyuic.base.shop/items/129743794" target="_blank" rel="noopener"><img src="/water1.jpg" alt="Water 1"><span>Water 1</span></a><a href="https://morimotoyuic.base.shop/items/67289621" target="_blank" rel="noopener"><img src="/nisshoku.jpg" alt="NISSHOKU"><span>NISSHOKU</span></a></div>
+        <h3>Tác phẩm nghệ thuật</h3>
+        <p>Tranh và các tác phẩm vật thể được bán trên BASE.</p>
+        <a class="b-link" href="https://morimotoyuic.base.shop/categories/7099223" target="_blank" rel="noopener">Xem trên BASE →</a>
+      </div>
     </div>
   </div>
 </section>
+
+<!-- ============ THEMES ============ -->
+
 
 <!-- ============ BOOKS ============ -->
 <!-- ============ ART ============ -->
@@ -796,13 +787,7 @@ html.jsa .rv.in{opacity:1;transform:none}
           <p>Bài phỏng vấn người đoạt giải Grand Prix trên tạp chí nguyệt san “Senden Kaigi” (tạp chí thương mại quảng cáo của Nhật Bản) — “Để mười năm sau có thể nói rằng đó là bước ngoặt của cuộc đời” — được đăng lại trên web (AdverTimes / Senden Kaigi online). <a href="https://www.advertimes.com/20230428/article418132/" target="_blank" rel="noopener">Bài phỏng vấn trên AdverTimes</a></p>
         </div>
       </li>
-      <li class="ach">
-        <div class="year">2023</div>
-        <div class="body">
-          <h3>Đoạt giải Grand Prix tại "Giải thưởng Senden Kaigi" lần thứ 60 (giải thưởng quảng cáo của Nhật Bản)</h3>
-          <p>Đoạt giải Grand Prix ngay lần đầu tham dự. Tác phẩm dự thi cho đề bài của Miura Kogyo: ""Sao nước nóng không chảy ra vậy" "Sao anh nghĩ là nước nóng sẽ chảy ra chứ"". Bài phỏng vấn người đoạt giải Grand Prix được đăng trên tạp chí nguyệt san "Senden Kaigi" số tháng 6 năm 2023. <a href="https://www.advertimes.com/20230428/article418132/" target="_blank" rel="noopener">Bài phỏng vấn trên AdverTimes</a></p>
-        </div>
-      </li>
+      
       <li class="ach">
         <div class="year">2023</div>
         <div class="body">
@@ -838,13 +823,7 @@ html.jsa .rv.in{opacity:1;transform:none}
           <p>Do Aoyama Design Forum tổ chức, với chủ đề "Portable Space". Đèn gấp và ghế khăn choàng (làm bằng nhựa vinyl mềm, ý tưởng từ origami) đã đoạt giải và được giới thiệu trên The Japan Times (ngày 28 tháng 4 năm 2019). <a href="https://www.japantimes.co.jp/life/2019/04/28/style/design-winners-favorites/" target="_blank" rel="noopener">Bài viết trên The Japan Times</a></p>
         </div>
       </li>
-      <li class="ach">
-        <div class="year">2019</div>
-        <div class="body">
-          <h3>Trưng bày tại “Greenhouse”, Stockholm Furniture & Light Fair</h3>
-          <p>Trưng bày tác phẩm đèn “Jellyfish light” tại “Greenhouse”, khu vực dành cho nhà thiết kế trẻ của Stockholm Furniture &amp; Light Fair (tháng 2 năm 2019), hội chợ nội thất và chiếu sáng tại Stockholm, Thụy Điển.<a href="https://www.musabi.ac.jp/topics/20181127_03_01/" target="_blank" rel="noopener">Trang tin của Musashino Art University (bằng tiếng Nhật)</a></p>
-        </div>
-      </li>
+      
       <li class="ach">
         <div class="year">2017</div>
         <div class="body">
@@ -855,19 +834,7 @@ html.jsa .rv.in{opacity:1;transform:none}
     </ul>
   </div>
 </section>
-<section id="art">
-  <div class="wrap">
-    <div class="book-grid">
-      <div class="book">
-        <div class="b-tag">ART</div>
-        <div class="art-duo"><a href="https://morimotoyuic.base.shop/items/129743794" target="_blank" rel="noopener"><img src="/water1.jpg" alt="Water 1"><span>Water 1</span></a><a href="https://morimotoyuic.base.shop/items/67289621" target="_blank" rel="noopener"><img src="/nisshoku.jpg" alt="NISSHOKU"><span>NISSHOKU</span></a></div>
-        <h3>Tác phẩm nghệ thuật</h3>
-        <p>Tranh và các tác phẩm vật thể được bán trên BASE.</p>
-        <a class="b-link" href="https://morimotoyuic.base.shop/categories/7099223" target="_blank" rel="noopener">Xem trên BASE →</a>
-      </div>
-    </div>
-  </div>
-</section>
+
 
 <!-- ============ CONTACT ============ -->
 <section id="contact">
