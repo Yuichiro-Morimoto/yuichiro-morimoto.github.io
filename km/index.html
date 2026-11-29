@@ -251,6 +251,7 @@ nav a:hover{color:var(--ink);text-decoration:none}
 .profile-grid{display:grid;grid-template-columns:1fr;gap:6px}
 .profile-photo{width:190px;height:190px;object-fit:cover;border-radius:20px;display:block;margin:0 0 26px}
 .book-cover{width:170px;height:auto;display:block;margin-bottom:18px}
+.app-icon{width:120px;height:120px;object-fit:cover;border-radius:26px;display:block;margin-bottom:18px}
 .yp-covers{display:flex;gap:20px;flex-wrap:wrap}
 .yp-cover{width:128px}
 .art-duo{display:grid;grid-template-columns:1fr 1fr;gap:14px;max-width:560px;margin-bottom:18px}.art-duo a{display:block;text-decoration:none;color:inherit}.art-duo img{width:100%;aspect-ratio:4/5;object-fit:cover;display:block}.art-duo span{display:block;margin-top:8px;font-size:13px;color:#6b7280}
@@ -310,6 +311,7 @@ nav a:hover{color:var(--ink);text-decoration:none}
 }
 .law-box .l-kicker{font-size:11px;letter-spacing:.42em;color:var(--ink);font-weight:600;margin-bottom:18px}
 .law-box h3{font-size:clamp(20px,4.2vw,26px);font-weight:700;letter-spacing:.12em;margin-bottom:20px}
+#hobisaya .law-box h3{font-size:clamp(17px,3.6vw,22px)}
 .law-box p{font-size:15px;color:var(--muted);max-width:560px;margin:0 auto;line-height:2.05}
 @media(max-width:560px){.law-box{padding:52px 20px}}
 
@@ -517,7 +519,7 @@ html.jsa .rv.in{opacity:1;transform:none}
     <h2 class="sec-title">ប្រវត្តិរូប</h2>
     <img class="profile-photo" src="/profile.jpg" alt="Molly ឈរនៅកន្លែងបុរាណ">
     <div class="profile-grid">
-      <p><span class="hl">Molly</span> ជាអ្នកទស្សនវិជ្ជា ហើយដំណើរការសកម្មភាពពីរគឺ «HOBISAYA» និង «RANTAU»។</p>
+      <p><span class="hl">Molly</span> ដំណើរការសកម្មភាពពីរគឺ «HOBISAYA» និង «RANTAU»។</p>
       <p>«HOBISAYA» គឺជាសកម្មភាពដែលចោទសួរអំពីតម្លៃដែលមានស្រាប់ ហើយតាមរយៈការបង្ហាញទស្សនៈខុសប្លែកលើរឿងរ៉ាវផ្សេងៗ ស្វែងរកវិធីគិតដើម្បីចុះពីមាត្រដ្ឋានរបស់អ្នកដទៃ និងរស់នៅតាមជម្រើសរបស់ខ្លួនឯង។</p>
       <p>«RANTAU» គឺជាសកម្មភាពដែលមានគោលបំណងក្លាយជាកត្តាជំរុញ ដោយធ្វើដំណើរទៅកាន់ទីកន្លែងនានាក្នុងពិភពលោក និងផ្សព្វផ្សាយជីវិត និងវប្បធម៌របស់ប្រជាជននៅទីនោះតាមសភាពពិត ដើម្បីបង្កភាពរង្គោះរង្គើដល់គំនិតថេររបស់អ្នកមើល។</p>
     </div>
@@ -632,34 +634,37 @@ html.jsa .rv.in{opacity:1;transform:none}
       
       <a href="https://www.amazon.com/dp/B0HS71WVY5" target="_blank" rel="noopener"><image href="../book-hobisaya.jpg" x="474" y="548" width="132" height="188"/><rect x="474" y="548" width="132" height="188" fill="none" stroke="#0F1596" stroke-width="2"/><text x="628" y="622" font-size="25" font-weight="700" fill="#0F1596">សៀវភៅ "HOBISAYA"</text><text x="628" y="652" font-size="21" fill="#222222">បណ្តុំទ្រឹស្តី</text></a>
       </svg></div>
-      <div class="link-grid">
-      <a class="link-card" href="https://stand.fm/channels/687f93ed2d8270496ec18d41/letter" target="_blank" rel="noopener">
-        <span class="l-arrow">→</span>
-        <div class="l-name">សំបុត្រ｜stand.fm Letter</div>
-        <div class="l-desc">ផ្ញើសំបុត្រ និងសំណួរសម្រាប់ផតខាស់នៅទីនេះ — រង់ចាំសំបុត្ររបស់អ្នកជានិច្ច</div>
-      </a>
-
-      <a class="link-card" href="https://medium.com/@molly.hobisaya" target="_blank" rel="noopener">
-        <span class="l-arrow">→</span>
-        <div class="l-name">Medium</div>
-        <div class="l-desc">អត្ថបទភាសាអង់គ្លេសរៀងរាល់សប្ដាហ៍</div>
-      </a>
-      <a class="link-card" href="https://www.youtube.com/playlist?list=PL0a3grFpJiXozPLUQfHsiFO2tWbHLJ1iO" target="_blank" rel="noopener">
-        <span class="l-arrow">→</span>
-        <div class="l-name">YouTube</div>
-        <div class="l-desc">ឆានែលចម្បងសម្រាប់ផតខាស់ និងការធ្វើដំណើរ</div>
-      </a>
-      <a class="link-card" href="https://yuichiro-morimoto.github.io/hobisaya-ai/" target="_blank" rel="noopener">
-        <span class="l-arrow">→</span>
-        <div class="l-name">AI Molly</div>
-        <div class="l-desc">ការជជែកដែលឆ្មាសឆ្លើយដោយវិធីមើលរបស់ Hobisaya (ភាសាជប៉ុន)</div>
-      </a>
-      <a class="link-card" href="https://hobisaya.beehiiv.com/" target="_blank" rel="noopener">
-        <span class="l-arrow">→</span>
-        <div class="l-name">ព្រឹត្តិបត្រ | HOBISAYA Letter</div>
-        <div class="l-desc">គន្លឹះជីវិតពីមួយសប្តាហ៍នៃ HOBISAYA ផ្ញើរៀងរាល់សប្តាហ៍</div>
-      </a>
+      <section id="law">
+  <div class="wrap">
+    <div class="law-box">
+      <div class="l-kicker">MOLLY'S LAW</div>
+            <h3>ចំណុចខ្លាំង និងចំណុចខ្សោយ គឺជាការបំភាន់</h3>
+      <p>ចំណុចខ្លាំង និងចំណុចខ្សោយ មិនមែនជារឿងពីរផ្សេងគ្នាទេ គឺជា 'លក្ខណៈ' តែមួយ។ នៅពេលទីកន្លែង សម័យកាល ឬអ្នកមើលផ្លាស់ប្តូរ អ្វីដែលហៅថាចំណុចខ្សោយ អាចក្លាយជាចំណុចខ្លាំង ហើយចំណុចខ្លាំងក៏អាចប្រែជាចំណុចខ្សោយវិញដែរ។</p>
+      <h3 class="law-more">"ការគិត" មានពីរប្រភេទ</h3>
+      <p>ការគិតមានពីរប្រភេទ៖ "ការគិត A" ដែលកាន់តែខ្លាំងនៅក្នុងច្បាប់ដែលបានកំណត់ និង "ការគិត B" ដែលសង្ស័យច្បាប់ខ្លួនឯង ហើយបង្កើតច្បាប់ថ្មី។ ការបញ្ចូលទាំងពីរទៅក្នុងពាក្យតែមួយថា "ឆ្លាត" ធ្វើឱ្យការសន្ទនាមិនត្រូវគ្នា។ សូមបំបែកវាជា A និង B ជាមុនសិន នោះគុណភាពនៃការពិភាក្សានឹងកើនឡើង។</p>
+      <h3 class="law-more">សមត្ថភាពទំនាក់ទំនងគឺជា Force</h3>
+      <p>ជំនាញទំនាក់ទំនងគឺជាកម្លាំងដូច "Force"។ ដោយសារវាអាចគ្រប់គ្រងអ្នកដទៃបានយ៉ាងងាយ កម្លាំងនេះអាចក្លាយជាផ្នែកងងឹតបាននៅពេលខ្លះ។</p>
+            <h3 class="law-more">ពិភពលោកគឺជា "ការលេងសម្តែង"</h3>
+      <p>"នាយក" និង "អ្នកគ្រប់គ្រង" គ្រាន់តែជាតួនាទីដែលមនុស្សទទួលយក។ ពិភពលោកត្រូវបានសាងសង់លើស្រទាប់នៃការលេងសម្តែង ដែលមនុស្សគ្រប់គ្នាសម្តែងចំណែករបស់ខ្លួន។ នៅពេលប្រឈមមុខនឹងមនុស្សធម្មតានៅពីក្រោយតួនាទី ការភ័យខ្លាចចំពោះឋានៈនឹងរលាយ។</p>
+      <h3 class="law-more">គ្មានគំនិតថា "ឆ្លាត" ទេ</h3>
+      <p>"ឆ្លាត" មិនអាចវាស់ដោយរង្វាស់តែមួយបានទេ។ កម្លាំងចងចាំ កម្លាំងអនុវត្ត កម្លាំងអានស្ថានភាព — សមត្ថភាពមានដាច់ដោយឡែក ហើយរង្វាស់เปลี่ยน ការវាយតម្លៃក៏เปลี่ยน។ គំនិតថា "ឆ្លាត" ខ្លួនវាគឺជាការបំភាន់។</p>
+      <h3 class="law-more">សន្តិភាពមិនមែនជាភាពស្ងប់ស្ងាត់ទេ តែជាតុល្យភាព</h3>
+      <p>សន្តិភាពមិនមែនជាភាពស្ងប់ស្ងាត់នៃពិភពលោកដែលឈប់នោះទេ។ ពិភពលោកเคลื่อนไหวជានិច្ច ហើយបើវាឈប់ វានឹងបញ្ចប់។ សន្តិភាពគឺជាតុល្យភាពនៃកម្លាំងជាច្រើនដែលកំពុងเคลื่อนไหว និងទប់គ្នាទៅវិញទៅមក។</p>
+<h3 class="law-more">មានកន្លែងដែលមិនមែន A ហើយក៏មិនមែន B</h3>
+      <p>ពិភពលោកចូលចិត្តបែងចែកអ្វីៗជា "បើមិនមែន A គឺ B"។ ប៉ុន្តែការបែងចែកដូចជា ផ្នែកសង្គម/ផ្នែកវិទ្យាសាស្ត្រ គ្រាន់តែជាភាពងាយស្រួលសម្រាប់ដំណើរការសង្គមប៉ុណ្ណោះ មិនមែនជាខ្លឹមសារពិតទេ។</p>
+      <h3 class="law-more">អ្វីដែលយើងផ្ទុកមិនមែនជាអត្ថន័យទេ គឺជាឥទ្ធិពល</h3>
+      <p>អ្វីដែលមនុស្សផ្ទុកពិតប្រាកដមិនមែនជា «អត្ថន័យនៃជីវិត» ទេ គឺជា «ឥទ្ធិពល» ដែលខ្លួនផ្តល់ទៅអ្នកនៅជុំវិញ។ ទោះមានចេតនាឬអត់ ពាក្យសម្តីនិងទង្វើរបស់យើងនៅតែចម្លងទៅអ្នកនៅជិតបំផុត ហើយ 99% នៃជីវិតរបស់យើងត្រូវបានផលិតឡើងវិញទៅក្នុងពិភពលោក។ សំណួរដែលត្រូវសួរមិនមែន «តើវាមានអត្ថន័យទេ?» ទេ គឺ «តើយើងកំពុងបញ្ជូនឥទ្ធិពលបែបណា?»។</p>
+      <h3 class="law-more">មានកាលកំណត់ប៉ុន្មាន មានស្នាដៃប៉ុននោះ</h3>
+      <p>កាលកំណត់គឺជាកម្លាំងដែល "បញ្ចប់" ស្នាដៃមួយ។ បើគ្មានកាលកំណត់ ស្នាដៃនឹងឈប់នៅពាក់កណ្ដាល។ មានកាលកំណត់ប៉ុន្មាន ក៏មានស្នាដៃដែលបានបញ្ចប់ និងចេញផ្សាយប៉ុននោះដែរ។</p>
+      <h3 class="law-more">ពាក្យល្អៗ និយាយបានតែពេលចិត្តមានលំហ</h3>
+      <p>ពាក្យល្អៗខ្លួនវាមិនមែនជារឿងអាក្រក់ទេ។ គ្រាន់តែវានិយាយបានតែនៅពេលចិត្តមានលំហប៉ុណ្ណោះ។ យកវាចូលទៅក្នុងស្ថានភាពដែលគ្មានលំហ ទោះត្រឹមត្រូវក៏ក្លាយជាមិនសមដែរ។</p>
+      <h3 class="law-more">ច្បាប់ទុក 20%</h3>
+      <p>«20% នៃការងារដែលមិនចង់ធ្វើ» មិនមែនជាអ្វីដែលត្រូវលុបបំបាត់ទេ ប៉ុន្តែជាអ្វីដែលយើងជ្រើសរើសដោយខ្លួនឯងដើម្បីទុកវាដោយចេតនា។ ទោះបីលុបការងារដែលស្អប់ចេញក៏ដោយ ក៏នឹងមាន 20% ថ្មីក្លាយជា «មិនចូលចិត្ត» ដដែល។ ដូច្នេះហើយ អំណាចគ្រប់គ្រងស្ថិតនៅត្រង់ការជ្រើសរើសដោយខ្លួនឯងនូវ 20% ដែលត្រូវទុកនោះឯង។</p>
+      <h3 class="law-more">អត្ថន័យនៃជីវិតមានបួនប្រភេទ</h3>
+      <p>«អត្ថន័យនៃជីវិត» អាចរៀបចំជាបួនចំណែក ដោយគុណអ័ក្សប្រភព (បានកំណត់មុនពេលយើងកើត / ចាប់ផ្តើមមាននៅពេលក្រោយ) ជាមួយអ័ក្សគោលដៅ (សម្រាប់ខ្ញុំជាឯកជន / សម្រាប់ខ្ញុំជាសមាជិកនៃមនុស្សជាតិ)។ ការពិភាក្សាអំពីអត្ថន័យនៃជីវិតមិនត្រូវគ្នា ព្រោះម្នាក់ៗនិយាយពីចំណែកខុសគ្នា។ គ្រាន់តែដឹងថាខ្លួនកំពុងនិយាយពីចំណែកណា ការខ្វែងគំនិតក្នុងការពិភាក្សានឹងថយចុះច្រើន។</p>
     </div>
+  </div>
+</section>
     <div class="support-box">
       <h3>គាំទ្រ HOBISAYA</h3>
       <p>ការគាំទ្រនេះ មិនមែនដើម្បីទទួលបានអ្វីตอบแทนវិញទេ ប៉ុន្តែជាការគាំទ្រដល់សកម្មភាពនេះផ្ទាល់។ ផតខាស និងវីដេអូនឹងនៅតែឥតគិតថ្លៃ និងបើកចំហជានិច្ច។ ជាការថ្លែងអំណរគុណ សមាជិកក៏ទទួលបានការជូនដំណឹងមុនអំពីសៀវភៅថ្មី និងការអានសេចក្តីព្រាងមុនផងដែរ។សមាជិកគឺជាមនុស្សដែលបន្តកាន់វិធីមើលរបស់ Hobisaya ជាមួយខ្ញុំ។</p>
@@ -705,18 +710,21 @@ html.jsa .rv.in{opacity:1;transform:none}
     <div class="book-grid">
       <div class="book">
         <div class="b-tag">COFFEE</div>
+        <a href="https://yuichiro-morimoto.github.io/mamexmame/" target="_blank" rel="noopener"><img class="app-icon" src="/app-mamexmame.png" alt="MAME×MAME"></a>
         <h3>MAME×MAME</h3>
-        <p>កម្មវិធីក្លែងធ្វើដែលប្រៀបធៀបរសជាតិកាហ្វេបុរាណ 10 ប្រភេទ ដូចជា Blue Mountain និង Kilimanjaro តាមអ័ក្សរសជាតិ 6 គឺ ល្វីង ជូរ ផ្អែម ខាប់ ក្លិន និងភាពស្អាត។ លាយគ្រាប់ពីរប្រភេទតាមសមាមាត្រ ដើម្បីទស្សន៍ទាយរសជាតិលើគំនូសរ៉ាដា ឬគូររសជាតិដែលចង់បាន ដើម្បីទទួលបានការណែនាំល្បាយ និងម្ហូបដែលសមគ្នា។ (ចំណុចប្រទាក់ជាភាសាជប៉ុន)</p>
+        <p>កម្មវិធីក្លែងធ្វើដែលប្រៀបធៀបគ្រាប់កាហ្វេបុរាណ 13 ប្រភេទលើអ័ក្សរសជាតិ 6 និងទស្សន៍ទាយរសជាតិនៃការលាយពីរប្រភេទនៅលើតារាងរ៉ាដា។ គូររសជាតិដែលអ្នកចង់បាន វានឹងណែនាំការលាយដែលសមស្រប។</p>
         <a class="b-link" href="https://yuichiro-morimoto.github.io/mamexmame/" target="_blank" rel="noopener">បើកកម្មវិធី →</a>
       </div>
       <div class="book">
         <div class="b-tag">ALARM / RANTAU</div>
+        <a href="https://yuichiro-morimoto.github.io/world-alarm/" target="_blank" rel="noopener"><img class="app-icon" src="/app-world-alarm.png" alt="ភ្ញាក់ជាមួយសំឡេងនៃពិភពលោក"></a>
         <h3>ភ្ញាក់ជាមួយសំឡេងនៃពិភពលោក</h3>
         <p>កម្មវិធីម៉ោងរោទិ៍ដែលសំឡេងថតពិតនៃពេលព្រឹកពីជុំវិញពិភពលោកប្រែប្រួលរាល់ពេល (Daybreak Atlas)</p>
         <a class="b-link" href="https://yuichiro-morimoto.github.io/world-alarm/" target="_blank" rel="noopener">បើកកម្មវិធី →</a>
       </div>
       <div class="book">
         <div class="b-tag">CHAT / HOBISAYA</div>
+        <a href="https://yuichiro-morimoto.github.io/hobisaya-ai/" target="_blank" rel="noopener"><img class="app-icon" src="/cat.png" alt="AI Molly"></a>
         <h3>AI Molly</h3>
         <p>ការជជែកដែលឆ្មាសឆ្លើយដោយវិធីមើលរបស់ Hobisaya (ភាសាជប៉ុន)</p>
         <a class="b-link" href="https://yuichiro-morimoto.github.io/hobisaya-ai/" target="_blank" rel="noopener">បើកកម្មវិធី →</a>
@@ -724,39 +732,22 @@ html.jsa .rv.in{opacity:1;transform:none}
     </div>
   </div>
 </section>
-
-<!-- ============ THEMES ============ -->
-<section id="law">
+<section id="art">
   <div class="wrap">
-    <div class="law-box">
-      <div class="l-kicker">MOLLY'S LAW</div>
-            <h3>ចំណុចខ្លាំង និងចំណុចខ្សោយ គឺជាការបំភាន់</h3>
-      <p>ចំណុចខ្លាំង និងចំណុចខ្សោយ មិនមែនជារឿងពីរផ្សេងគ្នាទេ គឺជា 'លក្ខណៈ' តែមួយ។ នៅពេលទីកន្លែង សម័យកាល ឬអ្នកមើលផ្លាស់ប្តូរ អ្វីដែលហៅថាចំណុចខ្សោយ អាចក្លាយជាចំណុចខ្លាំង ហើយចំណុចខ្លាំងក៏អាចប្រែជាចំណុចខ្សោយវិញដែរ។</p>
-      <h3 class="law-more">"ការគិត" មានពីរប្រភេទ</h3>
-      <p>ការគិតមានពីរប្រភេទ៖ "ការគិត A" ដែលកាន់តែខ្លាំងនៅក្នុងច្បាប់ដែលបានកំណត់ និង "ការគិត B" ដែលសង្ស័យច្បាប់ខ្លួនឯង ហើយបង្កើតច្បាប់ថ្មី។ ការបញ្ចូលទាំងពីរទៅក្នុងពាក្យតែមួយថា "ឆ្លាត" ធ្វើឱ្យការសន្ទនាមិនត្រូវគ្នា។ សូមបំបែកវាជា A និង B ជាមុនសិន នោះគុណភាពនៃការពិភាក្សានឹងកើនឡើង។</p>
-      <h3 class="law-more">សមត្ថភាពទំនាក់ទំនងគឺជា Force</h3>
-      <p>ជំនាញទំនាក់ទំនងគឺជាកម្លាំងដូច "Force"។ ដោយសារវាអាចគ្រប់គ្រងអ្នកដទៃបានយ៉ាងងាយ កម្លាំងនេះអាចក្លាយជាផ្នែកងងឹតបាននៅពេលខ្លះ។</p>
-            <h3 class="law-more">ពិភពលោកគឺជា "ការលេងសម្តែង"</h3>
-      <p>"នាយក" និង "អ្នកគ្រប់គ្រង" គ្រាន់តែជាតួនាទីដែលមនុស្សទទួលយក។ ពិភពលោកត្រូវបានសាងសង់លើស្រទាប់នៃការលេងសម្តែង ដែលមនុស្សគ្រប់គ្នាសម្តែងចំណែករបស់ខ្លួន។ នៅពេលប្រឈមមុខនឹងមនុស្សធម្មតានៅពីក្រោយតួនាទី ការភ័យខ្លាចចំពោះឋានៈនឹងរលាយ។</p>
-      <h3 class="law-more">គ្មានគំនិតថា "ឆ្លាត" ទេ</h3>
-      <p>"ឆ្លាត" មិនអាចវាស់ដោយរង្វាស់តែមួយបានទេ។ កម្លាំងចងចាំ កម្លាំងអនុវត្ត កម្លាំងអានស្ថានភាព — សមត្ថភាពមានដាច់ដោយឡែក ហើយរង្វាស់เปลี่ยน ការវាយតម្លៃក៏เปลี่ยน។ គំនិតថា "ឆ្លាត" ខ្លួនវាគឺជាការបំភាន់។</p>
-      <h3 class="law-more">សន្តិភាពមិនមែនជាភាពស្ងប់ស្ងាត់ទេ តែជាតុល្យភាព</h3>
-      <p>សន្តិភាពមិនមែនជាភាពស្ងប់ស្ងាត់នៃពិភពលោកដែលឈប់នោះទេ។ ពិភពលោកเคลื่อนไหวជានិច្ច ហើយបើវាឈប់ វានឹងបញ្ចប់។ សន្តិភាពគឺជាតុល្យភាពនៃកម្លាំងជាច្រើនដែលកំពុងเคลื่อนไหว និងទប់គ្នាទៅវិញទៅមក។</p>
-<h3 class="law-more">មានកន្លែងដែលមិនមែន A ហើយក៏មិនមែន B</h3>
-      <p>ពិភពលោកចូលចិត្តបែងចែកអ្វីៗជា "បើមិនមែន A គឺ B"។ ប៉ុន្តែការបែងចែកដូចជា ផ្នែកសង្គម/ផ្នែកវិទ្យាសាស្ត្រ គ្រាន់តែជាភាពងាយស្រួលសម្រាប់ដំណើរការសង្គមប៉ុណ្ណោះ មិនមែនជាខ្លឹមសារពិតទេ។</p>
-      <h3 class="law-more">អ្វីដែលយើងផ្ទុកមិនមែនជាអត្ថន័យទេ គឺជាឥទ្ធិពល</h3>
-      <p>អ្វីដែលមនុស្សផ្ទុកពិតប្រាកដមិនមែនជា «អត្ថន័យនៃជីវិត» ទេ គឺជា «ឥទ្ធិពល» ដែលខ្លួនផ្តល់ទៅអ្នកនៅជុំវិញ។ ទោះមានចេតនាឬអត់ ពាក្យសម្តីនិងទង្វើរបស់យើងនៅតែចម្លងទៅអ្នកនៅជិតបំផុត ហើយ 99% នៃជីវិតរបស់យើងត្រូវបានផលិតឡើងវិញទៅក្នុងពិភពលោក។ សំណួរដែលត្រូវសួរមិនមែន «តើវាមានអត្ថន័យទេ?» ទេ គឺ «តើយើងកំពុងបញ្ជូនឥទ្ធិពលបែបណា?»។</p>
-      <h3 class="law-more">មានកាលកំណត់ប៉ុន្មាន មានស្នាដៃប៉ុននោះ</h3>
-      <p>កាលកំណត់គឺជាកម្លាំងដែល "បញ្ចប់" ស្នាដៃមួយ។ បើគ្មានកាលកំណត់ ស្នាដៃនឹងឈប់នៅពាក់កណ្ដាល។ មានកាលកំណត់ប៉ុន្មាន ក៏មានស្នាដៃដែលបានបញ្ចប់ និងចេញផ្សាយប៉ុននោះដែរ។</p>
-      <h3 class="law-more">ពាក្យល្អៗ និយាយបានតែពេលចិត្តមានលំហ</h3>
-      <p>ពាក្យល្អៗខ្លួនវាមិនមែនជារឿងអាក្រក់ទេ។ គ្រាន់តែវានិយាយបានតែនៅពេលចិត្តមានលំហប៉ុណ្ណោះ។ យកវាចូលទៅក្នុងស្ថានភាពដែលគ្មានលំហ ទោះត្រឹមត្រូវក៏ក្លាយជាមិនសមដែរ។</p>
-      <h3 class="law-more">ច្បាប់ទុក 20%</h3>
-      <p>«20% នៃការងារដែលមិនចង់ធ្វើ» មិនមែនជាអ្វីដែលត្រូវលុបបំបាត់ទេ ប៉ុន្តែជាអ្វីដែលយើងជ្រើសរើសដោយខ្លួនឯងដើម្បីទុកវាដោយចេតនា។ ទោះបីលុបការងារដែលស្អប់ចេញក៏ដោយ ក៏នឹងមាន 20% ថ្មីក្លាយជា «មិនចូលចិត្ត» ដដែល។ ដូច្នេះហើយ អំណាចគ្រប់គ្រងស្ថិតនៅត្រង់ការជ្រើសរើសដោយខ្លួនឯងនូវ 20% ដែលត្រូវទុកនោះឯង។</p>
-      <h3 class="law-more">អត្ថន័យនៃជីវិតមានបួនប្រភេទ</h3>
-      <p>«អត្ថន័យនៃជីវិត» អាចរៀបចំជាបួនចំណែក ដោយគុណអ័ក្សប្រភព (បានកំណត់មុនពេលយើងកើត / ចាប់ផ្តើមមាននៅពេលក្រោយ) ជាមួយអ័ក្សគោលដៅ (សម្រាប់ខ្ញុំជាឯកជន / សម្រាប់ខ្ញុំជាសមាជិកនៃមនុស្សជាតិ)។ ការពិភាក្សាអំពីអត្ថន័យនៃជីវិតមិនត្រូវគ្នា ព្រោះម្នាក់ៗនិយាយពីចំណែកខុសគ្នា។ គ្រាន់តែដឹងថាខ្លួនកំពុងនិយាយពីចំណែកណា ការខ្វែងគំនិតក្នុងការពិភាក្សានឹងថយចុះច្រើន។</p>
+    <div class="book-grid">
+      <div class="book">
+        <div class="b-tag">ART</div>
+        <div class="art-duo"><a href="https://morimotoyuic.base.shop/items/129743794" target="_blank" rel="noopener"><img src="/water1.jpg" alt="Water 1"><span>Water 1</span></a><a href="https://morimotoyuic.base.shop/items/67289621" target="_blank" rel="noopener"><img src="/nisshoku.jpg" alt="NISSHOKU"><span>NISSHOKU</span></a></div>
+        <h3>ស្នាដៃសិល្បៈ</h3>
+        <p>គំនូរ និងវត្ថុសិល្បៈត្រូវបានលក់នៅលើ BASE។</p>
+        <a class="b-link" href="https://morimotoyuic.base.shop/categories/7099223" target="_blank" rel="noopener">មើលនៅលើ BASE →</a>
+      </div>
     </div>
   </div>
 </section>
+
+<!-- ============ THEMES ============ -->
+
 
 <!-- ============ BOOKS ============ -->
 <!-- ============ ART ============ -->
@@ -796,13 +787,7 @@ html.jsa .rv.in{opacity:1;transform:none}
           <p>បទសម្ភាសន៍អ្នកឈ្នះរង្វាន់ធំពីទស្សនាវដ្តីប្រចាំខែ «Senden Kaigi» (ទស្សនាវដ្តីពាណិជ្ជកម្មផ្សាយពាណិជ្ជកម្មរបស់ជប៉ុន) — «ដើម្បីឱ្យដប់ឆ្នាំក្រោយអាចនិយាយបានថា វាជាចំណុចរបត់នៃជីវិត» — ដែលបានចុះផ្សាយឡើងវិញលើគេហទំព័រ (AdverTimes / Senden Kaigi online)។ <a href="https://www.advertimes.com/20230428/article418132/" target="_blank" rel="noopener">អត្ថបទសម្ភាសន៍នៅ AdverTimes</a></p>
         </div>
       </li>
-      <li class="ach">
-        <div class="year">2023</div>
-        <div class="body">
-          <h3>ឈ្នះរង្វាន់ធំ (Grand Prix) ក្នុងពានរង្វាន់ «Senden Kaigi» លើកទី 60 (ពានរង្វាន់ផ្នែកផ្សាយពាណិជ្ជកម្មរបស់ជប៉ុន)</h3>
-          <p>ឈ្នះរង្វាន់ធំតាំងពីការចូលរួមលើកដំបូង។ ស្នាដៃសម្រាប់ប្រធានបទរបស់ក្រុមហ៊ុន Miura Kogyo គឺ «“ហេតុអ្វីទឹកក្តៅមិនចេញ?” “ហេតុអ្វីអ្នកគិតថាទឹកក្តៅនឹងចេញ?”»។ បទសម្ភាសន៍អ្នកឈ្នះរង្វាន់ធំត្រូវបានចុះផ្សាយក្នុងទស្សនាវដ្តីប្រចាំខែ «Senden Kaigi» លេខខែមិថុនា ឆ្នាំ 2023។ <a href="https://www.advertimes.com/20230428/article418132/" target="_blank" rel="noopener">អត្ថបទសម្ភាសន៍នៅ AdverTimes</a></p>
-        </div>
-      </li>
+      
       <li class="ach">
         <div class="year">2023</div>
         <div class="body">
@@ -838,13 +823,7 @@ html.jsa .rv.in{opacity:1;transform:none}
           <p>រៀបចំដោយ Aoyama Design Forum ក្រោមប្រធានបទ «Portable Space»។ ចង្កៀងបត់បាន និងកៅអីក្រណាត់ (ធ្វើពីវីនីលទន់ គំនិតពីការបត់ក្រដាស origami) បានឈ្នះពានរង្វាន់ ហើយត្រូវបានណែនាំនៅក្នុង The Japan Times (ថ្ងៃទី 28 ខែមេសា ឆ្នាំ 2019)។ <a href="https://www.japantimes.co.jp/life/2019/04/28/style/design-winners-favorites/" target="_blank" rel="noopener">អត្ថបទរបស់ The Japan Times</a></p>
         </div>
       </li>
-      <li class="ach">
-        <div class="year">2019</div>
-        <div class="body">
-          <h3>ចូលរួមតាំងពិព័រណ៍នៅ ‘Greenhouse’ នៃ Stockholm Furniture & Light Fair</h3>
-          <p>បានតាំងបង្ហាញស្នាដៃចង្កៀង ‘Jellyfish light’ នៅ ‘Greenhouse’ ដែលជាផ្នែកអ្នករចនាវ័យក្មេងនៃ Stockholm Furniture &amp; Light Fair (ខែកុម្ភៈ ឆ្នាំ 2019) ពិព័រណ៍គ្រឿងសង្ហារឹម និងភ្លើងនៅទីក្រុងស្តុកហូម ប្រទេសស៊ុយអែត។<a href="https://www.musabi.ac.jp/topics/20181127_03_01/" target="_blank" rel="noopener">ទំព័រប្រធានបទរបស់សាកលវិទ្យាល័យសិល្បៈ Musashino</a></p>
-        </div>
-      </li>
+      
       <li class="ach">
         <div class="year">2017</div>
         <div class="body">
@@ -855,19 +834,7 @@ html.jsa .rv.in{opacity:1;transform:none}
     </ul>
   </div>
 </section>
-<section id="art">
-  <div class="wrap">
-    <div class="book-grid">
-      <div class="book">
-        <div class="b-tag">ART</div>
-        <div class="art-duo"><a href="https://morimotoyuic.base.shop/items/129743794" target="_blank" rel="noopener"><img src="/water1.jpg" alt="Water 1"><span>Water 1</span></a><a href="https://morimotoyuic.base.shop/items/67289621" target="_blank" rel="noopener"><img src="/nisshoku.jpg" alt="NISSHOKU"><span>NISSHOKU</span></a></div>
-        <h3>ស្នាដៃសិល្បៈ</h3>
-        <p>គំនូរ និងវត្ថុសិល្បៈត្រូវបានលក់នៅលើ BASE។</p>
-        <a class="b-link" href="https://morimotoyuic.base.shop/categories/7099223" target="_blank" rel="noopener">មើលនៅលើ BASE →</a>
-      </div>
-    </div>
-  </div>
-</section>
+
 
 <!-- ============ CONTACT ============ -->
 <section id="contact">
