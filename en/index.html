@@ -251,6 +251,7 @@ nav a:hover{color:var(--ink);text-decoration:none}
 .profile-grid{display:grid;grid-template-columns:1fr;gap:6px}
 .profile-photo{width:190px;height:190px;object-fit:cover;border-radius:20px;display:block;margin:0 0 26px}
 .book-cover{width:170px;height:auto;display:block;margin-bottom:18px}
+.app-icon{width:120px;height:120px;object-fit:cover;border-radius:26px;display:block;margin-bottom:18px}
 .yp-covers{display:flex;gap:20px;flex-wrap:wrap}
 .yp-cover{width:128px}
 .art-duo{display:grid;grid-template-columns:1fr 1fr;gap:14px;max-width:560px;margin-bottom:18px}.art-duo a{display:block;text-decoration:none;color:inherit}.art-duo img{width:100%;aspect-ratio:4/5;object-fit:cover;display:block}.art-duo span{display:block;margin-top:8px;font-size:13px;color:#6b7280}
@@ -310,6 +311,7 @@ nav a:hover{color:var(--ink);text-decoration:none}
 }
 .law-box .l-kicker{font-size:11px;letter-spacing:.42em;color:var(--ink);font-weight:600;margin-bottom:18px}
 .law-box h3{font-size:clamp(20px,4.2vw,26px);font-weight:700;letter-spacing:.12em;margin-bottom:20px}
+#hobisaya .law-box h3{font-size:clamp(17px,3.6vw,22px)}
 .law-box p{font-size:15px;color:var(--muted);max-width:560px;margin:0 auto;line-height:2.05}
 @media(max-width:560px){.law-box{padding:52px 20px}}
 
@@ -517,7 +519,7 @@ html.jsa .rv.in{opacity:1;transform:none}
     <h2 class="sec-title">Profile</h2>
     <img class="profile-photo" src="/profile.jpg" alt="Molly standing among ancient ruins">
     <div class="profile-grid">
-      <p>I'm <span class="hl">Molly</span>, a traveling philosopher, and I run two activities: "HOBISAYA" and "RANTAU."</p>
+      <p>I'm <span class="hl">Molly</span>, and I run two activities: "HOBISAYA" and "RANTAU."</p>
       <p>"HOBISAYA" is an activity that questions the values we take for granted and, by presenting a different way of seeing things, explores ways of thinking for stepping off other people's yardsticks and living by your own choices.</p>
       <p>"RANTAU" is an activity that aims to serve as a catalyst: by visiting places around the world and sharing the lives and cultures of the people there just as they are, it seeks to loosen the fixed assumptions of those who watch.</p>
     </div>
@@ -632,34 +634,37 @@ html.jsa .rv.in{opacity:1;transform:none}
       
       <a href="https://www.amazon.com/dp/B0HS71WVY5" target="_blank" rel="noopener"><image href="../book-hobisaya.jpg" x="474" y="548" width="132" height="188"/><rect x="474" y="548" width="132" height="188" fill="none" stroke="#0F1596" stroke-width="2"/><text x="628" y="622" font-size="25" font-weight="700" fill="#0F1596">Book "HOBISAYA"</text><text x="628" y="652" font-size="21" fill="#222222">A collection of theories</text></a>
       </svg></div>
-      <div class="link-grid">
-      <a class="link-card" href="https://stand.fm/channels/687f93ed2d8270496ec18d41/letter" target="_blank" rel="noopener">
-        <span class="l-arrow">→</span>
-        <div class="l-name">Letters｜stand.fm Letter</div>
-        <div class="l-desc">Send questions and letters for the podcast here — letters are always welcome</div>
-      </a>
-
-      <a class="link-card" href="https://medium.com/@molly.hobisaya" target="_blank" rel="noopener">
-        <span class="l-arrow">→</span>
-        <div class="l-name">Medium</div>
-        <div class="l-desc">Weekly essays in English</div>
-      </a>
-      <a class="link-card" href="https://www.youtube.com/playlist?list=PL0a3grFpJiXozPLUQfHsiFO2tWbHLJ1iO" target="_blank" rel="noopener">
-        <span class="l-arrow">→</span>
-        <div class="l-name">YouTube</div>
-        <div class="l-desc">The main channel for the podcast and travel</div>
-      </a>
-      <a class="link-card" href="https://yuichiro-morimoto.github.io/hobisaya-ai/" target="_blank" rel="noopener">
-        <span class="l-arrow">→</span>
-        <div class="l-name">AI Molly</div>
-        <div class="l-desc">A chat where the white cat answers with Hobisaya's ways of seeing (in Japanese)</div>
-      </a>
-      <a class="link-card" href="https://hobisaya.beehiiv.com/" target="_blank" rel="noopener">
-        <span class="l-arrow">→</span>
-        <div class="l-name">Newsletter | HOBISAYA Letter</div>
-        <div class="l-desc">Weekly hints for living, drawn from a week of HOBISAYA</div>
-      </a>
+      <section id="law">
+  <div class="wrap">
+    <div class="law-box">
+      <div class="l-kicker">MOLLY'S LAW</div>
+            <h3>Strengths and Weaknesses Are an Illusion</h3>
+      <p>Strengths and weaknesses are not separate things — they are the same trait. Change the place, the era, or who is looking, and what was called a weakness can become a strength, and a strength a weakness.</p>
+      <h3 class="law-more">Two Kinds of Thinking</h3>
+      <p>"Thinking" comes in two kinds: "Thinking A," which grows stronger inside fixed rules, and "Thinking B," which questions the rules themselves and creates new ones. Lumping both into the single word "smart" makes people talk past each other. Separate them into A and B first, and the conversation gains resolution.</p>
+      <h3 class="law-more">Communication Is a Force</h3>
+      <p>Communication is a power like "the Force." Because it lets you manipulate others with ease, it can at times turn dark.</p>
+            <h3 class="law-more">The World Is "Make-Believe"</h3>
+      <p>"Presidents" and "managers" are only roles people have taken on. The world is built on a layer of make-believe, where everyone plays their part. Face the plain human being behind the role, and the fear of titles melts away.</p>
+      <h3 class="law-more">There Is No Such Thing as Being "Smart"</h3>
+      <p>"Smart" cannot be measured on a single scale. The power to memorise, to apply, to read a situation — abilities exist separately, and the verdict changes with the ruler. The very concept of being "smart" is an illusion.</p>
+      <h3 class="law-more">Peace Is Not Calm, but Balance</h3>
+      <p>Peace is not the stillness of a world where everything has stopped. The world keeps moving, and if it stopped, it would end. Peace is the balance of many forces in motion, holding each other in check.</p>
+<h3 class="law-more">There Is a Place That Is Neither A nor B</h3>
+      <p>The world loves to split things into "if not A, then B." But divisions like humanities versus sciences are only conveniences for running society — they are not the essence of things.</p>
+      <h3 class="law-more">What We Carry Is Not Meaning, but Influence</h3>
+      <p>What people actually carry is not a "meaning of life," but the "influence" they have on those around them. Intended or not, our words and actions pass to the people near us, and 99% of our daily life is reproduced into the world. The question is not "does it have meaning?" but "what influence am I passing on?"</p>
+      <h3 class="law-more">You Finish as Many Works as You Have Deadlines</h3>
+      <p>A deadline is the power that brings a work to an end. Without one, things stay half-made forever. You end up with exactly as many finished, published works as you had deadlines.</p>
+      <h3 class="law-more">Fine Words Require Room to Breathe</h3>
+      <p>There is nothing wrong with fine, beautiful words themselves. But they can only be spoken when the heart has room to breathe. Bring them into a situation with no room, and even the truest words land out of place.</p>
+      <h3 class="law-more">The Keep-Your-20% Rule</h3>
+      <p>The 20% of your work you'd rather not do isn't something to eliminate — it's something to choose, deliberately, to keep. Get rid of the work you hate, and a new 20% will simply turn into the work you hate. That is exactly why the reins are in your hands when you choose which 20% to keep.</p>
+      <h3 class="law-more">The Meaning of Life Comes in Four Kinds</h3>
+      <p>The “meaning of life” can be organized into four quadrants, by crossing an axis of origin (decided before we were born / taken up later in life) with an axis of scope (for me as an individual / for me as a member of humanity). Talks about the meaning of life fail to connect because each person is speaking from a different quadrant. Just being aware of which quadrant you are speaking from greatly reduces the mismatch.</p>
     </div>
+  </div>
+</section>
     <div class="support-box">
       <h3>Support HOBISAYA</h3>
       <p>This is not support in exchange for something — it is support for the activity itself. The podcast and videos will remain free and open. As a thank-you, members also receive early announcements of new books and early access to manuscripts.Members are the people who keep holding Hobisaya's ways of seeing, together with me.</p>
@@ -705,18 +710,21 @@ html.jsa .rv.in{opacity:1;transform:none}
     <div class="book-grid">
       <div class="book">
         <div class="b-tag">COFFEE</div>
+        <a href="https://yuichiro-morimoto.github.io/mamexmame/" target="_blank" rel="noopener"><img class="app-icon" src="/app-mamexmame.png" alt="MAME×MAME"></a>
         <h3>MAME×MAME</h3>
-        <p>A simulator that compares 10 classic beans — Blue Mountain, Kilimanjaro and more — across six flavor axes: bitterness, acidity, sweetness, body, aroma and clarity. Blend up to two beans by ratio to predict the taste on a radar chart, or draw the taste you want and get blend suggestions with food pairings to match. You can also try how roast level and water temperature shift the flavor, and follow a link to buy the beans in your blend.</p>
+        <p>A simulator that compares 13 classic beans across six flavor axes and predicts the taste of a two-bean blend on a radar chart. Draw the taste you want, and it suggests a blend to match.</p>
         <a class="b-link" href="https://yuichiro-morimoto.github.io/mamexmame/" target="_blank" rel="noopener">Open the app →</a>
       </div>
       <div class="book">
         <div class="b-tag">ALARM / RANTAU</div>
+        <a href="https://yuichiro-morimoto.github.io/world-alarm/" target="_blank" rel="noopener"><img class="app-icon" src="/app-world-alarm.png" alt="Waking Up to the Sounds of the World"></a>
         <h3>Waking Up to the Sounds of the World</h3>
         <p>An alarm app where real recorded sounds of the world's mornings change every time (Daybreak Atlas)</p>
         <a class="b-link" href="https://yuichiro-morimoto.github.io/world-alarm/" target="_blank" rel="noopener">Open the app →</a>
       </div>
       <div class="book">
         <div class="b-tag">CHAT / HOBISAYA</div>
+        <a href="https://yuichiro-morimoto.github.io/hobisaya-ai/" target="_blank" rel="noopener"><img class="app-icon" src="/cat.png" alt="AI Molly"></a>
         <h3>AI Molly</h3>
         <p>A chat where the white cat answers with Hobisaya's ways of seeing (in Japanese)</p>
         <a class="b-link" href="https://yuichiro-morimoto.github.io/hobisaya-ai/" target="_blank" rel="noopener">Open the app →</a>
@@ -724,39 +732,22 @@ html.jsa .rv.in{opacity:1;transform:none}
     </div>
   </div>
 </section>
-
-<!-- ============ THEMES ============ -->
-<section id="law">
+<section id="art">
   <div class="wrap">
-    <div class="law-box">
-      <div class="l-kicker">MOLLY'S LAW</div>
-            <h3>Strengths and Weaknesses Are an Illusion</h3>
-      <p>Strengths and weaknesses are not separate things — they are the same trait. Change the place, the era, or who is looking, and what was called a weakness can become a strength, and a strength a weakness.</p>
-      <h3 class="law-more">Two Kinds of Thinking</h3>
-      <p>"Thinking" comes in two kinds: "Thinking A," which grows stronger inside fixed rules, and "Thinking B," which questions the rules themselves and creates new ones. Lumping both into the single word "smart" makes people talk past each other. Separate them into A and B first, and the conversation gains resolution.</p>
-      <h3 class="law-more">Communication Is a Force</h3>
-      <p>Communication is a power like "the Force." Because it lets you manipulate others with ease, it can at times turn dark.</p>
-            <h3 class="law-more">The World Is "Make-Believe"</h3>
-      <p>"Presidents" and "managers" are only roles people have taken on. The world is built on a layer of make-believe, where everyone plays their part. Face the plain human being behind the role, and the fear of titles melts away.</p>
-      <h3 class="law-more">There Is No Such Thing as Being "Smart"</h3>
-      <p>"Smart" cannot be measured on a single scale. The power to memorise, to apply, to read a situation — abilities exist separately, and the verdict changes with the ruler. The very concept of being "smart" is an illusion.</p>
-      <h3 class="law-more">Peace Is Not Calm, but Balance</h3>
-      <p>Peace is not the stillness of a world where everything has stopped. The world keeps moving, and if it stopped, it would end. Peace is the balance of many forces in motion, holding each other in check.</p>
-<h3 class="law-more">There Is a Place That Is Neither A nor B</h3>
-      <p>The world loves to split things into "if not A, then B." But divisions like humanities versus sciences are only conveniences for running society — they are not the essence of things.</p>
-      <h3 class="law-more">What We Carry Is Not Meaning, but Influence</h3>
-      <p>What people actually carry is not a "meaning of life," but the "influence" they have on those around them. Intended or not, our words and actions pass to the people near us, and 99% of our daily life is reproduced into the world. The question is not "does it have meaning?" but "what influence am I passing on?"</p>
-      <h3 class="law-more">You Finish as Many Works as You Have Deadlines</h3>
-      <p>A deadline is the power that brings a work to an end. Without one, things stay half-made forever. You end up with exactly as many finished, published works as you had deadlines.</p>
-      <h3 class="law-more">Fine Words Require Room to Breathe</h3>
-      <p>There is nothing wrong with fine, beautiful words themselves. But they can only be spoken when the heart has room to breathe. Bring them into a situation with no room, and even the truest words land out of place.</p>
-      <h3 class="law-more">The Keep-Your-20% Rule</h3>
-      <p>The 20% of your work you'd rather not do isn't something to eliminate — it's something to choose, deliberately, to keep. Get rid of the work you hate, and a new 20% will simply turn into the work you hate. That is exactly why the reins are in your hands when you choose which 20% to keep.</p>
-      <h3 class="law-more">The Meaning of Life Comes in Four Kinds</h3>
-      <p>The “meaning of life” can be organized into four quadrants, by crossing an axis of origin (decided before we were born / taken up later in life) with an axis of scope (for me as an individual / for me as a member of humanity). Talks about the meaning of life fail to connect because each person is speaking from a different quadrant. Just being aware of which quadrant you are speaking from greatly reduces the mismatch.</p>
+    <div class="book-grid">
+      <div class="book">
+        <div class="b-tag">ART</div>
+        <div class="art-duo"><a href="https://morimotoyuic.base.shop/items/129743794" target="_blank" rel="noopener"><img src="/water1.jpg" alt="Water 1"><span>Water 1</span></a><a href="https://morimotoyuic.base.shop/items/67289621" target="_blank" rel="noopener"><img src="/nisshoku.jpg" alt="NISSHOKU"><span>NISSHOKU</span></a></div>
+        <h3>Art Pieces</h3>
+        <p>Paintings and art objects are available for purchase on BASE.</p>
+        <a class="b-link" href="https://morimotoyuic.base.shop/categories/7099223" target="_blank" rel="noopener">View on BASE →</a>
+      </div>
     </div>
   </div>
 </section>
+
+<!-- ============ THEMES ============ -->
+
 
 <!-- ============ BOOKS ============ -->
 <!-- ============ ART ============ -->
@@ -796,13 +787,7 @@ html.jsa .rv.in{opacity:1;transform:none}
           <p>My Grand Prix interview from the monthly magazine Senden Kaigi (a Japanese advertising trade magazine) — “So that in ten years I can say it changed my life” — republished online (AdverTimes / Senden Kaigi online). <a href="https://www.advertimes.com/20230428/article418132/" target="_blank" rel="noopener">Interview article (in Japanese)</a></p>
         </div>
       </li>
-      <li class="ach">
-        <div class="year">2023</div>
-        <div class="body">
-          <h3>Grand Prix at the 60th Senden Kaigi Award, Japan's national advertising copy award</h3>
-          <p>Won the Grand Prix on my first entry, with copy written for Miura Industries: "'Why is there no hot water?!' 'Why would you expect there to be?'" A Grand Prix interview ran in the June 2023 issue of the monthly magazine Senden Kaigi. <a href="https://www.advertimes.com/20230428/article418132/" target="_blank" rel="noopener">Interview on AdverTimes (in Japanese)</a></p>
-        </div>
-      </li>
+      
       <li class="ach">
         <div class="year">2023</div>
         <div class="body">
@@ -838,13 +823,7 @@ html.jsa .rv.in{opacity:1;transform:none}
           <p>Hosted by the Aoyama Design Forum, on the theme "Portable Space." A folding lamp and the Scarf Chair (soft vinyl, origami-inspired) won the award and were featured in The Japan Times (April 28, 2019). <a href="https://www.japantimes.co.jp/life/2019/04/28/style/design-winners-favorites/" target="_blank" rel="noopener">The Japan Times article</a></p>
         </div>
       </li>
-      <li class="ach">
-        <div class="year">2019</div>
-        <div class="body">
-          <h3>Exhibited at Stockholm Furniture & Light Fair “Greenhouse”</h3>
-          <p>Exhibited the lighting piece “Jellyfish light” in Greenhouse, the young designers’ section of the Stockholm Furniture &amp; Light Fair (February 2019), the furniture and lighting fair held in Stockholm, Sweden.<a href="https://www.musabi.ac.jp/topics/20181127_03_01/" target="_blank" rel="noopener">Musashino Art University topics (in Japanese)</a></p>
-        </div>
-      </li>
+      
       <li class="ach">
         <div class="year">2017</div>
         <div class="body">
@@ -855,19 +834,7 @@ html.jsa .rv.in{opacity:1;transform:none}
     </ul>
   </div>
 </section>
-<section id="art">
-  <div class="wrap">
-    <div class="book-grid">
-      <div class="book">
-        <div class="b-tag">ART</div>
-        <div class="art-duo"><a href="https://morimotoyuic.base.shop/items/129743794" target="_blank" rel="noopener"><img src="/water1.jpg" alt="Water 1"><span>Water 1</span></a><a href="https://morimotoyuic.base.shop/items/67289621" target="_blank" rel="noopener"><img src="/nisshoku.jpg" alt="NISSHOKU"><span>NISSHOKU</span></a></div>
-        <h3>Art Pieces</h3>
-        <p>Paintings and art objects are available for purchase on BASE.</p>
-        <a class="b-link" href="https://morimotoyuic.base.shop/categories/7099223" target="_blank" rel="noopener">View on BASE →</a>
-      </div>
-    </div>
-  </div>
-</section>
+
 
 <!-- ============ CONTACT ============ -->
 <section id="contact">
