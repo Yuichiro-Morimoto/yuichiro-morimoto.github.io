@@ -298,6 +298,11 @@ nav a:hover{color:var(--ink);text-decoration:none}
 
 /* ---------- books ---------- */
 .book-grid{display:grid;grid-template-columns:1fr;gap:0}
+/* ---------- apps: two-column grid ---------- */
+@media(min-width:641px){
+  #apps .book-grid{grid-template-columns:1fr 1fr;gap:0 44px}
+  #apps .book:nth-child(2){border-top:none;padding-top:26px}
+}
 .book{padding:40px 0 36px;border-top:1px solid var(--line-soft)}
 .book:first-child{border-top:none;padding-top:26px}
 .book .b-tag{font-size:11px;letter-spacing:.3em;color:var(--ink);font-weight:600;margin-bottom:10px}
@@ -499,7 +504,6 @@ html.jsa .rv.in{opacity:1;transform:none}
   <div class="wrap">
     <div class="kicker">អ្នកទស្សនវិជ្ជា</div>
     <h1>もりー <span class="by">/ Molly</span></h1>
-    <div class="role">អ្នកទស្សនវិជ្ជា</div>
     <div class="cta-row">
       <a class="btn btn-primary" href="#contact">ស្នើសុំការចូលរួម និងឡើងឆាក</a>
     </div>
@@ -591,10 +595,10 @@ html.jsa .rv.in{opacity:1;transform:none}
         <div class="l-name">TikTok</div>
         <div class="l-desc">ការផ្សាយផ្ទាល់ពីទីកន្លែងធ្វើដំណើរ</div>
       </a>
-      <a class="link-card" href="https://yuichiro-morimoto.github.io/world-alarm/" target="_blank" rel="noopener">
+      <a class="link-card" href="https://yuichiro-morimoto.github.io/asanone/" target="_blank" rel="noopener">
         <span class="l-arrow">→</span>
         <div class="l-name">កម្មវិធី｜ភ្ញាក់ជាមួយសំឡេងនៃពិភពលោក</div>
-        <div class="l-desc">កម្មវិធីម៉ោងរោទិ៍ដែលសំឡេងថតពិតនៃពេលព្រឹកពីជុំវិញពិភពលោកប្រែប្រួលរាល់ពេល (Daybreak Atlas)</div>
+        <div class="l-desc">កម្មវិធីម៉ោងរោទិ៍ដែលសំឡេងថតពិតនៃពេលព្រឹកពីជុំវិញពិភពលោកប្រែប្រួលរាល់ពេល (Dawn Atlas)</div>
       </a>
       <a class="link-card" href="https://forms.gle/zE4YzwwzfKtPaZGYA" target="_blank" rel="noopener">
         <span class="l-arrow">→</span>
@@ -719,14 +723,14 @@ html.jsa .rv.in{opacity:1;transform:none}
       </div>
       <div class="book">
         <div class="b-tag">ALARM / RANTAU</div>
-        <a href="https://yuichiro-morimoto.github.io/world-alarm/" target="_blank" rel="noopener"><img class="app-icon" src="/app-world-alarm.png" alt="ភ្ញាក់ជាមួយសំឡេងនៃពិភពលោក"></a>
-        <h3>ភ្ញាក់ជាមួយសំឡេងនៃពិភពលោក</h3>
-        <p>កម្មវិធីម៉ោងរោទិ៍ដែលសំឡេងថតពិតនៃពេលព្រឹកពីជុំវិញពិភពលោកប្រែប្រួលរាល់ពេល (Daybreak Atlas)</p>
-        <a class="b-link" href="https://yuichiro-morimoto.github.io/world-alarm/" target="_blank" rel="noopener">បើកកម្មវិធី →</a>
+        <a href="https://yuichiro-morimoto.github.io/asanone/" target="_blank" rel="noopener"><img class="app-icon" src="/app-asanone.png" alt="Asanone (Dawn Atlas)"></a>
+        <h3>Asanone (Dawn Atlas)</h3>
+        <p>ម៉ោងរោទិ៍ជាមួយសំឡេងថតពិតនៃពេលព្រឹកពីជុំវិញពិភពលោក ដែលប្រែប្រួលរាល់ពេល។ សំឡេងទាំងអស់ត្រូវបានថតដោយ Molly ផ្ទាល់ក្នុងដំណើររបស់គាត់ — ភ្ញាក់ជាមួយពេលព្រឹក 9 ពីហូជីមិញ បាលី និងភ្នំពេញ ដល់អ៊ូប៊ុត។</p>
+        <a class="b-link" href="https://yuichiro-morimoto.github.io/asanone/" target="_blank" rel="noopener">បើកកម្មវិធី →</a>
       </div>
       <div class="book">
         <div class="b-tag">CHAT / HOBISAYA</div>
-        <a href="https://yuichiro-morimoto.github.io/hobisaya-ai/" target="_blank" rel="noopener"><img class="app-icon" src="/cat.png" alt="AI Molly"></a>
+        <a href="https://yuichiro-morimoto.github.io/hobisaya-ai/" target="_blank" rel="noopener"><img class="app-icon" src="/app-aimori.png" alt="AI Molly"></a>
         <h3>AI Molly</h3>
         <p>ការជជែកដែលឆ្មាសឆ្លើយដោយវិធីមើលរបស់ Hobisaya (ភាសាជប៉ុន)</p>
         <a class="b-link" href="https://yuichiro-morimoto.github.io/hobisaya-ai/" target="_blank" rel="noopener">បើកកម្មវិធី →</a>
