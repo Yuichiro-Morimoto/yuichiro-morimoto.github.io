@@ -251,6 +251,7 @@ nav a:hover{color:var(--ink);text-decoration:none}
 .profile-grid{display:grid;grid-template-columns:1fr;gap:6px}
 .profile-photo{width:190px;height:190px;object-fit:cover;border-radius:20px;display:block;margin:0 0 26px}
 .book-cover{width:170px;height:auto;display:block;margin-bottom:18px}
+.app-icon{width:120px;height:120px;object-fit:cover;border-radius:26px;display:block;margin-bottom:18px}
 .yp-covers{display:flex;gap:20px;flex-wrap:wrap}
 .yp-cover{width:128px}
 .art-duo{display:grid;grid-template-columns:1fr 1fr;gap:14px;max-width:560px;margin-bottom:18px}.art-duo a{display:block;text-decoration:none;color:inherit}.art-duo img{width:100%;aspect-ratio:4/5;object-fit:cover;display:block}.art-duo span{display:block;margin-top:8px;font-size:13px;color:#6b7280}
@@ -310,6 +311,7 @@ nav a:hover{color:var(--ink);text-decoration:none}
 }
 .law-box .l-kicker{font-size:11px;letter-spacing:.42em;color:var(--ink);font-weight:600;margin-bottom:18px}
 .law-box h3{font-size:clamp(20px,4.2vw,26px);font-weight:700;letter-spacing:.12em;margin-bottom:20px}
+#hobisaya .law-box h3{font-size:clamp(17px,3.6vw,22px)}
 .law-box p{font-size:15px;color:var(--muted);max-width:560px;margin:0 auto;line-height:2.05}
 @media(max-width:560px){.law-box{padding:52px 20px}}
 
@@ -517,7 +519,7 @@ html.jsa .rv.in{opacity:1;transform:none}
     <h2 class="sec-title">個人簡介</h2>
     <img class="profile-photo" src="/profile.jpg" alt="站在遺跡上的 Molly">
     <div class="profile-grid">
-      <p>我是 <span class="hl">Molly</span>。我是一名哲学家，進行著「HOBISAYA」與「RANTAU」兩項活動。</p>
+      <p>我是 <span class="hl">Molly</span>。進行著「HOBISAYA」與「RANTAU」兩項活動。</p>
       <p>「HOBISAYA」是一項活動，它對既有的價值觀提出疑問，並透過呈現看待事物的不同方式，探尋從他人的尺度上下來、以自己的選擇生活的思考方式。</p>
       <p>「RANTAU」是一項活動，目標是成為引玉之磚：走訪世界各地，將當地人的生活與文化原原本本地傳遞出去，讓觀看者的固有觀念產生動搖。</p>
     </div>
@@ -632,34 +634,37 @@ html.jsa .rv.in{opacity:1;transform:none}
       
       <a href="https://www.amazon.com/dp/B0HS71WVY5" target="_blank" rel="noopener"><image href="../book-hobisaya.jpg" x="474" y="548" width="132" height="188"/><rect x="474" y="548" width="132" height="188" fill="none" stroke="#0F1596" stroke-width="2"/><text x="628" y="622" font-size="25" font-weight="700" fill="#0F1596">書籍《HOBISAYA》</text><text x="628" y="652" font-size="21" fill="#222222">理論合集</text></a>
       </svg></div>
-      <div class="link-grid">
-      <a class="link-card" href="https://stand.fm/channels/687f93ed2d8270496ec18d41/letter" target="_blank" rel="noopener">
-        <span class="l-arrow">→</span>
-        <div class="l-name">來信｜stand.fm Letter</div>
-        <div class="l-desc">給播客的信和問題請從這裡寄出 — 隨時歡迎來信</div>
-      </a>
-
-      <a class="link-card" href="https://medium.com/@molly.hobisaya" target="_blank" rel="noopener">
-        <span class="l-arrow">→</span>
-        <div class="l-name">Medium</div>
-        <div class="l-desc">每週英文隨筆</div>
-      </a>
-      <a class="link-card" href="https://www.youtube.com/playlist?list=PL0a3grFpJiXozPLUQfHsiFO2tWbHLJ1iO" target="_blank" rel="noopener">
-        <span class="l-arrow">→</span>
-        <div class="l-name">YouTube</div>
-        <div class="l-desc">播客與旅行的主頻道</div>
-      </a>
-      <a class="link-card" href="https://yuichiro-morimoto.github.io/hobisaya-ai/" target="_blank" rel="noopener">
-        <span class="l-arrow">→</span>
-        <div class="l-name">AI Molly</div>
-        <div class="l-desc">白猫用 Hobisaya 的看待方式回答的聊天（日语）</div>
-      </a>
-      <a class="link-card" href="https://hobisaya.beehiiv.com/" target="_blank" rel="noopener">
-        <span class="l-arrow">→</span>
-        <div class="l-name">電子報｜HOBISAYA Letter</div>
-        <div class="l-desc">每週一次，從一週的發聲中提煉人生的提示</div>
-      </a>
+      <section id="law">
+  <div class="wrap">
+    <div class="law-box">
+      <div class="l-kicker">MOLLY'S LAW</div>
+            <h3>優點和缺點都是幻象</h3>
+      <p>優點和缺點並不是兩回事，而是同一個『特徵』。只要地點、時代或看的人不同，被稱為缺點的東西可以變成優點，優點也可能變成缺點。</p>
+      <h3 class="law-more">"思考"有兩種</h3>
+      <p>"思考"有兩種：在固定規則內變強的"思考A"，和質疑規則本身、創造新規則的"思考B"。把兩者混在"聰明"一詞裏，談話就會錯位。先把它們分成A和B，討論的分辨率就會提高。</p>
+      <h3 class="law-more">溝通力是「Force」</h3>
+      <p>溝通能力是一種像「原力」一樣的力量。正因爲它能輕易操縱他人，有時也會變成黑暗的力量。</p>
+            <h3 class="law-more">世界是一場「過家家」</h3>
+      <p>「社長」和「部長」都只是人們承擔的角色。世界建立在一層角色扮演之上，每個人都在扮演自己的部分。當你面對角色背後那個普通人時，對頭銜的恐懼就會消散。</p>
+      <h3 class="law-more">不存在「聰明」這個概念</h3>
+      <p>「聰明」無法用一把尺子衡量。記憶的能力、應用的能力、讀懂局勢的能力——各種能力是分開存在的，尺子變了，評價也會變。「聰明」這個概念本身就是一種幻想。</p>
+      <h3 class="law-more">和平不是風平浪靜，而是均衡</h3>
+      <p>和平不是萬物靜止的寧靜。世界一直在運動，一旦停止，就會終結。和平是衆多力量在運動中相互制衡的均衡狀態。</p>
+<h3 class="law-more">有一個既不是A也不是B的地方</h3>
+      <p>世界總喜歡把事物分成"不是A就是B"。但文科/理科這樣的劃分，只是爲了讓社會運轉的方便，並不是本質。</p>
+      <h3 class="law-more">我們所背負的不是意義，而是影響</h3>
+      <p>人們真正背負的不是『人生的意義』，而是自己給周圍人帶來的『影響』。無論是否有意，我們的言行都會傳給身邊的人，而我們生活的99%都會被再生產到這個世界中。該問的不是『這有意義嗎？』，而是『我正在傳遞怎樣的影響？』。</p>
+      <h3 class="law-more">有多少个截止日期，就有多少部作品</h3>
+      <p>截止日期是让作品「完成」的力量。没有截止日期，作品就会半途而废。有多少个截止日期，就有多少部完成并问世的作品。</p>
+      <h3 class="law-more">漂亮话只有在心有余裕时才能说</h3>
+      <p>漂亮话本身并没有错。只是，它只有在心有余裕时才能说出口。把它带进没有余裕的处境里，哪怕是对的，也会显得不合时宜。</p>
+      <h3 class="law-more">留下兩成的法則</h3>
+      <p>工作中「不想做的那兩成」，不是要消滅的對象，而是由自己刻意選擇留下的東西。就算消滅了討厭的工作，新的兩成又會變成「討厭」。正因如此，由自己選擇要留下哪兩成，纔是主導權所在。</p>
+      <h3 class="law-more">活着的意义有四种</h3>
+      <p>“活着的意义”可以用四个象限来整理：将来源轴（出生前就已决定／后天才开始怀抱）与对象轴（作为我个人／作为人类的一员）相乘。当人们谈论活着的意义却谈不到一起时，是因为彼此在谈不同象限的事。只要自觉自己在谈哪个象限，讨论中的错位就会大大减少。</p>
     </div>
+  </div>
+</section>
     <div class="support-box">
       <h3>支持 HOBISAYA</h3>
       <p>這份支持不是爲了換取回報，而是對活動本身的支持。播客和視頻今後也會一直免費開放。作爲感謝，會員還可以提前收到新書通知，並提前閱讀原稿。成员是与我一起持续守护 Hobisaya 看待事物之方式的人。</p>
@@ -705,18 +710,21 @@ html.jsa .rv.in{opacity:1;transform:none}
     <div class="book-grid">
       <div class="book">
         <div class="b-tag">COFFEE</div>
+        <a href="https://yuichiro-morimoto.github.io/mamexmame/" target="_blank" rel="noopener"><img class="app-icon" src="/app-mamexmame.png" alt="MAME×MAME"></a>
         <h3>MAME×MAME</h3>
-        <p>比较蓝山、乞力马扎罗等10种经典咖啡豆风味的模拟器，以苦、酸、甜、醇厚、香气、清爽6个维度呈现。按比例混合两种豆可预测拼配风味，画出想要的味道还能得到拼配方案和搭配食物建议。（日语界面）</p>
+        <p>比较13种经典咖啡豆六个风味维度的模拟器，可用雷达图预测两种豆拼配的味道。画出想要的味道，还能获得拼配建议。</p>
         <a class="b-link" href="https://yuichiro-morimoto.github.io/mamexmame/" target="_blank" rel="noopener">打开应用 →</a>
       </div>
       <div class="book">
         <div class="b-tag">ALARM / RANTAU</div>
+        <a href="https://yuichiro-morimoto.github.io/world-alarm/" target="_blank" rel="noopener"><img class="app-icon" src="/app-world-alarm.png" alt="用世界的聲音醒來"></a>
         <h3>用世界的聲音醒來</h3>
         <p>每次播放不同世界清晨實錄音的鬧鐘 App（Daybreak Atlas）</p>
         <a class="b-link" href="https://yuichiro-morimoto.github.io/world-alarm/" target="_blank" rel="noopener">打开应用 →</a>
       </div>
       <div class="book">
         <div class="b-tag">CHAT / HOBISAYA</div>
+        <a href="https://yuichiro-morimoto.github.io/hobisaya-ai/" target="_blank" rel="noopener"><img class="app-icon" src="/cat.png" alt="AI Molly"></a>
         <h3>AI Molly</h3>
         <p>白猫用 Hobisaya 的看待方式回答的聊天（日语）</p>
         <a class="b-link" href="https://yuichiro-morimoto.github.io/hobisaya-ai/" target="_blank" rel="noopener">打开应用 →</a>
@@ -724,39 +732,22 @@ html.jsa .rv.in{opacity:1;transform:none}
     </div>
   </div>
 </section>
-
-<!-- ============ THEMES ============ -->
-<section id="law">
+<section id="art">
   <div class="wrap">
-    <div class="law-box">
-      <div class="l-kicker">MOLLY'S LAW</div>
-            <h3>優點和缺點都是幻象</h3>
-      <p>優點和缺點並不是兩回事，而是同一個『特徵』。只要地點、時代或看的人不同，被稱為缺點的東西可以變成優點，優點也可能變成缺點。</p>
-      <h3 class="law-more">"思考"有兩種</h3>
-      <p>"思考"有兩種：在固定規則內變強的"思考A"，和質疑規則本身、創造新規則的"思考B"。把兩者混在"聰明"一詞裏，談話就會錯位。先把它們分成A和B，討論的分辨率就會提高。</p>
-      <h3 class="law-more">溝通力是「Force」</h3>
-      <p>溝通能力是一種像「原力」一樣的力量。正因爲它能輕易操縱他人，有時也會變成黑暗的力量。</p>
-            <h3 class="law-more">世界是一場「過家家」</h3>
-      <p>「社長」和「部長」都只是人們承擔的角色。世界建立在一層角色扮演之上，每個人都在扮演自己的部分。當你面對角色背後那個普通人時，對頭銜的恐懼就會消散。</p>
-      <h3 class="law-more">不存在「聰明」這個概念</h3>
-      <p>「聰明」無法用一把尺子衡量。記憶的能力、應用的能力、讀懂局勢的能力——各種能力是分開存在的，尺子變了，評價也會變。「聰明」這個概念本身就是一種幻想。</p>
-      <h3 class="law-more">和平不是風平浪靜，而是均衡</h3>
-      <p>和平不是萬物靜止的寧靜。世界一直在運動，一旦停止，就會終結。和平是衆多力量在運動中相互制衡的均衡狀態。</p>
-<h3 class="law-more">有一個既不是A也不是B的地方</h3>
-      <p>世界總喜歡把事物分成"不是A就是B"。但文科/理科這樣的劃分，只是爲了讓社會運轉的方便，並不是本質。</p>
-      <h3 class="law-more">我們所背負的不是意義，而是影響</h3>
-      <p>人們真正背負的不是『人生的意義』，而是自己給周圍人帶來的『影響』。無論是否有意，我們的言行都會傳給身邊的人，而我們生活的99%都會被再生產到這個世界中。該問的不是『這有意義嗎？』，而是『我正在傳遞怎樣的影響？』。</p>
-      <h3 class="law-more">有多少个截止日期，就有多少部作品</h3>
-      <p>截止日期是让作品「完成」的力量。没有截止日期，作品就会半途而废。有多少个截止日期，就有多少部完成并问世的作品。</p>
-      <h3 class="law-more">漂亮话只有在心有余裕时才能说</h3>
-      <p>漂亮话本身并没有错。只是，它只有在心有余裕时才能说出口。把它带进没有余裕的处境里，哪怕是对的，也会显得不合时宜。</p>
-      <h3 class="law-more">留下兩成的法則</h3>
-      <p>工作中「不想做的那兩成」，不是要消滅的對象，而是由自己刻意選擇留下的東西。就算消滅了討厭的工作，新的兩成又會變成「討厭」。正因如此，由自己選擇要留下哪兩成，纔是主導權所在。</p>
-      <h3 class="law-more">活着的意义有四种</h3>
-      <p>“活着的意义”可以用四个象限来整理：将来源轴（出生前就已决定／后天才开始怀抱）与对象轴（作为我个人／作为人类的一员）相乘。当人们谈论活着的意义却谈不到一起时，是因为彼此在谈不同象限的事。只要自觉自己在谈哪个象限，讨论中的错位就会大大减少。</p>
+    <div class="book-grid">
+      <div class="book">
+        <div class="b-tag">ART</div>
+        <div class="art-duo"><a href="https://morimotoyuic.base.shop/items/129743794" target="_blank" rel="noopener"><img src="/water1.jpg" alt="Water 1"><span>Water 1</span></a><a href="https://morimotoyuic.base.shop/items/67289621" target="_blank" rel="noopener"><img src="/nisshoku.jpg" alt="NISSHOKU"><span>NISSHOKU</span></a></div>
+        <h3>藝術作品</h3>
+        <p>繪畫與立體作品，正在 BASE 販售。</p>
+        <a class="b-link" href="https://morimotoyuic.base.shop/categories/7099223" target="_blank" rel="noopener">在 BASE 查看 →</a>
+      </div>
     </div>
   </div>
 </section>
+
+<!-- ============ THEMES ============ -->
+
 
 <!-- ============ BOOKS ============ -->
 <!-- ============ ART ============ -->
@@ -796,13 +787,7 @@ html.jsa .rv.in{opacity:1;transform:none}
           <p>月刊《宣伝會議》（日本的廣告專門雜誌）刊登的大獎專訪〈希望十年後能說「那是人生的轉捩點」〉的網路轉載（AdverTimes／宣伝會議線上版）。<a href="https://www.advertimes.com/20230428/article418132/" target="_blank" rel="noopener">AdverTimes 的專訪文章</a></p>
         </div>
       </li>
-      <li class="ach">
-        <div class="year">2023</div>
-        <div class="body">
-          <h3>榮獲第 60 屆「宣伝會議賞」大獎</h3>
-          <p>首次參賽即榮獲大獎。三浦工業的課題作品「『為什麼沒有熱水啦』『你為什麼覺得會有熱水』」。得獎專訪刊登於月刊《宣伝會議》2023 年 6 月號。<a href="https://www.advertimes.com/20230428/article418132/" target="_blank" rel="noopener">AdverTimes 的專訪文章</a></p>
-        </div>
-      </li>
+      
       <li class="ach">
         <div class="year">2023</div>
         <div class="body">
@@ -838,13 +823,7 @@ html.jsa .rv.in{opacity:1;transform:none}
           <p>由青山設計論壇主辦，主題「Portable Space」。摺疊燈與圍巾椅（軟質塑膠製，源自摺紙的發想）獲獎，並獲《The Japan Times》（2019 年 4 月 28 日）介紹。<a href="https://www.japantimes.co.jp/life/2019/04/28/style/design-winners-favorites/" target="_blank" rel="noopener">The Japan Times 的文章</a></p>
         </div>
       </li>
-      <li class="ach">
-        <div class="year">2019</div>
-        <div class="body">
-          <h3>於斯德哥爾摩傢俱燈飾展「Greenhouse」參展</h3>
-          <p>在瑞典斯德哥爾摩舉辦的傢俱與燈飾展「Stockholm Furniture &amp; Light Fair」（2019 年 2 月）的年輕設計師單元「Greenhouse」，展出照明作品「Jellyfish light」。<a href="https://www.musabi.ac.jp/topics/20181127_03_01/" target="_blank" rel="noopener">武藏野美術大學的 Topics 頁面</a></p>
-        </div>
-      </li>
+      
       <li class="ach">
         <div class="year">2017</div>
         <div class="body">
@@ -855,19 +834,7 @@ html.jsa .rv.in{opacity:1;transform:none}
     </ul>
   </div>
 </section>
-<section id="art">
-  <div class="wrap">
-    <div class="book-grid">
-      <div class="book">
-        <div class="b-tag">ART</div>
-        <div class="art-duo"><a href="https://morimotoyuic.base.shop/items/129743794" target="_blank" rel="noopener"><img src="/water1.jpg" alt="Water 1"><span>Water 1</span></a><a href="https://morimotoyuic.base.shop/items/67289621" target="_blank" rel="noopener"><img src="/nisshoku.jpg" alt="NISSHOKU"><span>NISSHOKU</span></a></div>
-        <h3>藝術作品</h3>
-        <p>繪畫與立體作品，正在 BASE 販售。</p>
-        <a class="b-link" href="https://morimotoyuic.base.shop/categories/7099223" target="_blank" rel="noopener">在 BASE 查看 →</a>
-      </div>
-    </div>
-  </div>
-</section>
+
 
 <!-- ============ CONTACT ============ -->
 <section id="contact">
