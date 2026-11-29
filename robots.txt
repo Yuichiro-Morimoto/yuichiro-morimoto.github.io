@@ -1,0 +1,55 @@
+# robots.txt — もりー / Molly 公式ホームページ
+# AIクローラー・AI検索クローラーを含め、全クローラーのアクセスを許可します。
+
+User-agent: *
+Allow: /
+
+# AI search / AI assistant crawlers (explicitly allowed)
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: CCBot
+Allow: /
+
+User-agent: cohere-ai
+Allow: /
+
+User-agent: Meta-ExternalAgent
+Allow: /
+
+User-agent: YouBot
+Allow: /
+
+User-agent: DuckAssistBot
+Allow: /
+
+Sitemap: https://yuichiro-morimoto.github.io/sitemap.xml
+
+# AI向け要約ファイル: https://yuichiro-morimoto.github.io/llms.txt
