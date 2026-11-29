@@ -251,6 +251,7 @@ nav a:hover{color:var(--ink);text-decoration:none}
 .profile-grid{display:grid;grid-template-columns:1fr;gap:6px}
 .profile-photo{width:190px;height:190px;object-fit:cover;border-radius:20px;display:block;margin:0 0 26px}
 .book-cover{width:170px;height:auto;display:block;margin-bottom:18px}
+.app-icon{width:120px;height:120px;object-fit:cover;border-radius:26px;display:block;margin-bottom:18px}
 .yp-covers{display:flex;gap:20px;flex-wrap:wrap}
 .yp-cover{width:128px}
 .art-duo{display:grid;grid-template-columns:1fr 1fr;gap:14px;max-width:560px;margin-bottom:18px}.art-duo a{display:block;text-decoration:none;color:inherit}.art-duo img{width:100%;aspect-ratio:4/5;object-fit:cover;display:block}.art-duo span{display:block;margin-top:8px;font-size:13px;color:#6b7280}
@@ -310,6 +311,7 @@ nav a:hover{color:var(--ink);text-decoration:none}
 }
 .law-box .l-kicker{font-size:11px;letter-spacing:.42em;color:var(--ink);font-weight:600;margin-bottom:18px}
 .law-box h3{font-size:clamp(20px,4.2vw,26px);font-weight:700;letter-spacing:.12em;margin-bottom:20px}
+#hobisaya .law-box h3{font-size:clamp(17px,3.6vw,22px)}
 .law-box p{font-size:15px;color:var(--muted);max-width:560px;margin:0 auto;line-height:2.05}
 @media(max-width:560px){.law-box{padding:52px 20px}}
 
@@ -517,7 +519,7 @@ html.jsa .rv.in{opacity:1;transform:none}
     <h2 class="sec-title">परिचय</h2>
     <img class="profile-photo" src="/profile.jpg" alt="खंडहरों में खड़े Molly">
     <div class="profile-grid">
-      <p>मैं <span class="hl">Molly</span> हूँ। मैं एक दार्शनिक हूँ और दो गतिविधियाँ चलाता हूँ: «HOBISAYA» और «RANTAU»।</p>
+      <p>मैं <span class="hl">Molly</span> हूँ। दो गतिविधियाँ चलाता हूँ: «HOBISAYA» और «RANTAU»।</p>
       <p>«HOBISAYA» एक ऐसी गतिविधि है, जो मौजूदा मूल्यों पर सवाल उठाती है और चीज़ों को देखने का एक अलग नज़रिया पेश करके, दूसरों के पैमानों से उतरकर अपने चुनावों से जीने की सोच को तलाशती है।</p>
       <p>«RANTAU» एक ऐसी गतिविधि है, जो उत्प्रेरक बनने का लक्ष्य रखती है: दुनिया की जगहों की यात्रा करके और वहाँ के लोगों के जीवन व संस्कृति को जैसा है वैसा साझा करके, यह देखने वालों की स्थिर धारणाओं को हिलाने का प्रयास करती है।</p>
     </div>
@@ -632,34 +634,37 @@ html.jsa .rv.in{opacity:1;transform:none}
       
       <a href="https://www.amazon.com/dp/B0HS71WVY5" target="_blank" rel="noopener"><image href="../book-hobisaya.jpg" x="474" y="548" width="132" height="188"/><rect x="474" y="548" width="132" height="188" fill="none" stroke="#0F1596" stroke-width="2"/><text x="628" y="622" font-size="25" font-weight="700" fill="#0F1596">पुस्तक "HOBISAYA"</text><text x="628" y="652" font-size="21" fill="#222222">सिद्धांतों का संग्रह</text></a>
       </svg></div>
-      <div class="link-grid">
-      <a class="link-card" href="https://stand.fm/channels/687f93ed2d8270496ec18d41/letter" target="_blank" rel="noopener">
-        <span class="l-arrow">→</span>
-        <div class="l-name">पत्र｜stand.fm Letter</div>
-        <div class="l-desc">पॉडकास्ट के लिए पत्र और सवाल यहाँ भेजें — पत्रों का हमेशा स्वागत है</div>
-      </a>
-
-      <a class="link-card" href="https://medium.com/@molly.hobisaya" target="_blank" rel="noopener">
-        <span class="l-arrow">→</span>
-        <div class="l-name">Medium</div>
-        <div class="l-desc">हर सप्ताह अंग्रेज़ी निबंध</div>
-      </a>
-      <a class="link-card" href="https://www.youtube.com/playlist?list=PL0a3grFpJiXozPLUQfHsiFO2tWbHLJ1iO" target="_blank" rel="noopener">
-        <span class="l-arrow">→</span>
-        <div class="l-name">YouTube</div>
-        <div class="l-desc">पॉडकास्ट और यात्रा का मुख्य चैनल</div>
-      </a>
-      <a class="link-card" href="https://yuichiro-morimoto.github.io/hobisaya-ai/" target="_blank" rel="noopener">
-        <span class="l-arrow">→</span>
-        <div class="l-name">AI Molly</div>
-        <div class="l-desc">एक चैट जहाँ सफ़ेद बिल्ली होबिसाया के देखने के तरीकों से जवाब देती है (जापानी में)</div>
-      </a>
-      <a class="link-card" href="https://hobisaya.beehiiv.com/" target="_blank" rel="noopener">
-        <span class="l-arrow">→</span>
-        <div class="l-name">न्यूज़लेटर｜HOBISAYA Letter</div>
-        <div class="l-desc">हफ़्ते में एक बार, उस हफ़्ते के प्रकाशनों से जीवन के संकेत</div>
-      </a>
+      <section id="law">
+  <div class="wrap">
+    <div class="law-box">
+      <div class="l-kicker">MOLLY'S LAW</div>
+            <h3>मज़बूतियाँ और कमज़ोरियाँ एक भ्रम हैं</h3>
+      <p>मज़बूतियाँ और कमज़ोरियाँ अलग-अलग चीज़ें नहीं हैं — वे एक ही 'विशेषता' हैं। जगह, समय या देखने वाला बदल जाए, तो जिसे कमज़ोरी कहा गया था वह मज़बूती बन सकती है, और मज़बूती कमज़ोरी में बदल सकती है।</p>
+      <h3 class="law-more">'सोचना' दो तरह का होता है</h3>
+      <p>'सोचना' दो तरह का होता है: 'सोचना A', जो तय नियमों के भीतर मज़बूत होता है, और 'सोचना B', जो नियमों पर ही सवाल उठाता है और नए नियम बनाता है। दोनों को एक ही शब्द 'होशियार' में मिला देने से बातचीत भटक जाती है। पहले इन्हें A और B में बाँटकर देखिए, बातचीत की स्पष्टता बढ़ जाएगी।</p>
+      <h3 class="law-more">संवाद क्षमता एक Force है</h3>
+      <p>संवाद कौशल "Force" जैसी एक शक्ति है। क्योंकि इससे दूसरों को आसानी से नियंत्रित किया जा सकता है, यह शक्ति कभी-कभी अंधेरे पक्ष में भी बदल सकती है।</p>
+            <h3 class="law-more">दुनिया एक "भूमिका-खेल" है</h3>
+      <p>"अध्यक्ष" और "प्रबंधक" सिर्फ़ भूमिकाएँ हैं जो लोग निभाते हैं। दुनिया भूमिका-खेल की एक परत पर बनी है, जहाँ हर कोई अपना हिस्सा निभाता है। भूमिका के पीछे के आम इंसान का सामना करने पर पदवियों का डर घुल जाता है।</p>
+      <h3 class="law-more">"होशियार" जैसी कोई अवधारणा नहीं है</h3>
+      <p>"होशियार" को एक ही पैमाने से नहीं मापा जा सकता। याद करने की शक्ति, लागू करने की शक्ति, स्थिति को पढ़ने की शक्ति — क्षमताएँ अलग-अलग मौजूद हैं, और पैमाना बदलने से फ़ैसला भी बदलता है। "होशियार" की अवधारणा स्वयं एक भ्रम है।</p>
+      <h3 class="law-more">शांति ठहराव नहीं, संतुलन है</h3>
+      <p>शांति किसी रुकी हुई दुनिया की ख़ामोशी नहीं है। दुनिया चलती रहती है, और अगर वह रुक जाए तो ख़त्म हो जाएगी। शांति गति में मौजूद कई शक्तियों का संतुलन है जो एक-दूसरे को रोके रखती हैं।</p>
+<h3 class="law-more">एक जगह ऐसी भी है जो न A है न B</h3>
+      <p>दुनिया हर चीज़ को "A नहीं तो B" में बाँटना पसंद करती है। लेकिन मानविकी/विज्ञान जैसे विभाजन समाज को चलाने की सुविधा मात्र हैं, सार नहीं।</p>
+      <h3 class="law-more">हम जो ढोते हैं वह अर्थ नहीं, प्रभाव है</h3>
+      <p>लोग असल में जो ढोते हैं वह 'जीवन का अर्थ' नहीं है, बल्कि वह 'प्रभाव' है जो वे अपने आसपास के लोगों पर डालते हैं। चाहें या न चाहें, हमारे शब्द और काम करीबी लोगों तक पहुँचते हैं, और हमारे जीवन का 99% दुनिया में पुनः उत्पादित होता रहता है। सवाल यह नहीं है कि 'क्या इसका कोई अर्थ है?', सवाल यह है कि 'मैं कैसा प्रभाव आगे बढ़ा रहा हूँ?'।</p>
+      <h3 class="law-more">जितनी समय-सीमाएँ, उतनी कृतियाँ</h3>
+      <p>समय-सीमा वह शक्ति है जो किसी कृति को "समाप्त" करती है। समय-सीमा के बिना कृति अधूरी रह जाती है। जितनी समय-सीमाएँ होती हैं, उतनी ही पूर्ण होकर प्रकाशित कृतियाँ बनती हैं।</p>
+      <h3 class="law-more">सुंदर बातें तभी कही जा सकती हैं जब मन में गुंजाइश हो</h3>
+      <p>सुंदर बातें अपने आप में बुरी नहीं हैं। बस, वे तभी कही जा सकती हैं जब मन में गुंजाइश हो। बिना गुंजाइश वाली स्थिति में उन्हें ले जाने से वे सही होते हुए भी बेमौक़ा लगती हैं।</p>
+      <h3 class="law-more">20% छोड़ने का नियम</h3>
+      <p>काम में «जो 20% आप नहीं करना चाहते», वह हटाने की चीज़ नहीं है, बल्कि खुद चुनकर छोड़ने की चीज़ है। नापसंद काम हटा भी दें तो नए 20% «नापसंद» बन जाते हैं। इसीलिए बागडोर इसमें है कि कौन-से 20% छोड़ने हैं, यह आप खुद चुनें।</p>
+      <h3 class="law-more">जीवन के अर्थ के चार प्रकार हैं</h3>
+      <p>“जीवन के अर्थ” को चार चतुर्थांशों में व्यवस्थित किया जा सकता है — मूल के अक्ष (जन्म से पहले तय / बाद में अपनाया गया) को दायरे के अक्ष (मेरे लिए एक व्यक्ति के रूप में / मेरे लिए मानवता के सदस्य के रूप में) से गुणा करके। जीवन के अर्थ पर बातचीत इसलिए मेल नहीं खाती क्योंकि हर कोई अलग चतुर्थांश से बोल रहा होता है। केवल यह जानने से कि आप किस चतुर्थांश से बोल रहे हैं, चर्चा की असंगति बहुत कम हो जाती है।</p>
     </div>
+  </div>
+</section>
     <div class="support-box">
       <h3>HOBISAYA का समर्थन करें</h3>
       <p>यह समर्थन किसी बदले की अपेक्षा से नहीं है — यह स्वयं इस गतिविधि के लिए समर्थन है। पॉडकास्ट और वीडियो हमेशा मुफ़्त और खुले रहेंगे। धन्यवाद स्वरूप, सदस्यों को नई किताबों की अग्रिम सूचना और पांडुलिपियों तक शीघ्र पहुंच भी मिलती है।सदस्य वे लोग हैं जो मेरे साथ होबिसाया के देखने के तरीकों को थामे रहते हैं।</p>
@@ -705,18 +710,21 @@ html.jsa .rv.in{opacity:1;transform:none}
     <div class="book-grid">
       <div class="book">
         <div class="b-tag">COFFEE</div>
+        <a href="https://yuichiro-morimoto.github.io/mamexmame/" target="_blank" rel="noopener"><img class="app-icon" src="/app-mamexmame.png" alt="MAME×MAME"></a>
         <h3>MAME×MAME</h3>
-        <p>एक सिम्युलेटर जो ब्लू माउंटेन, किलिमंजारो समेत 10 क्लासिक बीन्स के स्वाद की तुलना छह अक्षों पर करता है: कड़वाहट, अम्लता, मिठास, गाढ़ापन, सुगंध और साफ़पन। दो बीन्स को अनुपात में मिलाकर स्वाद का रडार चार्ट अनुमान लगाएँ, या मनचाहा स्वाद बनाएँ और ब्लेंड सुझाव व उपयुक्त भोजन पाएँ। (इंटरफ़ेस जापानी में)</p>
+        <p>एक सिम्युलेटर जो 13 क्लासिक कॉफ़ी बीन्स की तुलना छह स्वाद-अक्षों पर करता है और दो बीन्स के मिश्रण का स्वाद रडार चार्ट पर अनुमानित करता है। मनचाहा स्वाद बनाएं, यह उपयुक्त मिश्रण सुझाता है।</p>
         <a class="b-link" href="https://yuichiro-morimoto.github.io/mamexmame/" target="_blank" rel="noopener">ऐप खोलें →</a>
       </div>
       <div class="book">
         <div class="b-tag">ALARM / RANTAU</div>
+        <a href="https://yuichiro-morimoto.github.io/world-alarm/" target="_blank" rel="noopener"><img class="app-icon" src="/app-world-alarm.png" alt="दुनिया की आवाज़ों के साथ जागना"></a>
         <h3>दुनिया की आवाज़ों के साथ जागना</h3>
         <p>एक अलार्म ऐप जिसमें दुनिया की सुबहों की असली रिकॉर्डिंग हर बार बदलती है (Daybreak Atlas)</p>
         <a class="b-link" href="https://yuichiro-morimoto.github.io/world-alarm/" target="_blank" rel="noopener">ऐप खोलें →</a>
       </div>
       <div class="book">
         <div class="b-tag">CHAT / HOBISAYA</div>
+        <a href="https://yuichiro-morimoto.github.io/hobisaya-ai/" target="_blank" rel="noopener"><img class="app-icon" src="/cat.png" alt="AI Molly"></a>
         <h3>AI Molly</h3>
         <p>एक चैट जहाँ सफ़ेद बिल्ली होबिसाया के देखने के तरीकों से जवाब देती है (जापानी में)</p>
         <a class="b-link" href="https://yuichiro-morimoto.github.io/hobisaya-ai/" target="_blank" rel="noopener">ऐप खोलें →</a>
@@ -724,39 +732,22 @@ html.jsa .rv.in{opacity:1;transform:none}
     </div>
   </div>
 </section>
-
-<!-- ============ THEMES ============ -->
-<section id="law">
+<section id="art">
   <div class="wrap">
-    <div class="law-box">
-      <div class="l-kicker">MOLLY'S LAW</div>
-            <h3>मज़बूतियाँ और कमज़ोरियाँ एक भ्रम हैं</h3>
-      <p>मज़बूतियाँ और कमज़ोरियाँ अलग-अलग चीज़ें नहीं हैं — वे एक ही 'विशेषता' हैं। जगह, समय या देखने वाला बदल जाए, तो जिसे कमज़ोरी कहा गया था वह मज़बूती बन सकती है, और मज़बूती कमज़ोरी में बदल सकती है।</p>
-      <h3 class="law-more">'सोचना' दो तरह का होता है</h3>
-      <p>'सोचना' दो तरह का होता है: 'सोचना A', जो तय नियमों के भीतर मज़बूत होता है, और 'सोचना B', जो नियमों पर ही सवाल उठाता है और नए नियम बनाता है। दोनों को एक ही शब्द 'होशियार' में मिला देने से बातचीत भटक जाती है। पहले इन्हें A और B में बाँटकर देखिए, बातचीत की स्पष्टता बढ़ जाएगी।</p>
-      <h3 class="law-more">संवाद क्षमता एक Force है</h3>
-      <p>संवाद कौशल "Force" जैसी एक शक्ति है। क्योंकि इससे दूसरों को आसानी से नियंत्रित किया जा सकता है, यह शक्ति कभी-कभी अंधेरे पक्ष में भी बदल सकती है।</p>
-            <h3 class="law-more">दुनिया एक "भूमिका-खेल" है</h3>
-      <p>"अध्यक्ष" और "प्रबंधक" सिर्फ़ भूमिकाएँ हैं जो लोग निभाते हैं। दुनिया भूमिका-खेल की एक परत पर बनी है, जहाँ हर कोई अपना हिस्सा निभाता है। भूमिका के पीछे के आम इंसान का सामना करने पर पदवियों का डर घुल जाता है।</p>
-      <h3 class="law-more">"होशियार" जैसी कोई अवधारणा नहीं है</h3>
-      <p>"होशियार" को एक ही पैमाने से नहीं मापा जा सकता। याद करने की शक्ति, लागू करने की शक्ति, स्थिति को पढ़ने की शक्ति — क्षमताएँ अलग-अलग मौजूद हैं, और पैमाना बदलने से फ़ैसला भी बदलता है। "होशियार" की अवधारणा स्वयं एक भ्रम है।</p>
-      <h3 class="law-more">शांति ठहराव नहीं, संतुलन है</h3>
-      <p>शांति किसी रुकी हुई दुनिया की ख़ामोशी नहीं है। दुनिया चलती रहती है, और अगर वह रुक जाए तो ख़त्म हो जाएगी। शांति गति में मौजूद कई शक्तियों का संतुलन है जो एक-दूसरे को रोके रखती हैं।</p>
-<h3 class="law-more">एक जगह ऐसी भी है जो न A है न B</h3>
-      <p>दुनिया हर चीज़ को "A नहीं तो B" में बाँटना पसंद करती है। लेकिन मानविकी/विज्ञान जैसे विभाजन समाज को चलाने की सुविधा मात्र हैं, सार नहीं।</p>
-      <h3 class="law-more">हम जो ढोते हैं वह अर्थ नहीं, प्रभाव है</h3>
-      <p>लोग असल में जो ढोते हैं वह 'जीवन का अर्थ' नहीं है, बल्कि वह 'प्रभाव' है जो वे अपने आसपास के लोगों पर डालते हैं। चाहें या न चाहें, हमारे शब्द और काम करीबी लोगों तक पहुँचते हैं, और हमारे जीवन का 99% दुनिया में पुनः उत्पादित होता रहता है। सवाल यह नहीं है कि 'क्या इसका कोई अर्थ है?', सवाल यह है कि 'मैं कैसा प्रभाव आगे बढ़ा रहा हूँ?'।</p>
-      <h3 class="law-more">जितनी समय-सीमाएँ, उतनी कृतियाँ</h3>
-      <p>समय-सीमा वह शक्ति है जो किसी कृति को "समाप्त" करती है। समय-सीमा के बिना कृति अधूरी रह जाती है। जितनी समय-सीमाएँ होती हैं, उतनी ही पूर्ण होकर प्रकाशित कृतियाँ बनती हैं।</p>
-      <h3 class="law-more">सुंदर बातें तभी कही जा सकती हैं जब मन में गुंजाइश हो</h3>
-      <p>सुंदर बातें अपने आप में बुरी नहीं हैं। बस, वे तभी कही जा सकती हैं जब मन में गुंजाइश हो। बिना गुंजाइश वाली स्थिति में उन्हें ले जाने से वे सही होते हुए भी बेमौक़ा लगती हैं।</p>
-      <h3 class="law-more">20% छोड़ने का नियम</h3>
-      <p>काम में «जो 20% आप नहीं करना चाहते», वह हटाने की चीज़ नहीं है, बल्कि खुद चुनकर छोड़ने की चीज़ है। नापसंद काम हटा भी दें तो नए 20% «नापसंद» बन जाते हैं। इसीलिए बागडोर इसमें है कि कौन-से 20% छोड़ने हैं, यह आप खुद चुनें।</p>
-      <h3 class="law-more">जीवन के अर्थ के चार प्रकार हैं</h3>
-      <p>“जीवन के अर्थ” को चार चतुर्थांशों में व्यवस्थित किया जा सकता है — मूल के अक्ष (जन्म से पहले तय / बाद में अपनाया गया) को दायरे के अक्ष (मेरे लिए एक व्यक्ति के रूप में / मेरे लिए मानवता के सदस्य के रूप में) से गुणा करके। जीवन के अर्थ पर बातचीत इसलिए मेल नहीं खाती क्योंकि हर कोई अलग चतुर्थांश से बोल रहा होता है। केवल यह जानने से कि आप किस चतुर्थांश से बोल रहे हैं, चर्चा की असंगति बहुत कम हो जाती है।</p>
+    <div class="book-grid">
+      <div class="book">
+        <div class="b-tag">ART</div>
+        <div class="art-duo"><a href="https://morimotoyuic.base.shop/items/129743794" target="_blank" rel="noopener"><img src="/water1.jpg" alt="Water 1"><span>Water 1</span></a><a href="https://morimotoyuic.base.shop/items/67289621" target="_blank" rel="noopener"><img src="/nisshoku.jpg" alt="NISSHOKU"><span>NISSHOKU</span></a></div>
+        <h3>कलाकृतियाँ</h3>
+        <p>पेंटिंग और कला-वस्तुएँ BASE पर बिक्री के लिए उपलब्ध हैं।</p>
+        <a class="b-link" href="https://morimotoyuic.base.shop/categories/7099223" target="_blank" rel="noopener">BASE पर देखें →</a>
+      </div>
     </div>
   </div>
 </section>
+
+<!-- ============ THEMES ============ -->
+
 
 <!-- ============ BOOKS ============ -->
 <!-- ============ ART ============ -->
@@ -796,13 +787,7 @@ html.jsa .rv.in{opacity:1;transform:none}
           <p>मासिक पत्रिका Senden Kaigi (जापानी विज्ञापन व्यापार पत्रिका) में छपा ग्रैंड प्रिक्स विजेता का साक्षात्कार — «ताकि दस साल बाद कह सकूँ कि वह मेरे जीवन का मोड़ था» — वेब पर पुनः प्रकाशित (AdverTimes / Senden Kaigi online)। <a href="https://www.advertimes.com/20230428/article418132/" target="_blank" rel="noopener">AdverTimes का साक्षात्कार लेख</a></p>
         </div>
       </li>
-      <li class="ach">
-        <div class="year">2023</div>
-        <div class="body">
-          <h3>60वें «Senden Kaigi Award» में ग्रैंड प्रिक्स</h3>
-          <p>पहली ही प्रविष्टि में ग्रैंड प्रिक्स। Miura Kogyo के विषय पर बनाई रचना: «“गरम पानी क्यों नहीं आ रहा” “तुम्हें क्यों लगता है कि आना चाहिए”»। विजेता का साक्षात्कार मासिक पत्रिका Senden Kaigi के जून 2023 अंक में छपा। <a href="https://www.advertimes.com/20230428/article418132/" target="_blank" rel="noopener">AdverTimes का साक्षात्कार लेख</a></p>
-        </div>
-      </li>
+      
       <li class="ach">
         <div class="year">2023</div>
         <div class="body">
@@ -838,13 +823,7 @@ html.jsa .rv.in{opacity:1;transform:none}
           <p>Aoyama Design Forum द्वारा आयोजित, विषय «Portable Space»। एक मुड़ने वाला लैंप और स्कार्फ़ चेयर (नरम विनाइल से बनी, ओरिगामी के विचार से) पुरस्कृत हुईं और The Japan Times (28 अप्रैल 2019) में पेश की गईं। <a href="https://www.japantimes.co.jp/life/2019/04/28/style/design-winners-favorites/" target="_blank" rel="noopener">The Japan Times का लेख</a></p>
         </div>
       </li>
-      <li class="ach">
-        <div class="year">2019</div>
-        <div class="body">
-          <h3>Stockholm Furniture & Light Fair की “Greenhouse” में प्रदर्शनी</h3>
-          <p>स्वीडन के स्टॉकहोम में होने वाले फ़र्नीचर और प्रकाश मेले Stockholm Furniture &amp; Light Fair (फ़रवरी 2019) के युवा डिज़ाइनर वर्ग “Greenhouse” में प्रकाश कृति “Jellyfish light” प्रदर्शित की।<a href="https://www.musabi.ac.jp/topics/20181127_03_01/" target="_blank" rel="noopener">Musashino Art University का Topics पेज (जापानी में)</a></p>
-        </div>
-      </li>
+      
       <li class="ach">
         <div class="year">2017</div>
         <div class="body">
@@ -855,19 +834,7 @@ html.jsa .rv.in{opacity:1;transform:none}
     </ul>
   </div>
 </section>
-<section id="art">
-  <div class="wrap">
-    <div class="book-grid">
-      <div class="book">
-        <div class="b-tag">ART</div>
-        <div class="art-duo"><a href="https://morimotoyuic.base.shop/items/129743794" target="_blank" rel="noopener"><img src="/water1.jpg" alt="Water 1"><span>Water 1</span></a><a href="https://morimotoyuic.base.shop/items/67289621" target="_blank" rel="noopener"><img src="/nisshoku.jpg" alt="NISSHOKU"><span>NISSHOKU</span></a></div>
-        <h3>कलाकृतियाँ</h3>
-        <p>पेंटिंग और कला-वस्तुएँ BASE पर बिक्री के लिए उपलब्ध हैं।</p>
-        <a class="b-link" href="https://morimotoyuic.base.shop/categories/7099223" target="_blank" rel="noopener">BASE पर देखें →</a>
-      </div>
-    </div>
-  </div>
-</section>
+
 
 <!-- ============ CONTACT ============ -->
 <section id="contact">
