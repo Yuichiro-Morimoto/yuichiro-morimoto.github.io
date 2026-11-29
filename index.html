@@ -341,8 +341,10 @@ a:hover .app-icon{transform:translateY(-4px) scale(1.05);box-shadow:0 14px 28px 
 .support-box .b-link{display:inline-block;font-size:14px;font-weight:600;letter-spacing:.04em;margin-top:16px}
 .illo{display:block;height:auto}
 .illo-speaking{width:140px;margin:2px auto 22px}
-.support-box .illo-support{float:right;width:140px;margin:2px 0 10px 20px}
-@media(max-width:560px){.illo-speaking{width:120px}.support-box .illo-support{width:120px;margin-left:14px}}
+.support-box.has-illo{display:flex;gap:28px;align-items:flex-start}
+.support-box.has-illo .support-text{flex:1;min-width:0}
+.support-box.has-illo .illo-support{width:200px;flex-shrink:0;margin:2px 0 0}
+@media(max-width:560px){.illo-speaking{width:120px}.support-box.has-illo{flex-direction:column;gap:18px}.support-box.has-illo .illo-support{width:160px;margin:0 auto}}
 
 /* ---------- links ---------- */
 .link-grid{display:grid;grid-template-columns:1fr;gap:0}
@@ -885,11 +887,13 @@ details.law-fold[open]>summary::after,details.ach-fold[open]>summary::after{cont
     </div>
   </div>
 </section>
-    <div class="support-box">
-      <img class="illo illo-support" src="/illo-support.png" alt="支援のイラスト">
+    <div class="support-box has-illo">
+      <div class="support-text">
       <h3>HOBISAYAを支援する</h3>
       <p>支援は、対価のためではなく、活動そのものへの支援です。ポッドキャストも動画も、発信はこれからも無料で開いていきます。メンバーには、お礼に新刊の先行案内や原稿公開もあります。メンバーは、ホビサヤの『物事の見方』を一緒に持ち続けてくれる人たちです。</p>
       <a class="b-link" href="https://note.com/yuichiro_morimo/membership" target="_blank" rel="noopener">メンバーシップで支援する →</a>
+      </div>
+      <img class="illo illo-support" src="/illo-support.png" alt="支援のイラスト">
     </div>
     <div class="support-box clip-box">
       <h3>切り抜きについて</h3>
