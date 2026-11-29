@@ -251,6 +251,7 @@ nav a:hover{color:var(--ink);text-decoration:none}
 .profile-grid{display:grid;grid-template-columns:1fr;gap:6px}
 .profile-photo{width:190px;height:190px;object-fit:cover;border-radius:20px;display:block;margin:0 0 26px}
 .book-cover{width:170px;height:auto;display:block;margin-bottom:18px}
+.app-icon{width:120px;height:120px;object-fit:cover;border-radius:26px;display:block;margin-bottom:18px}
 .yp-covers{display:flex;gap:20px;flex-wrap:wrap}
 .yp-cover{width:128px}
 .art-duo{display:grid;grid-template-columns:1fr 1fr;gap:14px;max-width:560px;margin-bottom:18px}.art-duo a{display:block;text-decoration:none;color:inherit}.art-duo img{width:100%;aspect-ratio:4/5;object-fit:cover;display:block}.art-duo span{display:block;margin-top:8px;font-size:13px;color:#6b7280}
@@ -310,6 +311,7 @@ nav a:hover{color:var(--ink);text-decoration:none}
 }
 .law-box .l-kicker{font-size:11px;letter-spacing:.42em;color:var(--ink);font-weight:600;margin-bottom:18px}
 .law-box h3{font-size:clamp(20px,4.2vw,26px);font-weight:700;letter-spacing:.12em;margin-bottom:20px}
+#hobisaya .law-box h3{font-size:clamp(17px,3.6vw,22px)}
 .law-box p{font-size:15px;color:var(--muted);max-width:560px;margin:0 auto;line-height:2.05}
 @media(max-width:560px){.law-box{padding:52px 20px}}
 
@@ -517,7 +519,7 @@ html.jsa .rv.in{opacity:1;transform:none}
     <h2 class="sec-title">プロフィール</h2>
     <img class="profile-photo" src="/profile.jpg" alt="遺跡に立つもりー">
     <div class="profile-grid">
-      <p>哲学屋として、「HOBISAYA」と「RANTAU」、2つの活動をしています</p>
+      <p>「HOBISAYA」と「RANTAU」、2つの活動をしています</p>
       <p>「HOBISAYA」は、既存の価値観に疑問を呈し、それとは異なる物事の見方を示すことで、他人の物差しから降り、自分の選択で生きるための考え方を探る活動です</p>
       <p>「RANTAU」は、世界を訪問し、その土地の人の暮らしや文化をありのまま発信することで、見る人の固定観念に揺らぎを与える呼び水になることを目指す活動です</p>
     </div>
@@ -632,28 +634,37 @@ html.jsa .rv.in{opacity:1;transform:none}
       
       <a href="https://www.amazon.co.jp/dp/B0HS7X8HHV?tag=hpsite-22" target="_blank" rel="noopener"><image href="book-hobisaya.jpg" x="474" y="548" width="132" height="188"/><rect x="474" y="548" width="132" height="188" fill="none" stroke="#0F1596" stroke-width="2"/><text x="628" y="622" font-size="25" font-weight="700" fill="#0F1596">書籍『ホビサヤ』</text><text x="628" y="652" font-size="21" fill="#222222">一定数の理論まとめ</text></a>
       </svg></div>
-      <div class="link-grid">
-      <a class="link-card" href="https://stand.fm/channels/687f93ed2d8270496ec18d41/letter" target="_blank" rel="noopener">
-        <span class="l-arrow">→</span>
-        <div class="l-name">お便り｜stand.fm レター</div>
-        <div class="l-desc">僕は哲学屋です。論破でも、正論でも、医療でも、根性論でもなく、物事の"見方"を変えることで、あなたの課題に寄り添います。お便り・質問はこちらから</div>
-      </a>
-      <a class="link-card" href="https://www.youtube.com/playlist?list=PL0a3grFpJiXozPLUQfHsiFO2tWbHLJ1iO" target="_blank" rel="noopener">
-        <span class="l-arrow">→</span>
-        <div class="l-name">YouTube</div>
-        <div class="l-desc">ポッドキャストと旅のメインチャンネル</div>
-      </a>
-      <a class="link-card" href="https://yuichiro-morimoto.github.io/hobisaya-ai/" target="_blank" rel="noopener">
-        <span class="l-arrow">→</span>
-        <div class="l-name">AIもりー</div>
-        <div class="l-desc">白猫に相談すると、もりーの『物事の見方』を返してくれるチャット</div>
-      </a>
-      <a class="link-card" href="https://hobisaya.beehiiv.com/" target="_blank" rel="noopener">
-        <span class="l-arrow">→</span>
-        <div class="l-name">ニュースレター｜ホビサヤ Letter</div>
-        <div class="l-desc">1週間の発信から、生き方のヒントを週1回お届け</div>
-      </a>
+      <section id="law">
+  <div class="wrap">
+    <div class="law-box">
+      <div class="l-kicker">MOLLY'S LAW</div>
+            <h3>長所・短所は幻想</h3>
+      <p>長所と短所は、別々のものではなく同じ「特徴」です。場所や時代、見る側が変われば、短所と呼ばれたものが長所に、長所が短所に入れ替わります。</p>
+      <h3 class="law-more">「考える」には2種類ある</h3>
+      <p>「考える」には、決まったルールの中で強くなる「考えるA」と、ルールそのものを疑い、新しく作る「考えるB」があります。「頭がいい」という一言で混ぜてしまうと、話が噛み合わなくなります。まずAとBに分けてみることで、議論の解像度が上がります。</p>
+      <h3 class="law-more">コミュ力はフォース</h3>
+      <p>コミュ力は「フォース」のような力です。他人を容易に操作できる故、時にダークにもなりうる力です。</p>
+            <h3 class="law-more">世界は「おままごと」</h3>
+      <p>「社長」も「部長」も、みんなが引き受けた役割にすぎない。世界は、役割を演じ合う「おままごと」の層で成り立っている。役割の向こう側にいる、ただの人間として向き合えば、肩書きへの恐れはほどけていく。</p>
+      <h3 class="law-more">「頭が良い」という概念はない</h3>
+      <p>「頭が良い」を一つの物差しで測ることはできない。覚える力、応用する力、読み取る力。能力はバラバラに存在し、物差しが変われば評価も変わる。「頭が良い」という概念自体が幻想である。</p>
+      <h3 class="law-more">平和とは凪ではなく均衡</h3>
+      <p>平和は、すべてが止まった静かな「凪」ではない。世界は常に動き続け、止まれば終わってしまう。いろいろな力が動きながら釣り合っている「均衡」こそが、平和の姿である。</p>
+<h3 class="law-more">AでもBでもない場所がある</h3>
+      <p>世の中は「AでなければB」と２つに分けたがりますが、文系／理系のような区分は社会を回すための便宜にすぎず、本質ではありません。</p>
+      <h3 class="law-more">抱えているのは、意味じゃなくて影響</h3>
+      <p>人が抱えているのは『生きる意味』ではなく、自分が周囲に与えてしまう『影響』のほうです。意図しなくても言動は身近な人へ伝わり、自分の生活の99%は世の中に再生産されていきます。問うべきは『意味があるか』ではなく、『どんな影響を渡しているか』です。</p>
+      <h3 class="law-more">締め切りの数だけ作品ができる</h3>
+      <p>締め切りは、作品を「終わらせる」力です。締め切りがなければ、作りかけのまま止まってしまいます。締め切りの数だけ、完成して世に出る作品が生まれます。</p>
+      <h3 class="law-more">綺麗事は、心に余裕がある時にだけ言える</h3>
+      <p>綺麗事そのものが悪いのではありません。ただ、それを言えるのは心に余裕がある時だけです。余裕のない状況に綺麗事を持ち込むと、正しくても場違いになってしまいます。</p>
+      <h3 class="law-more">2割残しの法則</h3>
+      <p>仕事の中の「やりたくない2割」は、消す対象ではなく、あえて残すものとして自分で選ぶ。嫌な仕事を消しても、新たに2割が「嫌」になる。だからこそ、残す2割を自分で選ぶことに主導権があります。</p>
+      <h3 class="law-more">生きる意味は4種類</h3>
+      <p>「生きる意味」は、由来の軸（生まれる前から決まっていた／後天的に抱き始めた）と対象の軸（私個人として／人類の一員として）を掛け合わせた4象限で整理できる。「生きる意味」の話が噛み合わないのは、相手と違う象限の話をしているから。自分がどの象限の話をしているのかを自覚するだけで、議論のすれ違いは大きく減る。</p>
     </div>
+  </div>
+</section>
     <div class="support-box">
       <h3>HOBISAYAを支援する</h3>
       <p>支援は、対価のためではなく、活動そのものへの支援です。ポッドキャストも動画も、発信はこれからも無料で開いていきます。メンバーには、お礼に新刊の先行案内や原稿公開もあります。メンバーは、ホビサヤの『物事の見方』を一緒に持ち続けてくれる人たちです。</p>
@@ -699,18 +710,21 @@ html.jsa .rv.in{opacity:1;transform:none}
     <div class="book-grid">
       <div class="book">
         <div class="b-tag">COFFEE</div>
+        <a href="https://yuichiro-morimoto.github.io/mamexmame/" target="_blank" rel="noopener"><img class="app-icon" src="/app-mamexmame.png" alt="マメ×マメ"></a>
         <h3>マメ×マメ</h3>
-        <p>ブルーマウンテンやキリマンジャロなど、定番10銘柄の味わいを、苦味・酸味・甘み・コク・香り・すっきりの6つの軸で見比べられるシミュレーターです。豆を2種類まで比率で組み合わせると、ブレンド後の味をレーダーチャートで予測。逆に、飲みたい味をチャートで描くと、ぴったりのブレンド案と、合う料理まで提案します。焙煎度やお湯の温度による味の変化も試せます。気に入ったブレンドの豆は、そのまま購入ページへ進めます。</p>
+        <p>13銘柄の味わいを6つの軸で見比べ、2種を混ぜたブレンドの味をレーダーチャートで予測するシミュレーター。飲みたい味を描くと、合うブレンド案も提案します。</p>
         <a class="b-link" href="https://yuichiro-morimoto.github.io/mamexmame/" target="_blank" rel="noopener">アプリを開く →</a>
       </div>
       <div class="book">
         <div class="b-tag">ALARM / RANTAU</div>
+        <a href="https://yuichiro-morimoto.github.io/world-alarm/" target="_blank" rel="noopener"><img class="app-icon" src="/app-world-alarm.png" alt="世界の音で目覚める（Daybreak Atlas）"></a>
         <h3>世界の音で目覚める（Daybreak Atlas）</h3>
         <p>世界の朝の実録音が、毎回変わるアラームアプリです。音源は、もりーが旅先で実際に録った音だけ。ホーチミン、バリ島、プノンペンなど、訪れた土地の朝の空気で目覚められます。</p>
         <a class="b-link" href="https://yuichiro-morimoto.github.io/world-alarm/" target="_blank" rel="noopener">アプリを開く →</a>
       </div>
       <div class="book">
         <div class="b-tag">CHAT / HOBISAYA</div>
+        <a href="https://yuichiro-morimoto.github.io/hobisaya-ai/" target="_blank" rel="noopener"><img class="app-icon" src="/cat.png" alt="AIもりー"></a>
         <h3>AIもりー</h3>
         <p>白猫に相談すると、もりーの『物事の見方』を返してくれるチャットアプリ。ホビサヤで育ててきた考え方（LAWS）をもとに答えてくれます。</p>
         <a class="b-link" href="https://yuichiro-morimoto.github.io/hobisaya-ai/" target="_blank" rel="noopener">アプリを開く →</a>
@@ -718,39 +732,22 @@ html.jsa .rv.in{opacity:1;transform:none}
     </div>
   </div>
 </section>
-
-<!-- ============ THEMES ============ -->
-<section id="law">
+<section id="art">
   <div class="wrap">
-    <div class="law-box">
-      <div class="l-kicker">MOLLY'S LAW</div>
-            <h3>長所・短所は幻想</h3>
-      <p>長所と短所は、別々のものではなく同じ「特徴」です。場所や時代、見る側が変われば、短所と呼ばれたものが長所に、長所が短所に入れ替わります。</p>
-      <h3 class="law-more">「考える」には2種類ある</h3>
-      <p>「考える」には、決まったルールの中で強くなる「考えるA」と、ルールそのものを疑い、新しく作る「考えるB」があります。「頭がいい」という一言で混ぜてしまうと、話が噛み合わなくなります。まずAとBに分けてみることで、議論の解像度が上がります。</p>
-      <h3 class="law-more">コミュ力はフォース</h3>
-      <p>コミュ力は「フォース」のような力です。他人を容易に操作できる故、時にダークにもなりうる力です。</p>
-            <h3 class="law-more">世界は「おままごと」</h3>
-      <p>「社長」も「部長」も、みんなが引き受けた役割にすぎない。世界は、役割を演じ合う「おままごと」の層で成り立っている。役割の向こう側にいる、ただの人間として向き合えば、肩書きへの恐れはほどけていく。</p>
-      <h3 class="law-more">「頭が良い」という概念はない</h3>
-      <p>「頭が良い」を一つの物差しで測ることはできない。覚える力、応用する力、読み取る力。能力はバラバラに存在し、物差しが変われば評価も変わる。「頭が良い」という概念自体が幻想である。</p>
-      <h3 class="law-more">平和とは凪ではなく均衡</h3>
-      <p>平和は、すべてが止まった静かな「凪」ではない。世界は常に動き続け、止まれば終わってしまう。いろいろな力が動きながら釣り合っている「均衡」こそが、平和の姿である。</p>
-<h3 class="law-more">AでもBでもない場所がある</h3>
-      <p>世の中は「AでなければB」と２つに分けたがりますが、文系／理系のような区分は社会を回すための便宜にすぎず、本質ではありません。</p>
-      <h3 class="law-more">抱えているのは、意味じゃなくて影響</h3>
-      <p>人が抱えているのは『生きる意味』ではなく、自分が周囲に与えてしまう『影響』のほうです。意図しなくても言動は身近な人へ伝わり、自分の生活の99%は世の中に再生産されていきます。問うべきは『意味があるか』ではなく、『どんな影響を渡しているか』です。</p>
-      <h3 class="law-more">締め切りの数だけ作品ができる</h3>
-      <p>締め切りは、作品を「終わらせる」力です。締め切りがなければ、作りかけのまま止まってしまいます。締め切りの数だけ、完成して世に出る作品が生まれます。</p>
-      <h3 class="law-more">綺麗事は、心に余裕がある時にだけ言える</h3>
-      <p>綺麗事そのものが悪いのではありません。ただ、それを言えるのは心に余裕がある時だけです。余裕のない状況に綺麗事を持ち込むと、正しくても場違いになってしまいます。</p>
-      <h3 class="law-more">2割残しの法則</h3>
-      <p>仕事の中の「やりたくない2割」は、消す対象ではなく、あえて残すものとして自分で選ぶ。嫌な仕事を消しても、新たに2割が「嫌」になる。だからこそ、残す2割を自分で選ぶことに主導権があります。</p>
-      <h3 class="law-more">生きる意味は4種類</h3>
-      <p>「生きる意味」は、由来の軸（生まれる前から決まっていた／後天的に抱き始めた）と対象の軸（私個人として／人類の一員として）を掛け合わせた4象限で整理できる。「生きる意味」の話が噛み合わないのは、相手と違う象限の話をしているから。自分がどの象限の話をしているのかを自覚するだけで、議論のすれ違いは大きく減る。</p>
+    <div class="book-grid">
+      <div class="book">
+        <div class="b-tag">ART</div>
+        <div class="art-duo"><a href="https://morimotoyuic.base.shop/items/129743794" target="_blank" rel="noopener"><img src="/water1.jpg" alt="Water 1"><span>Water 1</span></a><a href="https://morimotoyuic.base.shop/items/67289621" target="_blank" rel="noopener"><img src="/nisshoku.jpg" alt="NISSHOKU"><span>NISSHOKU</span></a></div>
+        <h3>アートピース</h3>
+        <p>絵画やオブジェを、BASEで販売しています。</p>
+        <a class="b-link" href="https://morimotoyuic.base.shop/categories/7099223" target="_blank" rel="noopener">BASEで見る →</a>
+      </div>
     </div>
   </div>
 </section>
+
+<!-- ============ THEMES ============ -->
+
 
 <!-- ============ BOOKS ============ -->
 <!-- ============ ART ============ -->
@@ -790,13 +787,7 @@ html.jsa .rv.in{opacity:1;transform:none}
           <p>月刊『宣伝会議』に掲載されたグランプリインタビュー「『人生の転機だった』と10年後に言えるように」のWeb転載（AdverTimes.／宣伝会議オンライン）。<a href="https://www.advertimes.com/20230428/article418132/" target="_blank" rel="noopener">インタビュー記事</a></p>
         </div>
       </li>
-      <li class="ach">
-        <div class="year">2023</div>
-        <div class="body">
-          <h3>第60回「宣伝会議賞」グランプリ受賞</h3>
-          <p>初応募でのグランプリ受賞。三浦工業の課題作「『なんでお湯出ないんだよ』『なんでお湯出ると思うんだよ』」。月刊『宣伝会議』2023年6月号にグランプリインタビュー掲載。<a href="https://www.advertimes.com/20230428/article418132/" target="_blank" rel="noopener">アドタイのインタビュー記事</a></p>
-        </div>
-      </li>
+      
       <li class="ach">
         <div class="year">2023</div>
         <div class="body">
@@ -832,13 +823,7 @@ html.jsa .rv.in{opacity:1;transform:none}
           <p>青山デザインフォーラム主催、テーマ「Portable Space」。折りたたみランプとスカーフチェア（ソフトビニール製、折り紙発想）が受賞し、The Japan Times（2019年4月28日）で紹介された。<a href="https://www.japantimes.co.jp/life/2019/04/28/style/design-winners-favorites/" target="_blank" rel="noopener">The Japan Times の記事</a></p>
         </div>
       </li>
-            <li class="ach">
-        <div class="year">2019</div>
-        <div class="body">
-          <h3>ストックホルム・ファニチャー＆ライトフェア「Greenhouse」に出展</h3>
-          <p>スウェーデン・ストックホルムで開かれる家具と照明の見本市「Stockholm Furniture &amp; Light Fair」（2019年2月）の若手デザイナー部門「Greenhouse」に、照明作品「Jellyfish light」を出展。<a href="https://www.musabi.ac.jp/topics/20181127_03_01/" target="_blank" rel="noopener">武蔵野美術大学のトピックス</a></p>
-        </div>
-      </li>
+            
       <li class="ach">
         <div class="year">2017</div>
         <div class="body">
@@ -849,19 +834,7 @@ html.jsa .rv.in{opacity:1;transform:none}
     </ul>
   </div>
 </section>
-<section id="art">
-  <div class="wrap">
-    <div class="book-grid">
-      <div class="book">
-        <div class="b-tag">ART</div>
-        <div class="art-duo"><a href="https://morimotoyuic.base.shop/items/129743794" target="_blank" rel="noopener"><img src="/water1.jpg" alt="Water 1"><span>Water 1</span></a><a href="https://morimotoyuic.base.shop/items/67289621" target="_blank" rel="noopener"><img src="/nisshoku.jpg" alt="NISSHOKU"><span>NISSHOKU</span></a></div>
-        <h3>アートピース</h3>
-        <p>絵画やオブジェを、BASEで販売しています。</p>
-        <a class="b-link" href="https://morimotoyuic.base.shop/categories/7099223" target="_blank" rel="noopener">BASEで見る →</a>
-      </div>
-    </div>
-  </div>
-</section>
+
 
 <!-- ============ CONTACT ============ -->
 <section id="contact">
