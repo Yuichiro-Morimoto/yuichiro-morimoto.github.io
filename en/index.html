@@ -298,6 +298,11 @@ nav a:hover{color:var(--ink);text-decoration:none}
 
 /* ---------- books ---------- */
 .book-grid{display:grid;grid-template-columns:1fr;gap:0}
+/* ---------- apps: two-column grid ---------- */
+@media(min-width:641px){
+  #apps .book-grid{grid-template-columns:1fr 1fr;gap:0 44px}
+  #apps .book:nth-child(2){border-top:none;padding-top:26px}
+}
 .book{padding:40px 0 36px;border-top:1px solid var(--line-soft)}
 .book:first-child{border-top:none;padding-top:26px}
 .book .b-tag{font-size:11px;letter-spacing:.3em;color:var(--ink);font-weight:600;margin-bottom:10px}
@@ -499,7 +504,6 @@ html.jsa .rv.in{opacity:1;transform:none}
   <div class="wrap">
     <div class="kicker">Philosopher</div>
     <h1>もりー <span class="by">/ Molly</span></h1>
-    <div class="role">Philosopher</div>
     <div class="cta-row">
       <a class="btn btn-primary" href="#contact">Speaking &amp; Appearance Inquiries</a>
     </div>
@@ -591,10 +595,10 @@ html.jsa .rv.in{opacity:1;transform:none}
         <div class="l-name">TikTok</div>
         <div class="l-desc">Live streams from the road</div>
       </a>
-      <a class="link-card" href="https://yuichiro-morimoto.github.io/world-alarm/" target="_blank" rel="noopener">
+      <a class="link-card" href="https://yuichiro-morimoto.github.io/asanone/" target="_blank" rel="noopener">
         <span class="l-arrow">→</span>
         <div class="l-name">App | Waking Up to the Sounds of the World</div>
-        <div class="l-desc">An alarm app where real recorded sounds of the world's mornings change every time (Daybreak Atlas)</div>
+        <div class="l-desc">An alarm app where real recorded sounds of the world's mornings change every time (Dawn Atlas)</div>
       </a>
       <a class="link-card" href="https://forms.gle/zE4YzwwzfKtPaZGYA" target="_blank" rel="noopener">
         <span class="l-arrow">→</span>
@@ -719,14 +723,14 @@ html.jsa .rv.in{opacity:1;transform:none}
       </div>
       <div class="book">
         <div class="b-tag">ALARM / RANTAU</div>
-        <a href="https://yuichiro-morimoto.github.io/world-alarm/" target="_blank" rel="noopener"><img class="app-icon" src="/app-world-alarm.png" alt="Waking Up to the Sounds of the World"></a>
-        <h3>Waking Up to the Sounds of the World</h3>
-        <p>An alarm app where real recorded sounds of the world's mornings change every time (Daybreak Atlas)</p>
-        <a class="b-link" href="https://yuichiro-morimoto.github.io/world-alarm/" target="_blank" rel="noopener">Open the app →</a>
+        <a href="https://yuichiro-morimoto.github.io/asanone/" target="_blank" rel="noopener"><img class="app-icon" src="/app-asanone.png" alt="Dawn Atlas (Asanone)"></a>
+        <h3>Dawn Atlas (Asanone)</h3>
+        <p>An alarm that plays a different real morning recording every time. Every sound was recorded by Molly himself on his travels — wake up to nine mornings, from Ho Chi Minh City, Bali and Phnom Penh to Ubud.</p>
+        <a class="b-link" href="https://yuichiro-morimoto.github.io/asanone/" target="_blank" rel="noopener">Open the app →</a>
       </div>
       <div class="book">
         <div class="b-tag">CHAT / HOBISAYA</div>
-        <a href="https://yuichiro-morimoto.github.io/hobisaya-ai/" target="_blank" rel="noopener"><img class="app-icon" src="/cat.png" alt="AI Molly"></a>
+        <a href="https://yuichiro-morimoto.github.io/hobisaya-ai/" target="_blank" rel="noopener"><img class="app-icon" src="/app-aimori.png" alt="AI Molly"></a>
         <h3>AI Molly</h3>
         <p>A chat where the white cat answers with Hobisaya's ways of seeing (in Japanese)</p>
         <a class="b-link" href="https://yuichiro-morimoto.github.io/hobisaya-ai/" target="_blank" rel="noopener">Open the app →</a>
