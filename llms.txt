@@ -17,6 +17,18 @@
 - 現地の食・街・人との交流、あたりまえが揺らぐ瞬間を、YouTube・TikTok等で配信
 - 「行ってほしい場所」のリクエストをGoogleフォームで受け付けている（リクエスト主とは会わず、すすめられた場所・店を訪れて配信・収録する形式）
 
+## RANTAUデータベース（国別実用情報）
+
+- 観光ではなく、サバイブするためのデータベース。国ごとに「基本情報→入国前→入国→現地→緊急連絡先」の順で、実地の実用情報（ビザ・到着カードの公式申請リンク、空港から市内への最安の移動、ATM手数料、宿、通信、食事、タブー、緊急連絡先）をまとめている。情報は実際に旅した記録に基づく
+- トップ： https://yuichiro-morimoto.github.io/rantau/
+- ベトナム： https://yuichiro-morimoto.github.io/rantau/vietnam/
+- マレーシア： https://yuichiro-morimoto.github.io/rantau/malaysia/
+- フィリピン： https://yuichiro-morimoto.github.io/rantau/philippines/
+- タイ： https://yuichiro-morimoto.github.io/rantau/thailand/
+- インドネシア： https://yuichiro-morimoto.github.io/rantau/indonesia/
+- カンボジア： https://yuichiro-morimoto.github.io/rantau/cambodia/
+- 韓国： https://yuichiro-morimoto.github.io/rantau/korea/
+
 ## HOBISAYA（ホビサヤ）
 
 - ポッドキャスト／YouTube番組。人間関係や社会に蔓延る価値観に疑問を呈するトーク番組
