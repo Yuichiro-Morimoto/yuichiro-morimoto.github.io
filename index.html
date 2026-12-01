@@ -350,7 +350,9 @@ a:hover .app-icon{transform:translateY(-4px) scale(1.05);box-shadow:0 14px 28px 
 .support-box .b-link{display:inline-block;font-size:14px;font-weight:600;letter-spacing:.04em;margin-top:16px}
 .illo{display:block;height:auto}
 .illo-speaking{width:140px;margin:2px auto 22px}
-.law-illo{width:128px;margin:0 auto 16px;border-radius:16px}
+.law-illo{width:144px;margin:0 auto 16px;border-radius:16px}
+.law-illo.sm{width:128px}
+.law-illo.big{width:184px}
 .law-illo-head{width:144px;margin:0 auto 30px;border-radius:18px}
 .support-box.has-illo{display:flex;gap:28px;align-items:flex-start}
 .support-box.has-illo .support-text{flex:1;min-width:0}
@@ -882,8 +884,6 @@ details.law-fold[open]>summary::after,details.ach-fold[open]>summary::after{cont
       <a class="b-link" href="https://www.youtube.com/channel/UC-xLx-75XGMt-rVkqOAJu-g/join" target="_blank" rel="noopener">YouTubeメンバーシップで参加する →</a>
       <p class="m-price">YouTubeメンバーシップ「コーヒー1杯」月額490円</p>
       <br><a class="b-link" href="https://www.youtube.com/watch?v=YT4lFdNipJI" target="_blank" rel="noopener">Super Thanksで支援する →</a>
-      
-      <div class="support-progress"><p>アプリ応援企画の進捗<br>目標：$25（Google Play開発者登録）<br>現在の応援：まだありません。これから集まります。<br>応援してくれた方（ペンネーム）：—</p></div>
       </div>
       <img class="illo illo-support" src="/illo-piggybank-t.png" alt="支援のイラスト">
     </div>
@@ -909,7 +909,6 @@ details.law-fold[open]>summary::after,details.ach-fold[open]>summary::after{cont
       <h3>最新の考えを共有する場所 — ホビサヤ メンバーシップ</h3>
       <p>ホビサヤには、最新の考えを共有する場所があります。</p>
       <p>メンバーシップでは、毎週水曜日に限定記事を1本書いています。お便りへの長い返事、ココロエの深掘り、最近考えていること。月に1回、再生時間や売上など「制作の裏側・数字の共有」も置きます。</p>
-      <p>新しいココロエ（考え方）は、ここに最初に届きます。メンバーからのお便りは、優先して取り上げます。</p>
       <p class="m-price">noteメンバーシップ 月額500円</p>
       <a class="btn btn-primary" href="https://note.com/yuichiro_morimo/membership" target="_blank" rel="noopener">メンバーシップを見る</a>
     </div>
@@ -937,16 +936,16 @@ details.law-fold[open]>summary::after,details.ach-fold[open]>summary::after{cont
     <div class="law-box">
       <div class="l-kicker">ココロエ</div>
             <h3>長所・短所は幻想</h3>
-      <img class="illo law-illo" src="/illo-law01-t.png" alt="『長所・短所は幻想』のイラスト">
+      <img class="illo law-illo sm" src="/illo-law01-t.png" alt="『長所・短所は幻想』のイラスト">
       <p>長所と短所は、別々のものではなく、同じ「パラメータ異常値」。それがTPOに応じて、「長所」と呼ばれたり、「短所」と呼ばれたりするだけ</p>
       <h3 class="law-more">「考える」には2種類ある</h3>
       <img class="illo law-illo" src="/illo-law02-t.png" alt="『「考える」には2種類ある』のイラスト">
       <p>「考える」には、決まったルールの中で強くなる「考えるA」と、ルールそのものを新しく作る「考えるB」がある。</p>
       <h3 class="law-more">コミュ力はフォース</h3>
-      <img class="illo law-illo" src="/illo-law03-cat-t.png" alt="『コミュ力はフォース』のイラスト">
+      <img class="illo law-illo big" src="/illo-law03-cat-t.png" alt="『コミュ力はフォース』のイラスト">
       <p>コミュ力はスターウォーズの「フォース」のような力。他人を容易に操作できる故、時にダークサイドにもなりうる</p>
             <h3 class="law-more">世界は「おままごと」</h3>
-      <img class="illo law-illo" src="/illo-law04-t.png" alt="『世界は「おままごと」』のイラスト">
+      <img class="illo law-illo big" src="/illo-law04-t.png" alt="『世界は「おままごと」』のイラスト">
       <p>「しまむら」より「エルメス」が高いのは、みんながそう決めたから。「どろだんご」が「カレー」になるように、世界は、互いに設定した「おままごと」の層で成り立っている</p>
       <details class="law-fold"><summary>続きのLAWを見る</summary>
       <h3 class="law-more">「頭が良い」という概念はない</h3>
@@ -1038,6 +1037,7 @@ details.law-fold[open]>summary::after,details.ach-fold[open]>summary::after{cont
     <div class="sec-label">Apps</div>
     <h2 class="sec-title">アプリ</h2>
     <p class="sec-lead">暮らしの中でふと使える、小さなウェブアプリを作っています。いずれも無料で、ブラウザからそのまま使えます。</p>
+    <div class="support-progress" style="max-width:640px"><p>アプリ応援企画の進捗<br>目標：$25（Google Play開発者登録）<br>現在の応援：まだありません。これから集まります。<br>応援してくれた方（ペンネーム）：—</p></div>
     <div class="book-grid">
       <div class="book">
         <div class="b-tag">COFFEE</div>
