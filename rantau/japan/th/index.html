@@ -1,0 +1,684 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>คู่มือเที่ยวญี่ปุ่นสำหรับนักท่องเที่ยว｜วีซ่าแยกตามสัญชาติ การเดินทางจากสนามบินที่ถูกที่สุดและตู้ ATM｜ฐานข้อมูล RANTAU</title>
+<meta name="description" content="ข้อมูลจำเป็นขั้นต่ำสำหรับการเที่ยวญี่ปุ่น: กฎวีซ่าแบ่งเป็น 5 กลุ่มตามสัญชาติ, Visit Japan Web, วิธีที่ถูกที่สุดจากสนามบินนาริตะ ฮาเนดะ และคันไซ, ตู้ ATM ที่ใช้บัตรต่างชาติได้, ซิมการ์ด, อาหาร, มารยาท และหมายเลขฉุกเฉิน ตรวจสอบเมื่อธันวาคม 2026">
+<style>
+:root{
+  --blue:#01A1DD;
+  --blue-dark:#01658c;
+  --blue-darker:#014d6b;
+  --blue-pale:#eaf6fb;
+  --red:#b3261e;
+  --ink:#22303c;
+  --ink-soft:#46545f;
+  --muted:#54687a;
+  --line:#dde6ec;
+  --bg:#f7fafc;
+  --card:#ffffff;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans","Noto Sans CJK JP","Yu Gothic",YuGothic,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.9;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+a{color:var(--blue-dark)}
+a:hover{color:var(--blue-dark);text-decoration-thickness:2px}
+a:focus-visible,.btn:focus-visible{
+  outline:3px solid var(--blue-dark);outline-offset:2px;border-radius:4px;
+}
+
+/* ---------- header ---------- */
+.site-header{background:var(--card);border-bottom:1px solid var(--line)}
+.site-header-in{
+  max-width:820px;margin:0 auto;padding:14px 24px;
+  display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;
+}
+.brand{display:flex;align-items:baseline;gap:12px;text-decoration:none;padding:8px 0}
+.brand .rantau{
+  font-family:"Archivo","Arial Black","Hiragino Kaku Gothic ProN",sans-serif;
+  font-weight:700;font-stretch:125%;letter-spacing:.14em;font-size:1.375rem;color:var(--ink);
+}
+.brand .brand-sub{font-size:0.8125rem;color:var(--muted);letter-spacing:.18em}
+.back-link{font-size:0.84375rem;text-decoration:none;white-space:nowrap;padding:12px 4px;display:inline-block}
+.back-link:hover{text-decoration:underline}
+
+/* ---------- layout ---------- */
+.wrap{max-width:820px;margin:0 auto;padding:0 24px 72px}
+.country-head{padding:44px 0 8px}
+.country-head .kicker{font-family:"Archivo","Arial Black",sans-serif;font-stretch:125%;font-size:0.78125rem;letter-spacing:.28em;color:var(--blue-dark);font-weight:700;margin-bottom:10px}
+.logo-rantau{font-family:"Archivo","Arial Black",sans-serif;font-weight:700;font-stretch:125%;letter-spacing:.03em}
+h1{font-size:2.125rem;font-weight:800;letter-spacing:.04em;line-height:1.4}
+.country-meta{margin-top:12px;color:var(--ink-soft);font-size:0.90625rem}
+.country-meta .cities{margin-top:4px;color:var(--muted);font-size:0.84375rem}
+
+/* ---------- conclusion box ---------- */
+.conclusion{
+  margin:30px 0 8px;background:var(--blue-pale);
+  border:1px solid #cfe9f5;border-left:4px solid var(--blue);
+  border-radius:12px;padding:24px 28px;
+}
+.conclusion h2{font-size:0.9375rem;letter-spacing:.14em;color:var(--blue-dark);margin-bottom:12px;font-weight:800}
+.conclusion ul{list-style:none}
+.conclusion li{position:relative;padding-left:22px;margin:6px 0;font-size:0.96875rem;line-height:1.8}
+.conclusion li::before{content:"";position:absolute;left:2px;top:13px;width:7px;height:7px;border-radius:50%;background:var(--blue)}
+
+/* ---------- sections ---------- */
+section{margin-top:44px}
+section h2{
+  font-size:1.3125rem;font-weight:800;letter-spacing:.03em;line-height:1.5;
+  padding-bottom:10px;border-bottom:2px solid var(--blue);margin-bottom:18px;
+}
+section p{margin:12px 0;color:var(--ink)}
+section ul.body-list{list-style:none;margin:12px 0}
+section ul.body-list li{position:relative;padding-left:22px;margin:8px 0}
+section ul.body-list li::before{content:"";position:absolute;left:2px;top:13px;width:6px;height:6px;border-radius:50%;background:var(--blue)}
+.note{font-size:0.84375rem;color:var(--muted);margin-top:10px}
+.placeholder{
+  border:1.5px dashed #b9cbd6;border-radius:10px;padding:16px 20px;
+  color:var(--ink-soft);background:#fbfdfe;font-size:0.9375rem;margin:12px 0;
+}
+
+/* ---------- emergency ---------- */
+.emergency{
+  margin-top:36px;background:var(--card);
+  border:2px solid var(--red);border-radius:14px;padding:26px 28px;
+}
+.emergency h2{border-bottom:2px solid var(--red)}
+.emg-lead{font-size:0.9375rem;margin:10px 0 4px}
+.emg-list{list-style:none;margin:8px 0}
+.emg-list li{
+  display:flex;justify-content:space-between;align-items:center;gap:16px;
+  padding:8px 0;border-bottom:1px solid var(--line);
+}
+.emg-label{font-weight:700;line-height:1.5}
+.emg-local{display:block;font-weight:400;font-size:0.875rem;color:var(--blue-dark)}
+.emg-num{
+  font-size:1.75rem;font-weight:800;color:var(--red);text-decoration:none;
+  padding:6px 10px;min-height:44px;display:inline-flex;align-items:center;
+  letter-spacing:.03em;white-space:nowrap;line-height:1.2;
+}
+.emg-num:hover{color:var(--red);text-decoration:underline}
+.emg-subhead{margin:22px 0 2px;font-weight:800;font-size:1rem;color:var(--blue-dark)}
+.emg-list li.emg-embassy-row .emg-label{font-weight:600;font-size:0.9375rem}
+.emg-num-long{font-size:1.1875rem;color:var(--blue-dark)}
+.emg-num-long:hover{color:var(--blue-dark)}
+.emg-nosim{margin-top:22px;background:var(--blue-pale);border-radius:10px;padding:16px 20px}
+.emg-nosim h3{font-size:0.9375rem;margin-bottom:8px}
+.emg-nosim ul{list-style:none}
+.emg-nosim li{position:relative;padding-left:20px;margin:6px 0;font-size:0.9375rem;line-height:1.75}
+.emg-nosim li::before{content:"";position:absolute;left:2px;top:12px;width:6px;height:6px;border-radius:50%;background:var(--blue)}
+.emg-save{margin-top:20px}
+.emg-save .cap{font-size:0.84375rem;color:var(--muted);margin-top:8px}
+
+/* ---------- essentials ---------- */
+.ess{margin:6px 0}
+.ess>div{
+  display:grid;grid-template-columns:9.5rem 1fr;gap:4px 18px;
+  padding:12px 0;border-bottom:1px solid var(--line);
+}
+.ess dt{font-weight:800}
+.ess dd{margin:0}
+
+/* ---------- mori's point (speech bubble) ---------- */
+.point{
+  position:relative;margin:24px 0 6px;
+  background:var(--blue-pale);border:1px solid #cfe9f5;border-radius:14px;
+  padding:16px 22px 12px;
+}
+.point::before{
+  content:"";position:absolute;top:-8px;left:36px;width:15px;height:15px;
+  background:var(--blue-pale);border-left:1px solid #cfe9f5;border-top:1px solid #cfe9f5;
+  transform:rotate(45deg);
+}
+.point .point-label{
+  display:inline-block;font-size:0.8125rem;font-weight:800;
+  letter-spacing:.1em;color:var(--blue-dark);margin-bottom:2px;
+}
+.point p{margin:4px 0}
+
+/* ---------- block subsections ---------- */
+.emg-jump{margin:14px 0 0;font-size:0.9375rem}
+.emg-jump a{font-weight:700}
+.subsec{margin-top:32px}
+.subsec>h3{
+  font-size:1.125rem;font-weight:800;letter-spacing:.02em;line-height:1.5;
+  border-left:4px solid var(--blue);padding-left:12px;margin-bottom:12px;
+}
+.subsec p{margin:12px 0}
+.emg-official{margin-top:22px}
+
+/* ---------- dishes (これを食べればOK) ---------- */
+.dishes{
+  margin-top:20px;background:#fffdf5;
+  border:1px solid #eadfc0;border-left:4px solid #d9a514;
+  border-radius:12px;padding:18px 22px 10px;
+}
+.dishes h4{font-size:1rem;font-weight:800;margin-bottom:6px}
+.dishes .dishes-lead{font-size:0.875rem;color:var(--ink-soft);margin:0 0 8px}
+.dish{padding:10px 0;border-top:1px dashed #e3d9b8}
+.dish:first-of-type{border-top:none}
+.dish .dish-name{font-weight:800;font-size:1.0625rem}
+.dish .dish-local{font-weight:800;color:var(--blue-dark)}
+.dish .dish-read{font-size:0.875rem;color:var(--muted)}
+.dish .dish-price{font-size:0.875rem;font-weight:700;color:#8a6d00}
+.dish p{margin:4px 0;font-size:0.9375rem}
+
+/* ---------- link cards / booking ---------- */
+.link-cards{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:6px}
+.link-card{
+  display:block;background:var(--card);border:1px solid var(--line);border-radius:12px;
+  padding:18px 20px;text-decoration:none;color:var(--ink);min-height:44px;
+}
+.link-card:hover{border-color:var(--blue-dark)}
+.link-card .lc-title{font-weight:700;font-size:0.96875rem;color:var(--ink)}
+.link-card .lc-desc{font-size:0.84375rem;color:var(--muted);margin-top:4px;line-height:1.7}
+.booking-box{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:24px 28px}
+.booking-box p{margin:0 0 14px}
+.btn{
+  display:inline-flex;align-items:center;min-height:48px;
+  background:var(--blue-dark);color:#fff;text-decoration:none;
+  font-weight:700;font-size:0.9375rem;letter-spacing:.05em;
+  padding:12px 30px;border-radius:999px;
+}
+.btn:hover{background:var(--blue-darker);color:#fff}
+.btn-save{background:var(--red)}
+.btn-save:hover{background:#8f1d16}
+
+/* ---------- top page ---------- */
+.country-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:6px}
+.country-card{
+  display:block;background:var(--card);border:1px solid var(--line);border-radius:12px;
+  padding:20px 22px;text-decoration:none;color:var(--ink);min-height:44px;
+}
+.country-card:hover{border-color:var(--blue-dark)}
+.country-card .cc-name{font-weight:800;font-size:1.125rem}
+.country-card .cc-en{font-size:0.75rem;letter-spacing:.22em;color:var(--blue-dark);font-weight:700;margin-left:8px}
+.country-card .cc-desc{font-size:0.875rem;color:var(--ink-soft);margin-top:6px;line-height:1.75}
+.soon-list{list-style:none;margin:12px 0}
+.soon-list li{
+  display:flex;gap:14px;align-items:baseline;padding:10px 0;border-bottom:1px solid var(--line);
+}
+.soon-badge{
+  flex:none;font-size:0.75rem;font-weight:800;letter-spacing:.08em;color:var(--blue-dark);
+  border:1.5px solid var(--blue-dark);border-radius:999px;padding:2px 12px;
+}
+.soon-list .soon-name{font-weight:700;white-space:nowrap}
+.soon-list .soon-desc{font-size:0.875rem;color:var(--ink-soft)}
+.cta-box{
+  background:var(--blue-pale);border:1px solid #cfe9f5;border-radius:14px;
+  padding:26px 28px;margin-top:8px;
+}
+.cta-box h2{border-bottom:none;margin-bottom:10px;padding-bottom:0}
+.tip-box{
+  background:var(--card);border:1px solid var(--line);border-left:4px solid var(--blue);
+  border-radius:12px;padding:20px 24px;margin-top:26px;
+}
+.tip-box .tip-title{font-weight:800;color:var(--blue-dark);margin-bottom:6px}
+
+/* ---------- footer ---------- */
+.site-footer{border-top:1px solid var(--line);background:var(--card);margin-top:64px}
+.site-footer-in{max-width:820px;margin:0 auto;padding:32px 24px 40px;font-size:0.84375rem;color:var(--muted)}
+.site-footer nav{display:flex;gap:6px 22px;flex-wrap:wrap;margin-bottom:14px}
+.site-footer nav a{text-decoration:none;padding:10px 2px;display:inline-block}
+.site-footer nav a:hover{text-decoration:underline}
+.site-footer .foot-brand{
+  font-family:"Archivo","Arial Black",sans-serif;
+  font-weight:700;font-stretch:125%;letter-spacing:.14em;color:var(--ink-soft);font-size:0.875rem;margin-bottom:8px;
+}
+
+/* ---------- quick jump (P1-2) ---------- */
+body{padding-bottom:76px}
+.quick-jump{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 0}
+.quick-jump a{
+  display:inline-flex;align-items:center;min-height:44px;padding:8px 16px;
+  background:var(--card);border:1.5px solid var(--blue-dark);border-radius:999px;
+  color:var(--blue-dark);font-weight:700;font-size:0.875rem;text-decoration:none;
+}
+.quick-jump a:hover{background:var(--blue-pale)}
+.quick-jump a.qj-emg{border-color:var(--red);color:var(--red)}
+.quick-jump a.qj-emg:hover{background:#fdf3f2}
+
+/* ---------- fixed emergency bar (P1-1) ---------- */
+.emg-bar{
+  position:fixed;left:50%;transform:translateX(-50%);bottom:14px;z-index:50;
+  display:inline-flex;align-items:center;min-height:48px;padding:10px 24px;
+  background:var(--red);color:#fff;font-weight:800;font-size:0.9375rem;letter-spacing:.03em;
+  border-radius:999px;text-decoration:none;box-shadow:0 4px 16px rgba(0,0,0,.28);white-space:nowrap;
+}
+.emg-bar:hover{background:#8f1d16;color:#fff}
+
+/* ---------- emergency first steps (P1-1) ---------- */
+.emg-first{margin:16px 0 6px;background:#fdf3f2;border:1px solid #f0d4d1;border-radius:10px;padding:16px 20px 8px}
+.emg-first>h3{font-size:0.9375rem;margin-bottom:6px;color:var(--red)}
+.emg-case{margin:10px 0}
+.emg-case-t{font-weight:800;font-size:0.9375rem;margin:0}
+.emg-case ol{margin:4px 0 0 22px}
+.emg-case li{margin:3px 0;font-size:0.9375rem;line-height:1.75}
+
+/* ---------- language switcher (Japan page) ---------- */
+.lang-switch{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0 0;align-items:center}
+.lang-switch .ls-label{font-size:0.8125rem;color:var(--muted);font-weight:700;letter-spacing:.06em}
+.lang-switch a,.lang-switch .ls-cur{
+  display:inline-flex;align-items:center;min-height:40px;padding:6px 14px;border-radius:999px;
+  border:1.5px solid var(--line);background:var(--card);
+  font-size:0.875rem;font-weight:700;text-decoration:none;color:var(--blue-dark);
+}
+.lang-switch a:hover{border-color:var(--blue-dark)}
+.lang-switch .ls-cur{border-color:var(--blue-dark);background:var(--blue-pale);color:var(--ink)}
+
+@media(max-width:640px){
+  body{font-size:0.9375rem}
+  h1{font-size:1.6875rem}
+  .country-head{padding-top:32px}
+  .conclusion{padding:20px}
+  section h2{font-size:1.15625rem}
+  .link-cards,.country-grid{grid-template-columns:1fr}
+  .booking-box{padding:20px}
+  .emergency{padding:20px}
+  .emg-num{font-size:1.5rem}
+  .emg-num-long{font-size:1.0625rem}
+  .ess>div{grid-template-columns:1fr;gap:2px}
+  .cta-box{padding:20px}
+}
+@media (prefers-reduced-motion: reduce){
+  html{scroll-behavior:auto}
+  *{transition:none !important;animation:none !important}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "ฉันต้องขอวีซ่าเพื่อเที่ยวญี่ปุ่นหรือไม่?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "ขึ้นอยู่กับสัญชาติของคุณทั้งหมด ญี่ปุ่นมีข้อตกลงยกเว้นวีซ่ากับ 74 ประเทศและภูมิภาค ส่วนใหญ่ได้รับ 90 วัน (กลุ่ม 1) ไทยได้รับ 15 วัน และบรูไน 30 วัน (กลุ่ม 2) และอินโดนีเซียกับกาตาร์ต้องลงทะเบียนพาสปอร์ต IC ล่วงหน้า (กลุ่ม 3) สัญชาติที่ไม่มีการยกเว้นต้องมีวีซ่า — ทางออนไลน์ผ่าน JAPAN eVISA หากมีสิทธิ์ (กลุ่ม 4) หรือที่สถานทูตหรือสถานกงสุลญี่ปุ่น (กลุ่ม 5) โปรดยืนยันจากรายชื่อยกเว้นอย่างเป็นทางการของ MOFA ก่อนจองเสมอ (ตรวจสอบเมื่อธันวาคม 2026)"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Visit Japan Web คือวีซ่าหรือไม่?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "ไม่ใช่ Visit Japan Web เป็นเว็บไซต์รัฐบาลฟรีที่ดำเนินการโดย Digital Agency สำหรับขั้นตอนการเดินทางเข้าประเทศเท่านั้น คุณลงทะเบียนพาสปอร์ต เที่ยวบิน และใบสำแดงศุลกากล่วงหน้า แล้วแสดงคิวอาร์โค้ดเดียวที่สนามบิน ไม่เกี่ยวข้องกับว่าคุณต้องมีวีซ่าหรือไม่เลย ไม่มีแอปอย่างเป็นทางการ — ระวังของเลียนแบบที่เก็บเงิน"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "ตู้ ATM ใดในญี่ปุ่นที่รับบัตรต่างชาติ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "ตู้ ATM ของ Seven Bank ในร้านสะดวกซื้อ 7-Eleven เป็นตัวเลือกพื้นฐานที่เชื่อถือได้ รับบัตรต่างประเทศส่วนใหญ่ มีเมนูภาษาอังกฤษ และใช้ได้ตลอดเวลา ตู้ ATM ของ Japan Post Bank ก็รับบัตรต่างชาติหลายชนิดเช่นกัน ตู้ ATM ของธนาคารญี่ปุ่นทั่วไปจำนวนมากไม่รับบัตรที่ออกในต่างประเทศ"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "วิธีที่ถูกที่สุดจากสนามบินนาริตะเข้าโตเกียวคืออะไร?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "รถบัสสนามบินราคาประหยัดไปย่านสถานีโตเกียวประมาณ ¥1,300 และรถไฟ Keisei Access Express ประมาณ ¥1,270 ไปทางอาซากุสะและอุเอโนะ ส่วน Narita Express และ Keisei Skyliner เร็วกว่าแต่แพงกว่าสองถึงสามเท่า (ราคาตรวจสอบเมื่อธันวาคม 2026)"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "หมายเลขฉุกเฉินของญี่ปุ่นคืออะไร?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "ตำรวจ: 110 ดับเพลิงและรถพยาบาล: 119 ทั้งสองหมายเลขใช้ได้ทั่วประเทศและโทรฟรี และในโทรศัพท์หลายรุ่นใช้ได้แม้ไม่มีซิมการ์ด"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "น้ำประปาในญี่ปุ่นดื่มได้ไหม? ต้องให้ทิปไหม?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "น้ำประปาดื่มได้อย่างปลอดภัยทุกที่ การให้ทิปไม่มีในญี่ปุ่น — ในร้านอาหาร แท็กซี่ และโรงแรม จ่ายตามบิลเท่านั้น"
+      }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="site-header-in">
+    <a class="brand" href="https://yuichiro-morimoto.github.io/rantau/">
+      <span class="rantau">RANTAU</span>
+      <span class="brand-sub">DATABASE</span>
+    </a>
+    <a class="back-link" href="https://yuichiro-morimoto.github.io/rantau/">← กลับไปหน้าแรกฐานข้อมูล RANTAU</a>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <div class="country-head">
+    <p class="kicker">RANTAU DATABASE — JAPAN</p>
+    <h1>ญี่ปุ่น</h1>
+    <p class="country-meta">ข้อมูลที่ใช้ได้จริงสำหรับการมาเที่ยวญี่ปุ่น — สิ่งจำเป็นขั้นต่ำสำหรับการเดินทาง การกิน และการรับมือเมื่อเกิดปัญหา โดยไม่มีส่วนที่ไม่จำเป็น หน้านี้จัดทำสำหรับนักท่องเที่ยวที่เดินทาง<strong>มายัง</strong>ญี่ปุ่น (ส่วนหน้าอื่น ๆ ในฐานข้อมูลนี้เขียนขึ้นสำหรับแบ็กแพ็กเกอร์ชาวญี่ปุ่นที่เดินทางไปต่างประเทศ)</p>
+    <p class="cities">ครอบคลุม: โตเกียว (นาริตะ · ฮาเนดะ) · โอซาก้า (คันไซ) · ข้อมูลพื้นฐานทั่วประเทศ · ตรวจสอบเมื่อธันวาคม 2026</p>
+  </div>
+
+  <nav class="lang-switch" aria-label="Language">
+    <span class="ls-label">ภาษา:</span>
+      <a href="https://yuichiro-morimoto.github.io/rantau/japan/">English</a>
+      <a href="https://yuichiro-morimoto.github.io/rantau/japan/id/">Bahasa Indonesia</a>
+      <span class="ls-cur" aria-current="page">ภาษาไทย</span>
+      <a href="https://yuichiro-morimoto.github.io/rantau/japan/vi/">Tiếng Việt</a>
+      <a href="https://yuichiro-morimoto.github.io/rantau/japan/km/">ភាសាខ្មែរ</a>
+  </nav>
+
+  <div class="conclusion">
+    <h2>สรุปสั้น ๆ</h2>
+    <ul>
+      <li>กฎวีซ่าแบ่งออกเป็น <strong>5 กลุ่มตามสัญชาติ</strong> — หากลุ่มของคุณในตารางในส่วน ② ก่อนทำอย่างอื่น</li>
+      <li><strong>น้ำประปาดื่มได้อย่างปลอดภัย</strong> และ<strong>ไม่ต้องให้ทิป</strong> ไม่ว่าที่ไหนก็ตาม</li>
+      <li>สำหรับเงินสด <strong>ตู้ ATM ของ Seven Bank (ในร้าน 7-Eleven)</strong> ใช้บัตรต่างชาติได้อย่างเชื่อถือได้</li>
+      <li>การเดินทางจากสนามบินที่ถูกที่สุด: ประมาณ <strong>¥1,300 จากนาริตะ</strong> <strong>¥300 จากฮาเนดะ</strong> <strong>¥970 จากคันไซ</strong></li>
+      <li>ฉุกเฉิน: <strong>110 (ตำรวจ) / 119 (ดับเพลิงและรถพยาบาล)</strong> — โทรฟรี ใช้ได้ทั่วประเทศ</li>
+    </ul>
+    <p class="emg-jump">กรณีฉุกเฉิน → <a href="#emergency">⑤ หมายเลขฉุกเฉิน (ท้ายหน้านี้)</a></p>
+  </div>
+
+  <nav class="quick-jump" aria-label="ทางลัดในหน้า">
+      <a href="#preentry">วีซ่า</a>
+      <a href="#entry">สนามบิน</a>
+      <a href="#atm">ATM</a>
+      <a href="#stay">ที่พัก</a>
+      <a href="#sim">ซิม</a>
+      <a href="#food">อาหาร</a>
+      <a href="#emergency" class="qj-emg">ฉุกเฉิน</a>
+  </nav>
+
+  <section id="basics" aria-labelledby="basics-h">
+    <h2 id="basics-h">① ข้อมูลพื้นฐาน</h2>
+    <dl class="ess">
+      <div><dt>สกุลเงิน</dt><dd>เยนญี่ปุ่น (円 / ¥ · JPY) ญี่ปุ่นยังใช้เงินสดกันมาก ร้านอาหารเล็ก ๆ เครื่องขายตั๋วที่สถานี และศาลเจ้ามักนิยมเงินสด จึงควรพกเงินสดติดตัวไว้เสมอ เหรียญมีถึง ¥500 ธนบัตรเริ่มที่ ¥1,000</dd></div>
+      <div><dt>ปลั๊กไฟ</dt><dd>แบบ A (ขาแบนสองขา เหมือนอเมริกาเหนือ) 100V ความถี่ไฟฟ้า 50Hz ในญี่ปุ่นตะวันออก (รวมโตเกียว) และ 60Hz ในญี่ปุ่นตะวันตก (รวมโอซาก้า) — ที่ชาร์จโทรศัพท์และแล็ปท็อปแทบทุกชนิดรองรับทั้งสองแบบ</dd></div>
+      <div><dt>น้ำประปา</dt><dd>ดื่มได้อย่างปลอดภัยทุกที่ เติมน้ำใส่ขวดที่โรงแรมแทนการซื้อน้ำ</dd></div>
+      <div><dt>การให้ทิป</dt><dd>ญี่ปุ่นไม่มีวัฒนธรรมการให้ทิป — ทั้งในร้านอาหาร แท็กซี่ และโรงแรม หากคุณวางเงินไว้บนโต๊ะ พนักงานอาจวิ่งตามออกมาที่ถนนเพื่อคืนให้</dd></div>
+    </dl>
+    <p class="note">(ตรวจสอบเมื่อธันวาคม 2026)</p>
+  </section>
+  <section id="preentry" aria-labelledby="preentry-h">
+    <h2 id="preentry-h">② ก่อนเดินทาง (วีซ่าและการเข้าประเทศ)</h2>
+    <p>คุณต้องขอวีซ่าหรือไม่ขึ้นอยู่กับสัญชาติของคุณ — และนี่คือจุดที่ทริปญี่ปุ่นมักพลาดมากที่สุด เพราะแม้แต่ประเทศเพื่อนบ้านก็อยู่กันคนละกลุ่ม ค้นหาสัญชาติของคุณในตาราง แล้วอ่านส่วนของกลุ่มคุณ เนื้อหาทั้งหมดด้านล่างตรวจสอบเมื่อธันวาคม 2026 จากแหล่งข้อมูลทางการที่ลิงก์ไว้ท้ายส่วนนี้</p>
+    <dl class="ess">
+      <div><dt>อินโดนีเซีย</dt><dd><strong>กลุ่ม 3 — ต้องลงทะเบียนล่วงหน้า</strong> 15 วัน ต้องใช้พาสปอร์ต IC (e-passport) และต้องลงทะเบียนพาสปอร์ตล่วงหน้า</dd></div>
+      <div><dt>ไทย</dt><dd><strong>กลุ่ม 2 — ยกเว้นวีซ่า 15 วัน</strong> ต้องใช้พาสปอร์ต IC</dd></div>
+      <div><dt>มาเลเซีย</dt><dd><strong>กลุ่ม 1 — ยกเว้นวีซ่า 90 วัน</strong> ต้องใช้พาสปอร์ต IC</dd></div>
+      <div><dt>ฟิลิปปินส์</dt><dd><strong>กลุ่ม 5 — ต้องขอวีซ่า</strong> ยื่นผ่านตัวแทนที่ได้รับการรับรอง (eVISA กลุ่ม 4 เฉพาะเมื่อเข้าร่วมแพ็กเกจทัวร์ที่กำหนดเท่านั้น)</dd></div>
+      <div><dt>เวียดนาม</dt><dd><strong>กลุ่ม 5 — ต้องขอวีซ่า</strong> (eVISA กลุ่ม 4 เฉพาะเมื่อเข้าร่วมแพ็กเกจทัวร์ที่กำหนดเท่านั้น)</dd></div>
+      <div><dt>เกาหลีใต้</dt><dd><strong>กลุ่ม 1 — ยกเว้นวีซ่า 90 วัน</strong> ไม่มีเงื่อนไขพิเศษ</dd></div>
+      <div><dt>ไต้หวัน</dt><dd><strong>กลุ่ม 1 — ยกเว้นวีซ่า 90 วัน</strong> พาสปอร์ตต้องมีหมายเลขประจำตัวบุคคล</dd></div>
+      <div><dt>จีน</dt><dd><strong>กลุ่ม 5 — ต้องขอวีซ่า</strong> หากคุณอาศัยอยู่ในจีน eVISA กลุ่ม 4 ใช้ได้ผ่านตัวแทนที่ได้รับการรับรอง (15 หรือ 30 วัน)</dd></div>
+      <div><dt>อินเดีย</dt><dd><strong>กลุ่ม 5 — ต้องขอวีซ่า</strong> หากคุณอาศัยอยู่ในอินเดีย eVISA กลุ่ม 4 ใช้ได้ผ่านตัวแทนที่ได้รับการรับรอง</dd></div>
+      <div><dt>สหรัฐอเมริกา</dt><dd><strong>กลุ่ม 1 — ยกเว้นวีซ่า 90 วัน</strong></dd></div>
+      <div><dt>สหราชอาณาจักร</dt><dd><strong>กลุ่ม 1 — ยกเว้นวีซ่า 90 วัน</strong> (ขยายได้สูงสุด 6 เดือน — ดูกลุ่ม 1)</dd></div>
+      <div><dt>ประเทศในสหภาพยุโรป</dt><dd><strong>กลุ่ม 1 — ยกเว้นวีซ่า 90 วัน</strong> ประเทศสมาชิก EU ทั้ง 27 ประเทศอยู่ในรายชื่อยกเว้น</dd></div>
+      <div><dt>ออสเตรเลีย</dt><dd><strong>กลุ่ม 1 — ยกเว้นวีซ่า 90 วัน</strong></dd></div>
+      <div><dt>บรูไน</dt><dd><strong>กลุ่ม 2 — ยกเว้นวีซ่า 30 วัน</strong></dd></div>
+      <div><dt>กาตาร์</dt><dd><strong>กลุ่ม 3 — ต้องลงทะเบียนล่วงหน้า</strong> 30 วัน</dd></div>
+      <div><dt>สัญชาติอื่น ๆ</dt><dd>ตรวจสอบรายชื่อยกเว้นอย่างเป็นทางการที่ลิงก์ด้านล่าง หากประเทศของคุณไม่อยู่ในรายชื่อ คุณอยู่กลุ่ม 5</dd></div>
+    </dl>
+    <div class="subsec" id="visa-g1">
+      <h3>กลุ่ม 1 — ยกเว้นวีซ่า (90 วัน)</h3>
+    <ul class="body-list">
+      <li>ญี่ปุ่นมีข้อตกลงยกเว้นวีซ่ากับ <strong>74 ประเทศและภูมิภาค</strong> และส่วนใหญ่ได้รับ <strong>90 วัน</strong> เมื่อเดินทางมาถึง ไม่ต้องดำเนินการล่วงหน้า — แค่มาพร้อมพาสปอร์ตที่ยังไม่หมดอายุ</li>
+      <li>บางประเทศมีเงื่อนไขเรื่องพาสปอร์ต: <strong>มาเลเซีย</strong> — ยกเว้นเฉพาะพาสปอร์ต IC (e-passport) เท่านั้น หากไม่มี ต้องขอวีซ่าล่วงหน้า (พาสปอร์ตแบบไม่ใช่ IC จะถูกตรวจสอบอย่างเข้มงวดและอาจถูกปฏิเสธ) <strong>ไต้หวัน</strong> — เฉพาะพาสปอร์ตที่มีหมายเลขประจำตัวบุคคล <strong>ตุรกี</strong> — ต้องใช้พาสปอร์ตแบบเครื่องอ่านได้</li>
+      <li>พำนักนานกว่านั้น: ออสเตรีย เยอรมนี ไอร์แลนด์ ลิกเตนสไตน์ เม็กซิโก สวิตเซอร์แลนด์ และสหราชอาณาจักร มีข้อตกลงที่อนุญาตให้อยู่ได้สูงสุด 6 เดือน — แต่การอยู่เกิน 90 วันต้องยื่นขอขยายระยะเวลาพำนักที่สำนักงานตรวจคนเข้าเมืองในญี่ปุ่นหลังเดินทางมาถึง ไม่ได้เป็นอัตโนมัติ</li>
+      <li>การเปลี่ยนแปลงที่ควรจับตา: ระบบอนุญาตก่อนเดินทางสำหรับนักท่องเที่ยวที่ได้รับการยกเว้นวีซ่า (JESTA) ได้ผ่านเป็นกฎหมายในญี่ปุ่นแล้ว และคาดว่าจะเริ่มใช้ในอนาคต ระบบนี้<strong>ยังไม่เริ่มใช้ ณ เดือนธันวาคม 2026</strong> — โปรดตรวจสอบหน้าเว็บทางการก่อนเดินทาง เพราะอาจมีการเปลี่ยนแปลง</li>
+    </ul>
+    </div>
+    <div class="subsec" id="visa-g2">
+      <h3>กลุ่ม 2 — ยกเว้นวีซ่า พำนักระยะสั้น (15–30 วัน)</h3>
+    <ul class="body-list">
+      <li><strong>ไทย: 15 วัน</strong> — และเฉพาะพาสปอร์ต IC (e-passport) เท่านั้น หากพาสปอร์ตไทยของคุณไม่ใช่พาสปอร์ต IC คุณต้องขอวีซ่าก่อนเดินทาง หากไม่มีวีซ่าจะถูกปฏิเสธไม่ให้เข้าประเทศ</li>
+      <li><strong>บรูไน: 30 วัน</strong> ไม่มีเงื่อนไขพิเศษ</li>
+    </ul>
+    <p>15 วันผ่านไปเร็วมาก หากทริปของคุณอาจนานกว่านั้น ให้จัดการเรื่องวีซ่า (กลุ่ม 4–5) ก่อนจอง ไม่ใช่ทีหลัง</p>
+    </div>
+    <div class="subsec" id="visa-g3">
+      <h3>กลุ่ม 3 — ยกเว้นวีซ่า แต่ต้องลงทะเบียนล่วงหน้าเท่านั้น (อินโดนีเซีย · กาตาร์)</h3>
+    <ul class="body-list">
+      <li><strong>อินโดนีเซีย:</strong> การยกเว้นใช้ได้เฉพาะผู้ถือพาสปอร์ต IC มาตรฐาน ICAO (e-passport) ที่<strong>ลงทะเบียนพาสปอร์ตล่วงหน้า</strong>ที่สถานทูตหรือสถานกงสุลญี่ปุ่นในอินโดนีเซีย การลงทะเบียนมีอายุ <strong>3 ปี หรือจนกว่าพาสปอร์ตจะหมดอายุ</strong> แล้วแต่ว่าอย่างใดจะถึงก่อน และพำนักได้ครั้งละสูงสุด <strong>15 วัน</strong></li>
+      <li>การลงทะเบียนทำได้ทางออนไลน์ผ่านระบบ JAPAN eVISA เช่นกัน จากนั้นให้แสดงหนังสือแจ้งการลงทะเบียนบนโทรศัพท์ที่สนามบิน (ภาพหน้าจอและเอกสารพิมพ์ไม่ได้รับการยอมรับ) โปรดยืนยันรายละเอียดปัจจุบันของช่องทางออนไลน์นี้กับสถานทูตญี่ปุ่นประจำอินโดนีเซียก่อนพึ่งพา</li>
+      <li>ยังไม่ได้ลงทะเบียน — หรือพาสปอร์ตของคุณไม่ใช่พาสปอร์ต IC? ถ้าอย่างนั้นคุณต้องใช้วีซ่าปกติ ดูกลุ่ม 4 และ 5</li>
+      <li><strong>กาตาร์:</strong> ระบบรูปแบบเดียวกัน — ผู้ถือพาสปอร์ต IC ที่ลงทะเบียนแล้วได้รับ <strong>30 วัน</strong></li>
+    </ul>
+    </div>
+    <div class="subsec" id="visa-g4">
+      <h3>กลุ่ม 4 — JAPAN eVISA (วีซ่าออนไลน์)</h3>
+    <ul class="body-list">
+      <li>วีซ่า<strong>เข้าครั้งเดียว สำหรับการท่องเที่ยวเท่านั้น</strong> ที่ออกให้ทางอิเล็กทรอนิกส์ — ไม่มีสติกเกอร์ในพาสปอร์ต ที่สนามบินคุณต้องแสดง "visa issuance notice" บนอุปกรณ์ที่เชื่อมต่ออินเทอร์เน็ต PDF ภาพหน้าจอ และเอกสารพิมพ์<strong>ไม่</strong>ได้รับการยอมรับ</li>
+      <li>ใครยื่นได้บ้างขึ้นอยู่กับ<strong>ประเทศที่คุณอาศัยอยู่</strong> ไม่ใช่แค่สัญชาติ:
+        <ul class="body-list">
+          <li><strong>ยื่นออนไลน์ด้วยตนเอง</strong>: ทุกคนที่อาศัยอยู่ในออสเตรเลีย บราซิล กัมพูชา แคนาดา ซาอุดีอาระเบีย แอฟริกาใต้ ไต้หวัน สหราชอาณาจักร หรือสหรัฐอเมริกา (ยกเว้นผู้ที่ได้รับการยกเว้นวีซ่าอยู่แล้ว)</li>
+          <li><strong>ผ่านตัวแทนที่ได้รับการรับรอง</strong>: ผู้ที่อาศัยอยู่ในจีน (พลเมืองจีน 15 หรือ 30 วัน) ฮ่องกง อินเดีย อินโดนีเซีย มาเก๊า มองโกเลีย เกาหลีใต้ สิงคโปร์ หรือสหรัฐอาหรับเอมิเรตส์</li>
+          <li><strong>ฟิลิปปินส์ / เวียดนาม</strong>: eVISA ใช้ได้เฉพาะเมื่อคุณอาศัยอยู่ที่นั่น<em>และ</em>เข้าร่วมแพ็กเกจทัวร์ของบริษัททัวร์ที่กำหนด (15 วัน) คนอื่นทั้งหมดใช้กลุ่ม 5</li>
+        </ul>
+      </li>
+      <li>เฉพาะพาสปอร์ตธรรมดาเท่านั้น และการเดินทางต้องโดยเครื่องบิน (หรือเส้นทางเรือเฟอร์รีระหว่างประเทศปูซาน / เซี่ยงไฮ้) การดำเนินการใช้เวลาประมาณ 5 วันทำการเป็นเกณฑ์คร่าว ๆ — นานกว่านั้นในฤดูท่องเที่ยว และคุณอาจถูกขอให้ไปแสดงตัวที่สถานกงสุลด้วยตนเอง</li>
+      <li>ค่าธรรมเนียมได้รับการปรับปรุงเมื่อเดือนกรกฎาคม 2026 (เทียบเท่า ¥15,000 สำหรับวีซ่าเข้าครั้งเดียว ลดหรือยกเว้นในบางประเทศ) โปรดยืนยันจำนวนเงินที่แน่นอนในสกุลเงินท้องถิ่นของคุณกับสถานทูตหรือสถานกงสุลที่ดูแลพื้นที่ของคุณ</li>
+    </ul>
+    </div>
+    <div class="subsec" id="visa-g5">
+      <h3>กลุ่ม 5 — ยื่นที่สถานทูตหรือสถานกงสุล</h3>
+    <ul class="body-list">
+      <li>หากสัญชาติของคุณไม่ได้รับการยกเว้น และ eVISA ไม่เข้าข่าย ให้ยื่นในประเทศที่คุณอาศัยอยู่ ที่สถานทูตหรือสถานกงสุลญี่ปุ่น ในหลายประเทศ การยื่นรับ<strong>เฉพาะผ่านตัวแทนที่ได้รับการรับรองหรือศูนย์รับยื่นวีซ่า</strong>เท่านั้น — ตรวจสอบเว็บไซต์ของสำนักงานนั้นก่อน เพราะนั่นคือแหล่งข้อมูลที่ถูกต้อง</li>
+      <li>เอกสารทั่วไปสำหรับวีซ่าท่องเที่ยวแบบออกค่าใช้จ่ายเอง: พาสปอร์ตที่ยังไม่หมดอายุ แบบฟอร์มคำร้อง รูปถ่าย 1 ใบ แผนการเดินทางเที่ยวบิน (การจอง) หลักฐานความสามารถในการจ่ายค่าเดินทาง (รายการเดินบัญชี หลักฐานรายได้หรือภาษี) หนังสือรับรองการทำงาน และแผนกิจกรรมรายวันในญี่ปุ่น การเยี่ยมเพื่อนหรือญาติต้องใช้เอกสารเพิ่มเติม (จดหมายเชิญ เอกสารผู้ค้ำประกัน หลักฐานความสัมพันธ์)</li>
+      <li>การดำเนินการมักระบุไว้ประมาณ 5 วันทำการหลังรับคำร้อง แต่แตกต่างกันตามประเทศและฤดูกาล โปรดยื่นแต่เนิ่น ๆ</li>
+      <li>วีซ่าไม่เคยรับประกันว่าจะเข้าประเทศได้ — การตัดสินใจขั้นสุดท้ายอยู่ที่เจ้าหน้าที่ตรวจคนเข้าเมืองเมื่อคุณเดินทางมาถึง</li>
+    </ul>
+    </div>
+    <div class="subsec" id="visit-japan-web">
+      <h3>ทุกคน ไม่ว่าจะมีวีซ่าหรือไม่: Visit Japan Web</h3>
+    <ul class="body-list">
+      <li>Visit Japan Web เป็นบริการออนไลน์ของรัฐบาลญี่ปุ่นสำหรับ<strong>ขั้นตอนการเดินทางเข้าประเทศ</strong> ไม่ใช่<strong>วีซ่า</strong> และไม่เกี่ยวข้องกับการยกเว้นวีซ่าหรือ eVISA แต่อย่างใด</li>
+      <li>ลงทะเบียนพาสปอร์ต เที่ยวบิน และใบสำแดงศุลกากรล่วงหน้า แล้วคุณจะได้<strong>คิวอาร์โค้ดเดียว</strong>เพื่อแสดงที่ด่านตรวจคนเข้าเมืองและศุลกากรเมื่อเดินทางมาถึง ใช้กับขั้นตอนการซื้อสินค้าปลอดภาษีได้ด้วย</li>
+      <li>ใช้ฟรี ดำเนินการโดย Digital Agency และเป็นเว็บไซต์เท่านั้น — <strong>ไม่มีแอปอย่างเป็นทางการ</strong> ระวังเว็บไซต์และแอปเสียเงินปลอมที่เลียนแบบ</li>
+      <li>บัตรขาเข้าแบบกระดาษยังมีอยู่หากคุณชอบแบบนั้น แต่คิวอาร์โค้ดเร็วกว่า</li>
+    </ul>
+    </div>
+    <p class="emg-subhead">ลิงก์ทางการ</p>
+    <ul class="body-list">
+      <li><a href="https://www.mofa.go.jp/j_info/visit/visa/short/Novisa.html" target="_blank" rel="noopener">MOFA: รายชื่อประเทศที่ได้รับการยกเว้นวีซ่า (การพำนักระยะสั้น)</a>: รายชื่ออย่างเป็นทางการของ 74 ประเทศและภูมิภาคที่ได้รับการยกเว้น พร้อมเงื่อนไขของแต่ละที่</li>
+      <li><a href="https://www.mofa.go.jp/j_info/visit/visa/visaonline.html" target="_blank" rel="noopener">MOFA: เกี่ยวกับระบบ JAPAN eVISA</a>: ใครยื่นได้บ้าง และวิธีการ</li>
+      <li><a href="https://www.evisa.mofa.go.jp/index" target="_blank" rel="noopener">เว็บไซต์ยื่น JAPAN eVISA</a>: สถานที่ทางการเพียงแห่งเดียวสำหรับยื่นออนไลน์หรือลงทะเบียนพาสปอร์ต IC ของอินโดนีเซีย</li>
+      <li><a href="https://www.mofa.go.jp/j_info/visit/visa/index.html" target="_blank" rel="noopener">MOFA: วีซ่า — หน้าแรก</a>: แบบฟอร์มคำร้อง รายการตรวจสอบเอกสาร และลิงก์ไปยังสถานทูต</li>
+      <li><a href="https://www.vjw.digital.go.jp" target="_blank" rel="noopener">Visit Japan Web</a>: ลงทะเบียนขั้นตอนการเดินทางเข้าประเทศและรับคิวอาร์โค้ดของคุณ (ฟรี ทางการ)</li>
+    </ul>
+    <p class="note">(ตรวจสอบเมื่อธันวาคม 2026 กฎวีซ่าเป็นข้อมูลที่เปลี่ยนแปลงเร็วที่สุดในหน้านี้ — โปรดยืนยันผ่านลิงก์ทางการด้านบนก่อนจองเสมอ)</p>
+  </section>
+  <section id="entry" aria-labelledby="entry-h">
+    <h2 id="entry-h">③ การเดินทางมาถึง (สนามบิน → ตัวเมือง วิธีที่ถูกที่สุด)</h2>
+    <p>สนามบินใหญ่ของญี่ปุ่นตั้งอยู่ห่างจากตัวเมืองพอสมควร และรถไฟด่วนพิเศษก็ตั้งราคาสำหรับคนที่เร่งรีบ ตัวเลือกด้านล่างเป็นแบบที่ถูกที่สุดและตรงไปตรงมาที่สุด — แบบที่คนท้องถิ่นใช้กันจริง ราคาตรวจสอบเมื่อธันวาคม 2026</p>
+    <ul class="body-list">
+      <li><strong>นาริตะ (NRT) → โตเกียว</strong>: รถบัสสนามบินราคาประหยัดไปย่านสถานีโตเกียวประมาณ <strong>¥1,300</strong> รถไฟ Keisei Access Express ประมาณ <strong>¥1,270</strong> ไปทางอาซากุสะและอุเอโนะ ส่วน Narita Express และ Keisei Skyliner เร็วกว่าแต่แพงกว่าสองถึงสามเท่า — ข้ามไปได้เลยถ้างบสำคัญ</li>
+      <li><strong>ฮาเนดะ (HND) → โตเกียว</strong>: ฮาเนดะอยู่ใกล้ใจกลางเมือง สาย Keikyu (ไปชินากาวะ) หรือ Tokyo Monorail (ไปฮามามัตสึโจ) ประมาณ <strong>¥300</strong> — เป็นหนึ่งในการเดินทางสนามบินเข้าตัวเมืองที่ถูกที่สุดในประเทศ</li>
+      <li><strong>คันไซ (KIX) → โอซาก้า</strong>: รถไฟด่วนสนามบินสาย Nankai ไปนัมบะประมาณ <strong>¥970</strong> และเป็นการเดินทางแบบง่ายที่ถูกที่สุด บริการ airport rapid ของ JR ไปเทนโนจิและสถานีโอซาก้าแพงกว่าเล็กน้อย</li>
+      <li>ที่ทุกสนามบิน ให้เดินตามป้าย "Trains" หรือ "Buses" ที่ชั้นผู้โดยสารขาเข้า การซื้อบัตร IC สำหรับเดินทาง (Suica และอื่น ๆ) ที่สถานีสนามบินจะทำให้การเดินทางในเมืองง่ายขึ้นมาก — ดูข้อ ④</li>
+    </ul>
+  </section>
+  <section id="local" aria-labelledby="local-h">
+    <h2 id="local-h">④ ในญี่ปุ่น</h2>
+    <div class="subsec" id="atm">
+      <h3>เงินสดและตู้ ATM (บัตรต่างชาติ)</h3>
+    <ul class="body-list">
+      <li>ใช้<strong>ตู้ ATM ของ Seven Bank</strong> — ตู้ที่อยู่ในร้านสะดวกซื้อ 7-Eleven รับบัตรต่างประเทศส่วนใหญ่ (Visa, Mastercard, UnionPay และอื่น ๆ) มีเมนูภาษาอังกฤษครบ และส่วนใหญ่เปิด 24 ชั่วโมง ในเมืองใด ๆ คุณแทบไม่ต้องเดินเกินสองสามนาทีก็เจอ</li>
+      <li><strong>ตู้ ATM ของ Japan Post Bank</strong> (ในที่ทำการไปรษณีย์ มีเครื่องหมาย ゆうちょ / JP Bank) ก็รับบัตรที่ออกในต่างประเทศหลายชนิดเช่นกัน</li>
+      <li>คำเตือน: ตู้ ATM ของธนาคารญี่ปุ่นทั่วไปจำนวนมาก<strong>ไม่</strong>รับบัตรที่ออกนอกญี่ปุ่น หากเครื่องปฏิเสธบัตรของคุณ อย่าตกใจ — เดินไป 7-Eleven ที่ใกล้ที่สุด</li>
+      <li>วงเงินต่อครั้งสำหรับบัตรต่างประเทศโดยทั่วไปอยู่ราว ¥50,000–¥100,000 และธนาคารต้นทางของคุณอาจเก็บค่าธรรมเนียมเอง หากเครื่องเสนอให้คิดเงินเป็นสกุลเงินประเทศของคุณ ให้ปฏิเสธและเลือกเยน (JPY) — อัตราแลกเปลี่ยนของเครื่องมักแย่กว่า</li>
+    </ul>
+    <p class="note">(ตรวจสอบเมื่อธันวาคม 2026 ค่าธรรมเนียมและวงเงินมีการเปลี่ยนแปลง — โปรดตรวจสอบกับธนาคารของคุณก่อนออกเดินทาง)</p>
+    </div>
+    <div class="subsec" id="sim">
+      <h3>ซิมและ eSIM</h3>
+    <ul class="body-list">
+      <li>วิธีที่ง่ายที่สุด: ซื้อ <strong>eSIM</strong> ออนไลน์ก่อนเดินทางมาถึง และเปิดใช้งานเมื่อลงเครื่อง ไม่ต้องต่อคิว ไม่ต้องไปที่เคาน์เตอร์ ไม่ต้องใช้เอกสาร</li>
+      <li>ซิมข้อมูลแบบการ์ดก็มีขายที่เคาน์เตอร์สนามบินและร้านเครื่องใช้ไฟฟ้า ซิมสำหรับนักท่องเที่ยวแทบทั้งหมดเป็น<strong>แบบข้อมูลอย่างเดียว</strong> (ไม่มีหมายเลขโทรศัพท์ญี่ปุ่น) — เพียงพอสำหรับแผนที่ การแปล และแอปส่งข้อความ</li>
+      <li>มี Wi-Fi ฟรีที่สนามบิน สถานี และร้านสะดวกซื้อ แต่ไม่ทั่วถึง ให้ถือว่าเป็นโบนัส ไม่ใช่การเชื่อมต่อหลักของคุณ</li>
+    </ul>
+    </div>
+    <div class="subsec" id="stay">
+      <h3>ที่พัก</h3>
+    <ul class="body-list">
+      <li>ตัวเลือกประหยัดมาตรฐานคือ <strong>โฮสเทลและเกสต์เฮาส์ โรงแรมแคปซูล และเครือโรงแรมธุรกิจ</strong> — สะอาดและปลอดภัยเป็นพื้นฐาน แม้ในระดับที่ถูกที่สุด</li>
+      <li>การพักใกล้สถานีใหญ่มักดีกว่าการพักในย่านท่องเที่ยวชื่อดัง: ถูกกว่า เดินทางสะดวกกว่า และรายล้อมด้วยร้านอาหารที่คนท้องถิ่นกินกันจริง ๆ</li>
+    </ul>
+    </div>
+    <div class="subsec" id="food">
+      <h3>อาหารและน้ำ</h3>
+    <p>น้ำประปาปลอดภัยทุกที่ ดังนั้นความท้าทายเรื่องอาหารในญี่ปุ่นไม่ใช่สุขอนามัย — แต่คือการเลือก เริ่มจากตรงนี้:</p>
+    <div class="dishes">
+      <h4>กินสิ่งเหล่านี้ได้เลย: 3 ตัวเลือกที่ปลอดภัย</h4>
+      <p class="dishes-lead">ราคาถูก หาได้แทบทุกที่ และสั่งง่ายแม้ไม่รู้ภาษาญี่ปุ่นเลย เริ่มจากสิ่งเหล่านี้แล้วคุณจะไม่อด</p>
+      <div class="dish">
+        <p><span class="dish-local">牛丼</span> <span class="dish-read">(gyūdon)</span><br>
+        <span class="dish-name">ข้าวหน้าเนื้อ (Beef bowl)</span> <span class="dish-price">¥400–¥550</span></p>
+        <p>เนื้อวัวหั่นบางและหัวหอมตุ๋นในซอสโชยุรสหวาน ราดบนข้าว ร้านเครืออย่าง Yoshinoya, Sukiya และ Matsuya มีอยู่ทุกที่ เปิดถึงดึก และข้าวของคุณจะมาถึงภายในหนึ่งหรือสองนาทีหลังสั่ง</p>
+      </div>
+      <div class="dish">
+        <p><span class="dish-local">回転寿司</span> <span class="dish-read">(kaiten-zushi)</span><br>
+        <span class="dish-name">ซูชิสายพาน (Conveyor-belt sushi)</span> <span class="dish-price">from about ¥120 per plate</span></p>
+        <p>หยิบจานจากสายพานที่เคลื่อนผ่าน หรือสั่งผ่านจอสัมผัส (มีเมนูภาษาอังกฤษทั่วไป) ค่าใช้จ่ายนับจากจำนวนจานในตอนท้าย จึงควบคุมงบได้ง่าย</p>
+      </div>
+      <div class="dish">
+        <p><span class="dish-local">ラーメン</span> <span class="dish-read">(rāmen)</span><br>
+        <span class="dish-name">ราเม็ง</span> <span class="dish-price">¥800–¥1,200</span></p>
+        <p>ร้านส่วนใหญ่มีเครื่องขายตั๋วที่ทางเข้า ใส่เงินสด กดปุ่มสำหรับชามที่คุณต้องการ แล้วยื่นตั๋วให้พนักงาน ไม่ต้องใช้ภาษาญี่ปุ่นนอกจากชี้ปุ่มรูปภาพ</p>
+      </div>
+    </div>
+    </div>
+    <div class="subsec" id="manners">
+      <h3>มารยาทและสิ่งที่ไม่ควรทำ</h3>
+    <ul class="body-list">
+      <li>บนรถไฟ ให้ตั้งโทรศัพท์เป็นโหมดเงียบ (ในญี่ปุ่นเรียกว่า "manner mode") และ<strong>อย่ารับโทรศัพท์บนรถ</strong> การคุยเบา ๆ ทำได้</li>
+      <li><strong>อย่าให้ทิป</strong> ไม่ว่าที่ไหน (ดูข้อ ①)</li>
+      <li>ถังขยะสาธารณะมีน้อยมาก พกขยะของคุณไปด้วยและทิ้งที่โรงแรมหรือร้านสะดวกซื้อ</li>
+      <li>ถอดรองเท้าทุกที่ที่คุณเห็นทางเข้ายกระดับ เสื่อทาทามิ หรือแถวรองเท้าแตะที่เตรียมไว้ให้คุณ — และอย่าเหยียบเสื่อทาทามิทั้งที่สวมรองเท้าแตะเด็ดขาด</li>
+      <li>บันไดเลื่อน: ยืน<strong>ด้านซ้ายในโตเกียว</strong>และญี่ปุ่นตะวันออก <strong>ด้านขวาในโอซาก้า</strong>และภาคตะวันตก หากไม่แน่ใจ ให้ทำตามคนข้างหน้า</li>
+      <li>บนชานชาลา ให้ต่อคิวที่เครื่องหมายบนพื้น และรอให้ทุกคนลงจากรถก่อนที่คุณจะขึ้น</li>
+    </ul>
+    </div>
+    <div class="subsec" id="videos">
+      <h3>วิดีโอ</h3>
+    <div class="link-cards">
+      <a class="link-card" href="https://www.youtube.com/playlist?list=PLABNkLv99jM4" target="_blank" rel="noopener">
+        <span class="lc-title">โอกินาวะ (นาฮะ) — เพลย์ลิสต์วิดีโอ</span>
+        <p class="lc-desc">เพลย์ลิสต์ YouTube (RANTAU)</p>
+      </a>
+    </div>
+    </div>
+    <div class="subsec" id="booking">
+      <h3>จองการเดินทางและที่พัก</h3>
+    <div class="booking-box">
+      <p>เที่ยวบิน รถไฟ และโรงแรมทั่วญี่ปุ่นสามารถเปรียบเทียบและจองได้ในที่เดียวที่ Trip.com</p>
+      <a class="btn" href="https://jp.trip.com/?Allianceid=4156342&SID=334940355" target="_blank" rel="sponsored noopener">ค้นหาบน Trip.com</a>
+    </div>
+    </div>
+  </section>
+  <section id="emergency" aria-labelledby="emergency-h">
+    <h2 id="emergency-h">⑤ หมายเลขฉุกเฉิน</h2>
+    <p class="emg-lead">สองหมายเลขครอบคลุมเกือบทุกเรื่องในญี่ปุ่น แตะหมายเลขเพื่อโทร คำภาษาญี่ปุ่นเขียนอยู่ข้างแต่ละหมายเลข — หากคุณอธิบายสถานการณ์ไม่ได้ ให้แสดงหน้าจอนี้ให้คนใกล้ตัวดูแล้วชี้</p>
+    <div class="emg-first">
+      <h3>ขั้นตอนแรก (ตามสถานการณ์)</h3>
+      <div class="emg-case">
+        <p class="emg-case-t">กระเป๋าเงินหรือบัตรหาย</p>
+        <ol>
+          <li>ระงับบัตรทันทีในแอปของธนาคาร หรือทางโทรศัพท์</li>
+          <li>แจ้งตำรวจและขอรายงานเป็นลายลักษณ์อักษร (จำเป็นสำหรับการเคลมประกัน)</li>
+          <li>ติดต่อสถานทูตหรือสถานกงสุลของคุณ (ดูด้านล่าง)</li>
+          <li>จัดหาเงินสดสำหรับช่วงนี้ — บัตรสำรอง บริการโอนเงิน หรือเพื่อนร่วมเดินทาง</li>
+        </ol>
+      </div>
+      <div class="emg-case">
+        <p class="emg-case-t">พาสปอร์ตหาย</p>
+        <ol>
+          <li>แจ้งตำรวจและขอรายงานเป็นลายลักษณ์อักษร</li>
+          <li>ไปที่สถานทูตหรือสถานกงสุลของคุณเพื่อขอเอกสารเดินทางฉุกเฉิน</li>
+          <li>ติดต่อสายการบินเรื่องการจองเที่ยวบินกลับใหม่</li>
+        </ol>
+      </div>
+      <div class="emg-case">
+        <p class="emg-case-t">เจ็บป่วยหรืออุบัติเหตุ</p>
+        <ol>
+          <li>โทร 119 เพื่อเรียกรถพยาบาล (ฟรีในญี่ปุ่น)</li>
+          <li>ติดต่อศูนย์ช่วยเหลือของประกันการเดินทางของคุณ</li>
+          <li>แสดงพาสปอร์ตและรายละเอียดประกันที่โรงพยาบาล</li>
+        </ol>
+      </div>
+      <div class="emg-case">
+        <p class="emg-case-t">โทรศัพท์หาย</p>
+        <ol>
+          <li>ใช้ “find my device” จากอุปกรณ์อื่นเพื่อค้นหาและล็อกเครื่อง</li>
+          <li>ขอให้ผู้ให้บริการระงับซิม</li>
+          <li>แจ้งตำรวจ</li>
+        </ol>
+      </div>
+    </div>
+    <ul class="emg-list">
+      <li><span class="emg-label">ตำรวจ<span class="emg-local">警察 (keisatsu)</span></span><a class="emg-num" href="tel:110" aria-label="ตำรวจ 110">110</a></li>
+      <li><span class="emg-label">ดับเพลิง / รถพยาบาล<span class="emg-local">消防・救急 (shōbō / kyūkyū)</span></span><a class="emg-num" href="tel:119" aria-label="ดับเพลิงและรถพยาบาล 119">119</a></li>
+    </ul>
+    <p style="margin-top:14px">ทั้งสองหมายเลขใช้ได้ทั่วประเทศและโทรฟรี สำหรับพาสปอร์ตหายหรือปัญหาใหญ่อื่น ๆ สถานทูตหรือสถานกงสุลของประเทศคุณเอง (ส่วนใหญ่อยู่ในโตเกียว) คือที่พึ่งของคุณ — ค้นหาหมายเลขไว้ก่อนเดินทางและบันทึกไว้ในโทรศัพท์</p>
+    <div class="emg-nosim">
+      <h3>ไม่มีซิม / ไม่มีสัญญาณ?</h3>
+      <ul>
+        <li>การโทรฉุกเฉินโทรฟรี และในโทรศัพท์หลายรุ่น 110 และ 119 ใช้ได้แม้ไม่มีซิมการ์ดหรือแพ็กเกจท้องถิ่น</li>
+        <li>หากคุณโทรไม่ได้ ให้ขอให้ใครก็ได้ใกล้ตัว — พนักงานสถานี พนักงานต้อนรับโรงแรม พนักงานร้านสะดวกซื้อ — โทรให้คุณ แสดงหน้าจอนี้ให้พวกเขาดู</li>
+        <li>Wi-Fi ของสนามบิน โรงแรม และคาเฟ่สามารถเปิดหน้านี้ได้</li>
+        <li>บันทึกภาพการ์ดฉุกเฉินด้านล่างไว้ในรูปภาพของคุณ เพื่อให้คุณเห็นหมายเลขได้แม้ไม่มีการเชื่อมต่อเลย</li>
+      </ul>
+    </div>
+    <p class="emg-save">
+      <a class="btn btn-save" href="https://yuichiro-morimoto.github.io/rantau/emergency-jp.png" download>บันทึกการ์ดฉุกเฉิน (รูปภาพ)</a>
+      <span class="cap" style="display:block">เก็บไว้ในแอปรูปภาพของคุณ — ใช้ได้ออฟไลน์ ไม่มีซิมก็ได้</span>
+    </p>
+    <p class="note">หมายเลข: ข้อมูลทางการของรัฐบาลญี่ปุ่น (ตำรวจ 110 / ดับเพลิงและรถพยาบาล 119 ใช้ได้ทั่วประเทศ) ตรวจสอบเมื่อธันวาคม 2026</p>
+  </section>
+  <section id="question" aria-labelledby="question-h">
+    <h2 id="question-h">คำถามเกี่ยวกับญี่ปุ่น</h2>
+    <div class="booking-box">
+      <p>หากมีเรื่องเกี่ยวกับการเที่ยวญี่ปุ่นที่ยังไม่ครอบคลุมในหน้านี้ ถามผ่านแบบฟอร์ม คำถามจะถูกใช้ในการตัดสินใจว่าจะเพิ่มอะไรในหน้านี้ต่อไป (ตัวแบบฟอร์มเป็นภาษาญี่ปุ่น — เขียนคำถามเป็นภาษาไทยได้เลย)</p>
+      <a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLSfI6CfC6_WKhwnAaPkiQFoDnYqJyp2DiS-t7_hc_ntVtD770g/viewform?entry.915332069=%E6%97%A5%E6%9C%AC" target="_blank" rel="noopener">ถามคำถามเกี่ยวกับญี่ปุ่น</a>
+    </div>
+  </section>
+</main>
+
+<a class="emg-bar" href="#emergency">🚨 ฉุกเฉิน</a>
+
+<footer class="site-footer">
+  <div class="site-footer-in">
+    <p class="foot-brand">RANTAU DATABASE</p>
+    <nav aria-label="Site links">
+      <a href="https://yuichiro-morimoto.github.io/">หน้าแรกเว็บไซต์ทางการ (แผนที่โลก)</a>
+      <a href="https://yuichiro-morimoto.github.io/rantau/">หน้าแรกฐานข้อมูล RANTAU</a>
+      <a href="https://yuichiro-morimoto.github.io/rantau/japan/th/">ญี่ปุ่น (หน้านี้)</a>
+      <a href="https://yuichiro-morimoto.github.io/rantau/vietnam/">เวียดนาม</a>
+      <a href="https://yuichiro-morimoto.github.io/rantau/malaysia/">มาเลเซีย</a>
+      <a href="https://yuichiro-morimoto.github.io/rantau/philippines/">ฟิลิปปินส์</a>
+      <a href="https://yuichiro-morimoto.github.io/rantau/thailand/">ไทย</a>
+      <a href="https://yuichiro-morimoto.github.io/rantau/indonesia/">อินโดนีเซีย</a>
+      <a href="https://yuichiro-morimoto.github.io/rantau/cambodia/">กัมพูชา</a>
+      <a href="https://yuichiro-morimoto.github.io/rantau/korea/">เกาหลี</a>
+      <a href="https://yuichiro-morimoto.github.io/lcc7kg/">Nanakiro (เดินทางด้วยสัมภาระ 7 กก.)</a>
+    </nav>
+    <p>ข้อมูลในหน้านี้ตรวจสอบเมื่อธันวาคม 2026 กฎวีซ่า ค่าโดยสาร และค่าธรรมเนียมเปลี่ยนแปลงบ่อย — โปรดยืนยันรายละเอียดล่าสุดจากแหล่งข้อมูลทางการที่ลิงก์ไว้ในหน้านี้ก่อนเดินทางเสมอ</p>
+  </div>
+</footer>
+
+</body>
+</html>
