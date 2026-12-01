@@ -1,0 +1,684 @@
+<!DOCTYPE html>
+<html lang="km">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>មគ្គុទ្ទេសក៍ទស្សនាប្រទេសជប៉ុនសម្រាប់ភ្ញៀវបរទេស｜ទិដ្ឋាការតាមសញ្ជាតិ ផ្លូវថោកបំផុតពីអាកាសយានដ្ឋាន និងម៉ាស៊ីន ATM｜មូលដ្ឋានទិន្នន័យ RANTAU</title>
+<meta name="description" content="អ្វីដែលចាំបាច់បំផុតសម្រាប់ទស្សនាប្រទេសជប៉ុន៖ ច្បាប់ទិដ្ឋាការបែងចែកជា ៥ ក្រុមតាមសញ្ជាតិ, Visit Japan Web, ផ្លូវថោកបំផុតពីអាកាសយានដ្ឋាន Narita, Haneda និង Kansai, ម៉ាស៊ីន ATM ដែលទទួលកាតបរទេស, ស៊ីម, ម្ហូបអាហារ, សីលធម៌ និងលេខបន្ទាន់។ បានត្រួតពិនិត្យ ខែធ្នូ ឆ្នាំ២០២៦។">
+<style>
+:root{
+  --blue:#01A1DD;
+  --blue-dark:#01658c;
+  --blue-darker:#014d6b;
+  --blue-pale:#eaf6fb;
+  --red:#b3261e;
+  --ink:#22303c;
+  --ink-soft:#46545f;
+  --muted:#54687a;
+  --line:#dde6ec;
+  --bg:#f7fafc;
+  --card:#ffffff;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans","Noto Sans CJK JP","Yu Gothic",YuGothic,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.9;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+a{color:var(--blue-dark)}
+a:hover{color:var(--blue-dark);text-decoration-thickness:2px}
+a:focus-visible,.btn:focus-visible{
+  outline:3px solid var(--blue-dark);outline-offset:2px;border-radius:4px;
+}
+
+/* ---------- header ---------- */
+.site-header{background:var(--card);border-bottom:1px solid var(--line)}
+.site-header-in{
+  max-width:820px;margin:0 auto;padding:14px 24px;
+  display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;
+}
+.brand{display:flex;align-items:baseline;gap:12px;text-decoration:none;padding:8px 0}
+.brand .rantau{
+  font-family:"Archivo","Arial Black","Hiragino Kaku Gothic ProN",sans-serif;
+  font-weight:700;font-stretch:125%;letter-spacing:.14em;font-size:1.375rem;color:var(--ink);
+}
+.brand .brand-sub{font-size:0.8125rem;color:var(--muted);letter-spacing:.18em}
+.back-link{font-size:0.84375rem;text-decoration:none;white-space:nowrap;padding:12px 4px;display:inline-block}
+.back-link:hover{text-decoration:underline}
+
+/* ---------- layout ---------- */
+.wrap{max-width:820px;margin:0 auto;padding:0 24px 72px}
+.country-head{padding:44px 0 8px}
+.country-head .kicker{font-family:"Archivo","Arial Black",sans-serif;font-stretch:125%;font-size:0.78125rem;letter-spacing:.28em;color:var(--blue-dark);font-weight:700;margin-bottom:10px}
+.logo-rantau{font-family:"Archivo","Arial Black",sans-serif;font-weight:700;font-stretch:125%;letter-spacing:.03em}
+h1{font-size:2.125rem;font-weight:800;letter-spacing:.04em;line-height:1.4}
+.country-meta{margin-top:12px;color:var(--ink-soft);font-size:0.90625rem}
+.country-meta .cities{margin-top:4px;color:var(--muted);font-size:0.84375rem}
+
+/* ---------- conclusion box ---------- */
+.conclusion{
+  margin:30px 0 8px;background:var(--blue-pale);
+  border:1px solid #cfe9f5;border-left:4px solid var(--blue);
+  border-radius:12px;padding:24px 28px;
+}
+.conclusion h2{font-size:0.9375rem;letter-spacing:.14em;color:var(--blue-dark);margin-bottom:12px;font-weight:800}
+.conclusion ul{list-style:none}
+.conclusion li{position:relative;padding-left:22px;margin:6px 0;font-size:0.96875rem;line-height:1.8}
+.conclusion li::before{content:"";position:absolute;left:2px;top:13px;width:7px;height:7px;border-radius:50%;background:var(--blue)}
+
+/* ---------- sections ---------- */
+section{margin-top:44px}
+section h2{
+  font-size:1.3125rem;font-weight:800;letter-spacing:.03em;line-height:1.5;
+  padding-bottom:10px;border-bottom:2px solid var(--blue);margin-bottom:18px;
+}
+section p{margin:12px 0;color:var(--ink)}
+section ul.body-list{list-style:none;margin:12px 0}
+section ul.body-list li{position:relative;padding-left:22px;margin:8px 0}
+section ul.body-list li::before{content:"";position:absolute;left:2px;top:13px;width:6px;height:6px;border-radius:50%;background:var(--blue)}
+.note{font-size:0.84375rem;color:var(--muted);margin-top:10px}
+.placeholder{
+  border:1.5px dashed #b9cbd6;border-radius:10px;padding:16px 20px;
+  color:var(--ink-soft);background:#fbfdfe;font-size:0.9375rem;margin:12px 0;
+}
+
+/* ---------- emergency ---------- */
+.emergency{
+  margin-top:36px;background:var(--card);
+  border:2px solid var(--red);border-radius:14px;padding:26px 28px;
+}
+.emergency h2{border-bottom:2px solid var(--red)}
+.emg-lead{font-size:0.9375rem;margin:10px 0 4px}
+.emg-list{list-style:none;margin:8px 0}
+.emg-list li{
+  display:flex;justify-content:space-between;align-items:center;gap:16px;
+  padding:8px 0;border-bottom:1px solid var(--line);
+}
+.emg-label{font-weight:700;line-height:1.5}
+.emg-local{display:block;font-weight:400;font-size:0.875rem;color:var(--blue-dark)}
+.emg-num{
+  font-size:1.75rem;font-weight:800;color:var(--red);text-decoration:none;
+  padding:6px 10px;min-height:44px;display:inline-flex;align-items:center;
+  letter-spacing:.03em;white-space:nowrap;line-height:1.2;
+}
+.emg-num:hover{color:var(--red);text-decoration:underline}
+.emg-subhead{margin:22px 0 2px;font-weight:800;font-size:1rem;color:var(--blue-dark)}
+.emg-list li.emg-embassy-row .emg-label{font-weight:600;font-size:0.9375rem}
+.emg-num-long{font-size:1.1875rem;color:var(--blue-dark)}
+.emg-num-long:hover{color:var(--blue-dark)}
+.emg-nosim{margin-top:22px;background:var(--blue-pale);border-radius:10px;padding:16px 20px}
+.emg-nosim h3{font-size:0.9375rem;margin-bottom:8px}
+.emg-nosim ul{list-style:none}
+.emg-nosim li{position:relative;padding-left:20px;margin:6px 0;font-size:0.9375rem;line-height:1.75}
+.emg-nosim li::before{content:"";position:absolute;left:2px;top:12px;width:6px;height:6px;border-radius:50%;background:var(--blue)}
+.emg-save{margin-top:20px}
+.emg-save .cap{font-size:0.84375rem;color:var(--muted);margin-top:8px}
+
+/* ---------- essentials ---------- */
+.ess{margin:6px 0}
+.ess>div{
+  display:grid;grid-template-columns:9.5rem 1fr;gap:4px 18px;
+  padding:12px 0;border-bottom:1px solid var(--line);
+}
+.ess dt{font-weight:800}
+.ess dd{margin:0}
+
+/* ---------- mori's point (speech bubble) ---------- */
+.point{
+  position:relative;margin:24px 0 6px;
+  background:var(--blue-pale);border:1px solid #cfe9f5;border-radius:14px;
+  padding:16px 22px 12px;
+}
+.point::before{
+  content:"";position:absolute;top:-8px;left:36px;width:15px;height:15px;
+  background:var(--blue-pale);border-left:1px solid #cfe9f5;border-top:1px solid #cfe9f5;
+  transform:rotate(45deg);
+}
+.point .point-label{
+  display:inline-block;font-size:0.8125rem;font-weight:800;
+  letter-spacing:.1em;color:var(--blue-dark);margin-bottom:2px;
+}
+.point p{margin:4px 0}
+
+/* ---------- block subsections ---------- */
+.emg-jump{margin:14px 0 0;font-size:0.9375rem}
+.emg-jump a{font-weight:700}
+.subsec{margin-top:32px}
+.subsec>h3{
+  font-size:1.125rem;font-weight:800;letter-spacing:.02em;line-height:1.5;
+  border-left:4px solid var(--blue);padding-left:12px;margin-bottom:12px;
+}
+.subsec p{margin:12px 0}
+.emg-official{margin-top:22px}
+
+/* ---------- dishes (これを食べればOK) ---------- */
+.dishes{
+  margin-top:20px;background:#fffdf5;
+  border:1px solid #eadfc0;border-left:4px solid #d9a514;
+  border-radius:12px;padding:18px 22px 10px;
+}
+.dishes h4{font-size:1rem;font-weight:800;margin-bottom:6px}
+.dishes .dishes-lead{font-size:0.875rem;color:var(--ink-soft);margin:0 0 8px}
+.dish{padding:10px 0;border-top:1px dashed #e3d9b8}
+.dish:first-of-type{border-top:none}
+.dish .dish-name{font-weight:800;font-size:1.0625rem}
+.dish .dish-local{font-weight:800;color:var(--blue-dark)}
+.dish .dish-read{font-size:0.875rem;color:var(--muted)}
+.dish .dish-price{font-size:0.875rem;font-weight:700;color:#8a6d00}
+.dish p{margin:4px 0;font-size:0.9375rem}
+
+/* ---------- link cards / booking ---------- */
+.link-cards{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:6px}
+.link-card{
+  display:block;background:var(--card);border:1px solid var(--line);border-radius:12px;
+  padding:18px 20px;text-decoration:none;color:var(--ink);min-height:44px;
+}
+.link-card:hover{border-color:var(--blue-dark)}
+.link-card .lc-title{font-weight:700;font-size:0.96875rem;color:var(--ink)}
+.link-card .lc-desc{font-size:0.84375rem;color:var(--muted);margin-top:4px;line-height:1.7}
+.booking-box{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:24px 28px}
+.booking-box p{margin:0 0 14px}
+.btn{
+  display:inline-flex;align-items:center;min-height:48px;
+  background:var(--blue-dark);color:#fff;text-decoration:none;
+  font-weight:700;font-size:0.9375rem;letter-spacing:.05em;
+  padding:12px 30px;border-radius:999px;
+}
+.btn:hover{background:var(--blue-darker);color:#fff}
+.btn-save{background:var(--red)}
+.btn-save:hover{background:#8f1d16}
+
+/* ---------- top page ---------- */
+.country-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:6px}
+.country-card{
+  display:block;background:var(--card);border:1px solid var(--line);border-radius:12px;
+  padding:20px 22px;text-decoration:none;color:var(--ink);min-height:44px;
+}
+.country-card:hover{border-color:var(--blue-dark)}
+.country-card .cc-name{font-weight:800;font-size:1.125rem}
+.country-card .cc-en{font-size:0.75rem;letter-spacing:.22em;color:var(--blue-dark);font-weight:700;margin-left:8px}
+.country-card .cc-desc{font-size:0.875rem;color:var(--ink-soft);margin-top:6px;line-height:1.75}
+.soon-list{list-style:none;margin:12px 0}
+.soon-list li{
+  display:flex;gap:14px;align-items:baseline;padding:10px 0;border-bottom:1px solid var(--line);
+}
+.soon-badge{
+  flex:none;font-size:0.75rem;font-weight:800;letter-spacing:.08em;color:var(--blue-dark);
+  border:1.5px solid var(--blue-dark);border-radius:999px;padding:2px 12px;
+}
+.soon-list .soon-name{font-weight:700;white-space:nowrap}
+.soon-list .soon-desc{font-size:0.875rem;color:var(--ink-soft)}
+.cta-box{
+  background:var(--blue-pale);border:1px solid #cfe9f5;border-radius:14px;
+  padding:26px 28px;margin-top:8px;
+}
+.cta-box h2{border-bottom:none;margin-bottom:10px;padding-bottom:0}
+.tip-box{
+  background:var(--card);border:1px solid var(--line);border-left:4px solid var(--blue);
+  border-radius:12px;padding:20px 24px;margin-top:26px;
+}
+.tip-box .tip-title{font-weight:800;color:var(--blue-dark);margin-bottom:6px}
+
+/* ---------- footer ---------- */
+.site-footer{border-top:1px solid var(--line);background:var(--card);margin-top:64px}
+.site-footer-in{max-width:820px;margin:0 auto;padding:32px 24px 40px;font-size:0.84375rem;color:var(--muted)}
+.site-footer nav{display:flex;gap:6px 22px;flex-wrap:wrap;margin-bottom:14px}
+.site-footer nav a{text-decoration:none;padding:10px 2px;display:inline-block}
+.site-footer nav a:hover{text-decoration:underline}
+.site-footer .foot-brand{
+  font-family:"Archivo","Arial Black",sans-serif;
+  font-weight:700;font-stretch:125%;letter-spacing:.14em;color:var(--ink-soft);font-size:0.875rem;margin-bottom:8px;
+}
+
+/* ---------- quick jump (P1-2) ---------- */
+body{padding-bottom:76px}
+.quick-jump{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 0}
+.quick-jump a{
+  display:inline-flex;align-items:center;min-height:44px;padding:8px 16px;
+  background:var(--card);border:1.5px solid var(--blue-dark);border-radius:999px;
+  color:var(--blue-dark);font-weight:700;font-size:0.875rem;text-decoration:none;
+}
+.quick-jump a:hover{background:var(--blue-pale)}
+.quick-jump a.qj-emg{border-color:var(--red);color:var(--red)}
+.quick-jump a.qj-emg:hover{background:#fdf3f2}
+
+/* ---------- fixed emergency bar (P1-1) ---------- */
+.emg-bar{
+  position:fixed;left:50%;transform:translateX(-50%);bottom:14px;z-index:50;
+  display:inline-flex;align-items:center;min-height:48px;padding:10px 24px;
+  background:var(--red);color:#fff;font-weight:800;font-size:0.9375rem;letter-spacing:.03em;
+  border-radius:999px;text-decoration:none;box-shadow:0 4px 16px rgba(0,0,0,.28);white-space:nowrap;
+}
+.emg-bar:hover{background:#8f1d16;color:#fff}
+
+/* ---------- emergency first steps (P1-1) ---------- */
+.emg-first{margin:16px 0 6px;background:#fdf3f2;border:1px solid #f0d4d1;border-radius:10px;padding:16px 20px 8px}
+.emg-first>h3{font-size:0.9375rem;margin-bottom:6px;color:var(--red)}
+.emg-case{margin:10px 0}
+.emg-case-t{font-weight:800;font-size:0.9375rem;margin:0}
+.emg-case ol{margin:4px 0 0 22px}
+.emg-case li{margin:3px 0;font-size:0.9375rem;line-height:1.75}
+
+/* ---------- language switcher (Japan page) ---------- */
+.lang-switch{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0 0;align-items:center}
+.lang-switch .ls-label{font-size:0.8125rem;color:var(--muted);font-weight:700;letter-spacing:.06em}
+.lang-switch a,.lang-switch .ls-cur{
+  display:inline-flex;align-items:center;min-height:40px;padding:6px 14px;border-radius:999px;
+  border:1.5px solid var(--line);background:var(--card);
+  font-size:0.875rem;font-weight:700;text-decoration:none;color:var(--blue-dark);
+}
+.lang-switch a:hover{border-color:var(--blue-dark)}
+.lang-switch .ls-cur{border-color:var(--blue-dark);background:var(--blue-pale);color:var(--ink)}
+
+@media(max-width:640px){
+  body{font-size:0.9375rem}
+  h1{font-size:1.6875rem}
+  .country-head{padding-top:32px}
+  .conclusion{padding:20px}
+  section h2{font-size:1.15625rem}
+  .link-cards,.country-grid{grid-template-columns:1fr}
+  .booking-box{padding:20px}
+  .emergency{padding:20px}
+  .emg-num{font-size:1.5rem}
+  .emg-num-long{font-size:1.0625rem}
+  .ess>div{grid-template-columns:1fr;gap:2px}
+  .cta-box{padding:20px}
+}
+@media (prefers-reduced-motion: reduce){
+  html{scroll-behavior:auto}
+  *{transition:none !important;animation:none !important}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "តើខ្ញុំត្រូវការទិដ្ឋាការដើម្បីទស្សនាប្រទេសជប៉ុនដែរឬទេ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "វាអាស្រ័យទាំងស្រុងលើសញ្ជាតិរបស់អ្នក។ ប្រទេសជប៉ុនមានកិច្ចព្រមព្រៀងលើកលែងទិដ្ឋាការជាមួយ ៧៤ ប្រទេស និងតំបន់។ ភាគច្រើនទទួលបាន ៩០ ថ្ងៃ (ក្រុមទី ១)។ ថៃទទួលបាន ១៥ ថ្ងៃ និងប្រ៊ុយណេ ៣០ ថ្ងៃ (ក្រុមទី ២) ហើយឥណ្ឌូនេស៊ី និងកាតាត្រូវចុះឈ្មោះលិខិតឆ្លងដែន IC ជាមុន (ក្រុមទី ៣)។ សញ្ជាតិដែលមិនត្រូវបានលើកលែងត្រូវការទិដ្ឋាការ — តាមអ៊ីនធឺណិតតាមរយៈ JAPAN eVISA ប្រសិនបើមានសិទ្ធិ (ក្រុមទី ៤) ឬនៅស្ថានទូត ឬស្ថានកុងស៊ុលជប៉ុន (ក្រុមទី ៥)។ សូមបញ្ជាក់ពីបញ្ជីលើកលែងផ្លូវការរបស់ MOFA ជានិច្ច មុនពេលកក់។ (បានត្រួតពិនិត្យ ខែធ្នូ ឆ្នាំ២០២៦។)"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "តើ Visit Japan Web ជាទិដ្ឋាការដែរឬទេ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "ទេ។ Visit Japan Web គឺជាគេហទំព័ររដ្ឋាភិបាលឥតគិតថ្លៃដែលដំណើរការដោយ Digital Agency សម្រាប់តែនីតិវិធីចូលប្រទេសប៉ុណ្ណោះ៖ អ្នកចុះឈ្មោះលិខិតឆ្លងដែន ជើងហោះហើរ និងសេចក្តីប្រកាសគយរបស់អ្នកជាមុន រួចបង្ហាញកូដ QR តែមួយនៅអាកាសយានដ្ឋាន។ វាមិនមានអ្វីទាក់ទងនឹងថាតើអ្នកត្រូវការទិដ្ឋាការឬអត់ឡើយ។ គ្មានកម្មវិធីផ្លូវការទេ — សូមប្រុងប្រយ័ត្នចំពោះការចម្លងដែលគិតថ្លៃ។"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "តើម៉ាស៊ីន ATM ណានៅក្នុងប្រទេសជប៉ុនទទួលកាតបរទេស?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "ម៉ាស៊ីន ATM របស់ Seven Bank នៅក្នុងហាងងាយស្រួល 7-Eleven គឺជាជម្រើសលំនាំដើមដែលអាចទុកចិត្តបាន៖ ពួកវាទទួលកាតអន្តរជាតិភាគច្រើន មានម៉ឺនុយភាសាអង់គ្លេស និងដំណើរការពេញមួយថ្ងៃ។ ម៉ាស៊ីន ATM របស់ Japan Post Bank ក៏ទទួលកាតបរទេសជាច្រើនផងដែរ។ ម៉ាស៊ីន ATM របស់ធនាគារជប៉ុនធម្មតាជាច្រើនមិនទទួលកាតដែលចេញនៅបរទេសទេ។"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "តើផ្លូវថោកបំផុតពីអាកាសយានដ្ឋាន Narita ទៅតូក្យូគឺជាអ្វី?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "ឡានក្រុងអាកាសយានដ្ឋានតម្លៃទាបទៅកាន់តំបន់ស្ថានីយ៍តូក្យូប្រហែល ¥1,300 ហើយរថភ្លើង Keisei Access Express ប្រហែល ¥1,270 ទៅកាន់ Asakusa និង Ueno។ Narita Express និង Keisei Skyliner លឿនជាង ប៉ុន្តែថ្លៃជាងពីរទៅបីដង។ (តម្លៃបានត្រួតពិនិត្យ ខែធ្នូ ឆ្នាំ២០២៦។)"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "តើលេខបន្ទាន់របស់ប្រទេសជប៉ុនគឺជាអ្វី?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "ប៉ូលិស៖ 110។ អគ្គីភ័យ និងឡានពេទ្យ៖ 119។ ទាំងពីរដំណើរការទូទាំងប្រទេស ឥតគិតថ្លៃ ហើយនៅលើទូរស័ព្ទជាច្រើនដំណើរការទោះបីជាគ្មានកាតស៊ីមក៏ដោយ។"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "តើទឹកម៉ាស៊ីននៅប្រទេសជប៉ុនអាចផឹកបានដែរឬទេ? តើខ្ញុំត្រូវឲ្យធីបដែរឬទេ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "ទឹកម៉ាស៊ីនមានសុវត្ថិភាពក្នុងការផឹកនៅគ្រប់កន្លែង។ ការឲ្យធីបមិនមាននៅក្នុងប្រទេសជប៉ុនទេ — មិនថានៅភោជនីយដ្ឋាន តាក់ស៊ី ឬសណ្ឋាគារឡើយ។ គ្រាន់តែបង់ចំនួននៅលើវិក្កយបត្រប៉ុណ្ណោះ។"
+      }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="site-header-in">
+    <a class="brand" href="https://yuichiro-morimoto.github.io/rantau/">
+      <span class="rantau">RANTAU</span>
+      <span class="brand-sub">DATABASE</span>
+    </a>
+    <a class="back-link" href="https://yuichiro-morimoto.github.io/rantau/">← ត្រឡប់ទៅទំព័រដើមមូលដ្ឋានទិន្នន័យ RANTAU</a>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <div class="country-head">
+    <p class="kicker">RANTAU DATABASE — JAPAN</p>
+    <h1>ប្រទេសជប៉ុន</h1>
+    <p class="country-meta">ព័ត៌មានជាក់ស្តែងសម្រាប់ទស្សនាប្រទេសជប៉ុន — អ្វីចាំបាច់អប្បបរមាសម្រាប់ធ្វើដំណើរ ញ៉ាំអាហារ និងដោះស្រាយបញ្ហា ដោយគ្មានផ្នែកលើស។ ទំព័រនេះសម្រាប់ភ្ញៀវទេសចរដែលធ្វើដំណើរ<strong>ចូលទៅ</strong>ប្រទេសជប៉ុន (ទំព័រផ្សេងទៀតនៅក្នុងមូលដ្ឋានទិន្នន័យនេះត្រូវបានសរសេរសម្រាប់អ្នកធ្វើដំណើរកាបូបស្ពាយជនជាតិជប៉ុនដែលធ្វើដំណើរចេញទៅក្រៅប្រទេស)។</p>
+    <p class="cities">គ្របដណ្តប់៖ តូក្យូ (Narita · Haneda) · អូសាកា (Kansai) · មូលដ្ឋានទូទាំងប្រទេស · បានត្រួតពិនិត្យ ខែធ្នូ ឆ្នាំ២០២៦</p>
+  </div>
+
+  <nav class="lang-switch" aria-label="Language">
+    <span class="ls-label">ភាសា៖</span>
+      <a href="https://yuichiro-morimoto.github.io/rantau/japan/">English</a>
+      <a href="https://yuichiro-morimoto.github.io/rantau/japan/id/">Bahasa Indonesia</a>
+      <a href="https://yuichiro-morimoto.github.io/rantau/japan/th/">ภาษาไทย</a>
+      <a href="https://yuichiro-morimoto.github.io/rantau/japan/vi/">Tiếng Việt</a>
+      <span class="ls-cur" aria-current="page">ភាសាខ្មែរ</span>
+  </nav>
+
+  <div class="conclusion">
+    <h2>សង្ខេបខ្លី</h2>
+    <ul>
+      <li>ច្បាប់ទិដ្ឋាការត្រូវបានបែងចែកជា <strong>៥ ក្រុមតាមសញ្ជាតិ</strong> — ស្វែងរកក្រុមរបស់អ្នកនៅក្នុងតារាងនៅផ្នែក ② មុននឹងធ្វើអ្វីផ្សេងទៀត។</li>
+      <li><strong>ទឹកម៉ាស៊ីនមានសុវត្ថិភាពក្នុងការផឹក</strong> និង<strong>មិនចាំបាច់ឲ្យធីប</strong>នៅកន្លែងណាក៏ដោយ។</li>
+      <li>សម្រាប់សាច់ប្រាក់ <strong>ម៉ាស៊ីន ATM របស់ Seven Bank (នៅក្នុងហាង 7-Eleven)</strong> ទទួលកាតបរទេសបានដោយអាចទុកចិត្តបាន។</li>
+      <li>ផ្លូវថោកបំផុតពីអាកាសយានដ្ឋាន៖ ប្រហែល <strong>¥1,300 ពី Narita</strong>, <strong>¥300 ពី Haneda</strong>, <strong>¥970 ពី Kansai</strong>។</li>
+      <li>បន្ទាន់៖ <strong>110 (ប៉ូលិស) / 119 (អគ្គីភ័យ និងឡានពេទ្យ)</strong> — ហៅដោយឥតគិតថ្លៃ ទូទាំងប្រទេស។</li>
+    </ul>
+    <p class="emg-jump">បន្ទាន់ → <a href="#emergency">⑤ លេខបន្ទាន់ (នៅខាងក្រោមទំព័រនេះ)</a></p>
+  </div>
+
+  <nav class="quick-jump" aria-label="ផ្លូវកាត់ក្នុងទំព័រ">
+      <a href="#preentry">ទិដ្ឋាការ</a>
+      <a href="#entry">អាកាសយានដ្ឋាន</a>
+      <a href="#atm">ATM</a>
+      <a href="#stay">កន្លែងស្នាក់នៅ</a>
+      <a href="#sim">ស៊ីម</a>
+      <a href="#food">ម្ហូបអាហារ</a>
+      <a href="#emergency" class="qj-emg">បន្ទាន់</a>
+  </nav>
+
+  <section id="basics" aria-labelledby="basics-h">
+    <h2 id="basics-h">① ព័ត៌មានមូលដ្ឋាន</h2>
+    <dl class="ess">
+      <div><dt>រូបិយប័ណ្ណ</dt><dd>យ៉េនជប៉ុន (円 / ¥ · JPY)។ ប្រទេសជប៉ុននៅតែប្រើសាច់ប្រាក់ច្រើន៖ ភោជនីយដ្ឋានតូចៗ ម៉ាស៊ីនលក់សំបុត្រនៅស្ថានីយ៍ និងប្រាសាទ តែងតែចូលចិត្តសាច់ប្រាក់ ដូច្នេះសូមដាក់សាច់ប្រាក់ខ្លះនៅខ្លួនជានិច្ច។ កាក់មានរហូតដល់ ¥500 រូបិយប័ណ្ណក្រដាសចាប់ផ្តើមពី ¥1,000។</dd></div>
+      <div><dt>ដុំភ្លើង</dt><dd>ប្រភេទ A (ជើងរាបពីរ ដូចនៅអាមេរិកខាងជើង) 100V។ ប្រេកង់អគ្គិសនីគឺ 50Hz នៅជប៉ុនខាងកើត (រួមទាំងតូក្យូ) និង 60Hz នៅជប៉ុនខាងលិច (រួមទាំងអូសាកា) — ឧបករណ៍សាកទូរស័ព្ទ និងកុំព្យូទ័រយួរដៃស្ទើរតែទាំងអស់ដំណើរការជាមួយទាំងពីរ។</dd></div>
+      <div><dt>ទឹកម៉ាស៊ីន</dt><dd>មានសុវត្ថិភាពក្នុងការផឹកនៅគ្រប់កន្លែង។ ចាក់ទឹកចូលដបរបស់អ្នកនៅសណ្ឋាគារជំនួសឲ្យការទិញទឹក។</dd></div>
+      <div><dt>ការឲ្យធីប</dt><dd>ប្រទេសជប៉ុនមិនមានវប្បធម៌ឲ្យធីបទេ — មិនថានៅភោជនីយដ្ឋាន តាក់ស៊ី ឬសណ្ឋាគារឡើយ។ ប្រសិនបើអ្នកទុកលុយនៅលើតុ បុគ្គលិកអាចរត់តាមអ្នកចេញមកផ្លូវដើម្បីប្រគល់វាមកវិញ។</dd></div>
+    </dl>
+    <p class="note">(បានត្រួតពិនិត្យ ខែធ្នូ ឆ្នាំ២០២៦)</p>
+  </section>
+  <section id="preentry" aria-labelledby="preentry-h">
+    <h2 id="preentry-h">② មុនពេលធ្វើដំណើរ (ទិដ្ឋាការ និងការចូលប្រទេស)</h2>
+    <p>ថាតើអ្នកត្រូវការទិដ្ឋាការឬអត់ គឺអាស្រ័យទាំងស្រុងលើសញ្ជាតិរបស់អ្នក — ហើយនេះជាកន្លែងដែលដំណើរទស្សនកិច្ចជប៉ុនភាគច្រើនដួលរលំ ពីព្រោះសូម្បីតែប្រទេសជិតខាងក៏ស្ថិតនៅក្នុងក្រុមផ្សេងគ្នាដែរ។ ស្វែងរកសញ្ជាតិរបស់អ្នកនៅក្នុងតារាង រួចអានផ្នែករបស់ក្រុមអ្នក។ អ្វីៗទាំងអស់ខាងក្រោមត្រូវបានត្រួតពិនិត្យនៅខែធ្នូ ឆ្នាំ២០២៦ ពីប្រភពផ្លូវការដែលមានតំណភ្ជាប់នៅចុងផ្នែកនេះ។</p>
+    <dl class="ess">
+      <div><dt>ឥណ្ឌូនេស៊ី</dt><dd><strong>ក្រុមទី ៣ — តម្រូវឲ្យចុះឈ្មោះជាមុន។</strong> ១៥ ថ្ងៃ។ ទាមទារលិខិតឆ្លងដែន IC (លិខិតឆ្លងដែនអេឡិចត្រូនិក) និងការចុះឈ្មោះលិខិតឆ្លងដែនជាមុន។</dd></div>
+      <div><dt>ថៃ</dt><dd><strong>ក្រុមទី ២ — លើកលែងទិដ្ឋាការ ១៥ ថ្ងៃ។</strong> ទាមទារលិខិតឆ្លងដែន IC។</dd></div>
+      <div><dt>ម៉ាឡេស៊ី</dt><dd><strong>ក្រុមទី ១ — លើកលែងទិដ្ឋាការ ៩០ ថ្ងៃ។</strong> ទាមទារលិខិតឆ្លងដែន IC។</dd></div>
+      <div><dt>ហ្វីលីពីន</dt><dd><strong>ក្រុមទី ៥ — តម្រូវឲ្យមានទិដ្ឋាការ។</strong> ដាក់ពាក្យតាមរយៈភ្នាក់ងារដែលបានទទួលស្គាល់ (eVISA ក្រុមទី ៤ អាចប្រើបានតែពេលចូលរួមកញ្ចប់ទេសចរណ៍ដែលបានកំណត់ប៉ុណ្ណោះ)។</dd></div>
+      <div><dt>វៀតណាម</dt><dd><strong>ក្រុមទី ៥ — តម្រូវឲ្យមានទិដ្ឋាការ។</strong> (eVISA ក្រុមទី ៤ អាចប្រើបានតែពេលចូលរួមកញ្ចប់ទេសចរណ៍ដែលបានកំណត់ប៉ុណ្ណោះ។)</dd></div>
+      <div><dt>កូរ៉េខាងត្បូង</dt><dd><strong>ក្រុមទី ១ — លើកលែងទិដ្ឋាការ ៩០ ថ្ងៃ។</strong> គ្មានលក្ខខណ្ឌពិសេសទេ។</dd></div>
+      <div><dt>តៃវ៉ាន់</dt><dd><strong>ក្រុមទី ១ — លើកលែងទិដ្ឋាការ ៩០ ថ្ងៃ។</strong> លិខិតឆ្លងដែនត្រូវតែមានលេខអត្តសញ្ញាណផ្ទាល់ខ្លួន។</dd></div>
+      <div><dt>ចិន</dt><dd><strong>ក្រុមទី ៥ — តម្រូវឲ្យមានទិដ្ឋាការ។</strong> ប្រសិនបើអ្នករស់នៅក្នុងប្រទេសចិន eVISA ក្រុមទី ៤ អាចប្រើបានតាមរយៈភ្នាក់ងារដែលបានទទួលស្គាល់ (១៥ ឬ ៣០ ថ្ងៃ)។</dd></div>
+      <div><dt>ឥណ្ឌា</dt><dd><strong>ក្រុមទី ៥ — តម្រូវឲ្យមានទិដ្ឋាការ។</strong> ប្រសិនបើអ្នករស់នៅក្នុងប្រទេសឥណ្ឌា eVISA ក្រុមទី ៤ អាចប្រើបានតាមរយៈភ្នាក់ងារដែលបានទទួលស្គាល់។</dd></div>
+      <div><dt>សហរដ្ឋអាមេរិក</dt><dd><strong>ក្រុមទី ១ — លើកលែងទិដ្ឋាការ ៩០ ថ្ងៃ។</strong></dd></div>
+      <div><dt>ចក្រភពអង់គ្លេស</dt><dd><strong>ក្រុមទី ១ — លើកលែងទិដ្ឋាការ ៩០ ថ្ងៃ</strong> (អាចបន្តបានរហូតដល់ ៦ ខែ — សូមមើលក្រុមទី ១)។</dd></div>
+      <div><dt>ប្រទេសសហភាពអឺរ៉ុប</dt><dd><strong>ក្រុមទី ១ — លើកលែងទិដ្ឋាការ ៩០ ថ្ងៃ។</strong> ប្រទេសសមាជិកសហភាពអឺរ៉ុបទាំង ២៧ ស្ថិតនៅក្នុងបញ្ជីលើកលែង។</dd></div>
+      <div><dt>អូស្ត្រាលី</dt><dd><strong>ក្រុមទី ១ — លើកលែងទិដ្ឋាការ ៩០ ថ្ងៃ។</strong></dd></div>
+      <div><dt>ប្រ៊ុយណេ</dt><dd><strong>ក្រុមទី ២ — លើកលែងទិដ្ឋាការ ៣០ ថ្ងៃ។</strong></dd></div>
+      <div><dt>កាតា</dt><dd><strong>ក្រុមទី ៣ — តម្រូវឲ្យចុះឈ្មោះជាមុន។</strong> ៣០ ថ្ងៃ។</dd></div>
+      <div><dt>សញ្ជាតិផ្សេងទៀត</dt><dd>ពិនិត្យបញ្ជីលើកលែងផ្លូវការដែលមានតំណភ្ជាប់ខាងក្រោម។ ប្រសិនបើប្រទេសរបស់អ្នកមិនមាននៅក្នុងបញ្ជីទេ អ្នកស្ថិតនៅក្នុងក្រុមទី ៥។</dd></div>
+    </dl>
+    <div class="subsec" id="visa-g1">
+      <h3>ក្រុមទី ១ — លើកលែងទិដ្ឋាការ (៩០ ថ្ងៃ)</h3>
+    <ul class="body-list">
+      <li>ប្រទេសជប៉ុនមានកិច្ចព្រមព្រៀងលើកលែងទិដ្ឋាការជាមួយ <strong>៧៤ ប្រទេស និងតំបន់</strong> ហើយភាគច្រើនទទួលបាន <strong>៩០ ថ្ងៃ</strong> នៅពេលមកដល់។ មិនត្រូវការនីតិវិធីជាមុនទេ — គ្រាន់តែមកដល់ជាមួយលិខិតឆ្លងដែនដែលនៅមានសុពលភាព។</li>
+      <li>ប្រទេសមួយចំនួនមានលក្ខខណ្ឌលិខិតឆ្លងដែន៖ <strong>ម៉ាឡេស៊ី</strong> — ការលើកលែងអនុវត្តតែចំពោះលិខិតឆ្លងដែន IC (លិខិតឆ្លងដែនអេឡិចត្រូនិក) ប៉ុណ្ណោះ។ បើគ្មាន អ្នកត្រូវតែសុំទិដ្ឋាការជាមុន (លិខិតឆ្លងដែនមិនមែន IC ត្រូវបានត្រួតពិនិត្យយ៉ាងតឹងរ៉ឹង ហើយអាចត្រូវបានបដិសេធ)។ <strong>តៃវ៉ាន់</strong> — តែលិខិតឆ្លងដែនដែលមានលេខអត្តសញ្ញាណផ្ទាល់ខ្លួនប៉ុណ្ណោះ។ <strong>តួកគី</strong> — ទាមទារលិខិតឆ្លងដែនដែលអាចអានដោយម៉ាស៊ីន។</li>
+      <li>ស្នាក់នៅយូរជាងនេះ៖ អូទ្រីស អាល្លឺម៉ង់ អៀរឡង់ លីចទេនស្តាញ ម៉ិកស៊ិក ស្វ៊ីស និងចក្រភពអង់គ្លេស មានកិច្ចព្រមព្រៀងដែលអនុញ្ញាតឲ្យស្នាក់នៅរហូតដល់ ៦ ខែ — ប៉ុន្តែការស្នាក់នៅលើសពី ៩០ ថ្ងៃ ទាមទារការដាក់ពាក្យសុំពន្យាររយៈពេលស្នាក់នៅនៅការិយាល័យអន្តោប្រវេសន៍នៅក្នុងប្រទេសជប៉ុនបន្ទាប់ពីមកដល់។ វាមិនមែនជាស្វ័យប្រវត្តិទេ។</li>
+      <li>ការផ្លាស់ប្តូរដែលត្រូវតាមដាន៖ ប្រព័ន្ធអនុញ្ញាតមុនពេលធ្វើដំណើរសម្រាប់ភ្ញៀវទេសចរដែលត្រូវបានលើកលែងទិដ្ឋាការ (JESTA) ត្រូវបានអនុម័តជាច្បាប់នៅក្នុងប្រទេសជប៉ុន ហើយត្រូវបានគេរំពឹងថានឹងចាប់ផ្តើមនៅពេលអនាគត។ វា<strong>មិនទាន់ដំណើរការនៅឡើយទេ គិតត្រឹមខែធ្នូ ឆ្នាំ២០២៦</strong> — សូមពិនិត្យទំព័រផ្លូវការមុនពេលធ្វើដំណើរ ពីព្រោះវាអាចផ្លាស់ប្តូរបាន។</li>
+    </ul>
+    </div>
+    <div class="subsec" id="visa-g2">
+      <h3>ក្រុមទី ២ — លើកលែងទិដ្ឋាការ ការស្នាក់នៅរយៈពេលខ្លី (១៥–៣០ ថ្ងៃ)</h3>
+    <ul class="body-list">
+      <li><strong>ថៃ៖ ១៥ ថ្ងៃ</strong> — ហើយតែលិខិតឆ្លងដែន IC (លិខិតឆ្លងដែនអេឡិចត្រូនិក) ប៉ុណ្ណោះ។ ប្រសិនបើលិខិតឆ្លងដែនថៃរបស់អ្នកមិនមែនជាលិខិតឆ្លងដែន IC ទេ អ្នកត្រូវតែសុំទិដ្ឋាការមុនពេលធ្វើដំណើរ។ បើគ្មានទិដ្ឋាការ អ្នកនឹងត្រូវបានបដិសេធមិនឲ្យចូលប្រទេស។</li>
+      <li><strong>ប្រ៊ុយណេ៖ ៣០ ថ្ងៃ</strong> គ្មានលក្ខខណ្ឌពិសេសទេ។</li>
+    </ul>
+    <p>១៥ ថ្ងៃកន្លងទៅយ៉ាងឆាប់រហ័ស។ ប្រសិនបើដំណើររបស់អ្នកអាចយូរជាងនេះ សូមរៀបចំទិដ្ឋាការ (ក្រុមទី ៤–៥) មុនពេលកក់ មិនមែនបន្ទាប់មកទេ។</p>
+    </div>
+    <div class="subsec" id="visa-g3">
+      <h3>ក្រុមទី ៣ — លើកលែងទិដ្ឋាការ តែត្រូវចុះឈ្មោះជាមុនប៉ុណ្ណោះ (ឥណ្ឌូនេស៊ី · កាតា)</h3>
+    <ul class="body-list">
+      <li><strong>ឥណ្ឌូនេស៊ី៖</strong> ការលើកលែងអនុវត្តតែចំពោះអ្នកកាន់លិខិតឆ្លងដែន IC ស្តង់ដារ ICAO (លិខិតឆ្លងដែនអេឡិចត្រូនិក) ដែលបាន<strong>ចុះឈ្មោះលិខិតឆ្លងដែនជាមុន</strong>នៅស្ថានទូត ឬស្ថានកុងស៊ុលជប៉ុននៅក្នុងប្រទេសឥណ្ឌូនេស៊ីប៉ុណ្ណោះ។ ការចុះឈ្មោះមានសុពលភាព <strong>៣ ឆ្នាំ ឬរហូតដល់លិខិតឆ្លងដែនផុតកំណត់</strong> អាស្រ័យលើថាតើមួយណាមកដល់មុន ហើយអនុញ្ញាតឲ្យស្នាក់នៅម្តងៗរហូតដល់ <strong>១៥ ថ្ងៃ</strong>។</li>
+      <li>ការចុះឈ្មោះក៏អាចធ្វើបានតាមអ៊ីនធឺណិតតាមរយៈប្រព័ន្ធ JAPAN eVISA ផងដែរ។ បន្ទាប់មកបង្ហាញសេចក្តីជូនដំណឹងអំពីការចុះឈ្មោះនៅលើទូរស័ព្ទរបស់អ្នកនៅអាកាសយានដ្ឋាន (រូបថតអេក្រង់ និងឯកសារបោះពុម្ពមិនត្រូវបានទទួលយកទេ)។ សូមបញ្ជាក់ព័ត៌មានលម្អិតបច្ចុប្បន្ននៃបណ្តាញអ៊ីនធឺណិតនេះជាមួយស្ថានទូតជប៉ុនប្រចាំប្រទេសឥណ្ឌូនេស៊ី មុនពេលពឹងផ្អែកលើវា។</li>
+      <li>មិនទាន់បានចុះឈ្មោះ — ឬលិខិតឆ្លងដែនរបស់អ្នកមិនមែនជាលិខិតឆ្លងដែន IC ទេ? ដូច្នេះអ្នកត្រូវការទិដ្ឋាការធម្មតា។ សូមមើលក្រុមទី ៤ និង ៥។</li>
+      <li><strong>កាតា៖</strong> គំរូដូចគ្នា — អ្នកកាន់លិខិតឆ្លងដែន IC ដែលបានចុះឈ្មោះ ទទួលបាន <strong>៣០ ថ្ងៃ</strong>។</li>
+    </ul>
+    </div>
+    <div class="subsec" id="visa-g4">
+      <h3>ក្រុមទី ៤ — JAPAN eVISA (ទិដ្ឋាការតាមអ៊ីនធឺណិត)</h3>
+    <ul class="body-list">
+      <li>ទិដ្ឋាការ<strong>ចូលម្តង សម្រាប់ទេសចរណ៍តែប៉ុណ្ណោះ</strong> ដែលចេញជាអេឡិចត្រូនិក — គ្មានស្ទីកឃ័រនៅក្នុងលិខិតឆ្លងដែនទេ។ នៅអាកាសយានដ្ឋាន អ្នកត្រូវតែបង្ហាញ «visa issuance notice» នៅលើឧបករណ៍ដែលភ្ជាប់អ៊ីនធឺណិត។ ឯកសារ PDF រូបថតអេក្រង់ និងឯកសារបោះពុម្ព<strong>មិន</strong>ត្រូវបានទទួលយកទេ។</li>
+      <li>អ្នកណាអាចដាក់ពាក្យបាន គឺអាស្រ័យលើ<strong>កន្លែងដែលអ្នករស់នៅ</strong> មិនមែនគ្រាន់តែសញ្ជាតិទេ៖
+        <ul class="body-list">
+          <li><strong>ដាក់ពាក្យតាមអ៊ីនធឺណិតដោយផ្ទាល់</strong>៖ អ្នកណាក៏ដោយដែលរស់នៅក្នុងប្រទេសអូស្ត្រាលី ប្រេស៊ីល កម្ពុជា កាណាដា អារ៉ាប៊ីសាអូឌីត អាហ្វ្រិកខាងត្បូង តៃវ៉ាន់ ចក្រភពអង់គ្លេស ឬសហរដ្ឋអាមេរិក (លើកលែងអ្នកដែលត្រូវបានលើកលែងទិដ្ឋាការរួចហើយ)។</li>
+          <li><strong>តាមរយៈភ្នាក់ងារដែលបានទទួលស្គាល់</strong>៖ អ្នករស់នៅក្នុងប្រទេសចិន (ពលរដ្ឋចិន ១៥ ឬ ៣០ ថ្ងៃ) ហុងកុង ឥណ្ឌា ឥណ្ឌូនេស៊ី ម៉ាកាវ ម៉ុងហ្គោលី កូរ៉េខាងត្បូង សិង្ហបុរី ឬអេមីរ៉ាតអារ៉ាប់រួម។</li>
+          <li><strong>ហ្វីលីពីន / វៀតណាម</strong>៖ eVISA អាចប្រើបានតែប្រសិនបើអ្នករស់នៅទីនោះ <em>និង</em> ចូលរួមកញ្ចប់ទេសចរណ៍របស់ក្រុមហ៊ុនទេសចរណ៍ដែលបានកំណត់ (១៥ ថ្ងៃ)។ អ្នកផ្សេងទៀតទាំងអស់ស្ថិតនៅក្នុងក្រុមទី ៥។</li>
+        </ul>
+      </li>
+      <li>តែលិខិតឆ្លងដែនធម្មតាប៉ុណ្ណោះ ហើយការធ្វើដំណើរត្រូវតែតាមយន្តហោះ (ឬផ្លូវសាឡាងអន្តរជាតិ Busan / Shanghai)។ ការដំណើរការប្រហែល ៥ ថ្ងៃធ្វើការ គ្រាន់តែជាតួលេខណែនាំប៉ុណ្ណោះ — យូរជាងនេះនៅក្នុងរដូវកាលមមាញឹក ហើយអ្នកអាចត្រូវបានស្នើសុំឲ្យមកបង្ហាញខ្លួននៅស្ថានកុងស៊ុលដោយផ្ទាល់។</li>
+      <li>ថ្លៃសេវាត្រូវបានកែសម្រួលនៅខែកក្កដា ឆ្នាំ២០២៦ (ស្មើនឹង ¥15,000 សម្រាប់ទិដ្ឋាការចូលម្តង កាត់បន្ថយ ឬលើកលែងនៅក្នុងប្រទេសមួយចំនួន)។ សូមបញ្ជាក់ចំនួនពិតប្រាកដជារូបិយប័ណ្ណក្នុងស្រុករបស់អ្នកជាមួយស្ថានទូត ឬស្ថានកុងស៊ុលដែលគ្របដណ្តប់តំបន់របស់អ្នក។</li>
+    </ul>
+    </div>
+    <div class="subsec" id="visa-g5">
+      <h3>ក្រុមទី ៥ — ដាក់ពាក្យនៅស្ថានទូត ឬស្ថានកុងស៊ុល</h3>
+    <ul class="body-list">
+      <li>ប្រសិនបើសញ្ជាតិរបស់អ្នកមិនត្រូវបានលើកលែង ហើយ eVISA មិនអនុវត្តទេ សូមដាក់ពាក្យនៅក្នុងប្រទេសដែលអ្នករស់នៅ នៅស្ថានទូត ឬស្ថានកុងស៊ុលជប៉ុន។ នៅក្នុងប្រទេសជាច្រើន ការដាក់ពាក្យត្រូវបាន<strong>ទទួលតែតាមរយៈភ្នាក់ងារដែលបានទទួលស្គាល់ ឬមជ្ឈមណ្ឌលទទួលពាក្យសុំទិដ្ឋាការប៉ុណ្ណោះ</strong> — ពិនិត្យគេហទំព័ររបស់ការិយាល័យនោះជាមុន ពីព្រោះនោះជាប្រភពផ្លូវការដែលអាចទុកចិត្តបានបំផុត។</li>
+      <li>ឯកសារធម្មតាសម្រាប់ទិដ្ឋាការទេសចរណ៍ដែលចំណាយដោយខ្លួនឯង៖ លិខិតឆ្លងដែនដែលនៅមានសុពលភាព ទម្រង់ពាក្យសុំ រូបថតមួយសន្លឹក ផែនការហោះហើរ (ការកក់) ភស្តុតាងនៃលទ្ធភាពទូទាត់សម្រាប់ដំណើរ (របាយការណ៍ធនាគារ ឯកសារប្រាក់ចំណូល ឬពន្ធ) លិខិតបញ្ជាក់ការងារ និងផែនការសកម្មភាពប្រចាំថ្ងៃនៅក្នុងប្រទេសជប៉ុន។ ការទៅលេងមិត្តភក្តិ ឬសាច់ញាតិត្រូវការឯកសារបន្ថែម (លិខិតអញ្ជើញ ឯកសារអ្នកធានា ភស្តុតាងនៃទំនាក់ទំនង)។</li>
+      <li>ការដំណើរការជាធម្មតាត្រូវបានបញ្ជាក់ថាប្រហែល ៥ ថ្ងៃធ្វើការបន្ទាប់ពីទទួលពាក្យ ប៉ុន្តែខុសគ្នាទៅតាមប្រទេស និងរដូវកាល។ សូមដាក់ពាក្យឲ្យបានឆាប់។</li>
+      <li>ទិដ្ឋាការមិនដែលធានាការចូលប្រទេសទេ — ការសម្រេចចិត្តចុងក្រោយស្ថិតនៅលើមន្ត្រីអន្តោប្រវេសន៍នៅពេលអ្នកមកដល់។</li>
+    </ul>
+    </div>
+    <div class="subsec" id="visit-japan-web">
+      <h3>សម្រាប់មនុស្សគ្រប់គ្នា មានទិដ្ឋាការឬអត់៖ Visit Japan Web</h3>
+    <ul class="body-list">
+      <li>Visit Japan Web គឺជាសេវាកម្មអនឡាញរបស់រដ្ឋាភិបាលជប៉ុនសម្រាប់<strong>នីតិវិធីចូលប្រទេស</strong> — វា<strong>មិនមែន</strong>ជាទិដ្ឋាការទេ ហើយមិនមានអ្វីទាក់ទងនឹងការលើកលែងទិដ្ឋាការ ឬ eVISA ឡើយ។</li>
+      <li>ចុះឈ្មោះលិខិតឆ្លងដែន ជើងហោះហើរ និងសេចក្តីប្រកាសគយរបស់អ្នកជាមុន ហើយអ្នកទទួលបាន<strong>កូដ QR តែមួយ</strong>ដើម្បីបង្ហាញនៅច្រកអន្តោប្រវេសន៍ និងគយនៅពេលមកដល់។ វាក៏ដំណើរការសម្រាប់នីតិវិធីទិញទំនិញមិនបង់ពន្ធផងដែរ។</li>
+      <li>ឥតគិតថ្លៃ ដំណើរការដោយ Digital Agency និងមានតែនៅលើគេហទំព័រប៉ុណ្ណោះ — <strong>គ្មានកម្មវិធីផ្លូវការទេ</strong>។ សូមប្រុងប្រយ័ត្នចំពោះគេហទំព័រ និងកម្មវិធីក្លែងក្លាយដែលគិតថ្លៃ។</li>
+      <li>កាតចូលប្រទេសជាឯកសារក្រដាសនៅតែមាន ប្រសិនបើអ្នកចូលចិត្តវា ប៉ុន្តែកូដ QR លឿនជាង។</li>
+    </ul>
+    </div>
+    <p class="emg-subhead">តំណភ្ជាប់ផ្លូវការ</p>
+    <ul class="body-list">
+      <li><a href="https://www.mofa.go.jp/j_info/visit/visa/short/Novisa.html" target="_blank" rel="noopener">MOFA៖ បញ្ជីប្រទេសដែលត្រូវបានលើកលែងទិដ្ឋាការ (ការស្នាក់នៅរយៈពេលខ្លី)</a>: បញ្ជីផ្លូវការនៃប្រទេស និងតំបន់ចំនួន ៧៤ ដែលត្រូវបានលើកលែង រួមជាមួយលក្ខខណ្ឌរបស់ប្រទេសនីមួយៗ។</li>
+      <li><a href="https://www.mofa.go.jp/j_info/visit/visa/visaonline.html" target="_blank" rel="noopener">MOFA៖ អំពីប្រព័ន្ធ JAPAN eVISA</a>: អ្នកណាអាចដាក់ពាក្យបាន និងរបៀបដាក់ពាក្យ។</li>
+      <li><a href="https://www.evisa.mofa.go.jp/index" target="_blank" rel="noopener">គេហទំព័រដាក់ពាក្យ JAPAN eVISA</a>: កន្លែងផ្លូវការតែមួយគត់សម្រាប់ដាក់ពាក្យតាមអ៊ីនធឺណិត ឬចុះឈ្មោះលិខិតឆ្លងដែន IC របស់ឥណ្ឌូនេស៊ី។</li>
+      <li><a href="https://www.mofa.go.jp/j_info/visit/visa/index.html" target="_blank" rel="noopener">MOFA៖ ទិដ្ឋាការ — ទំព័រដើម</a>: ទម្រង់ពាក្យសុំ បញ្ជីត្រួតពិនិត្យឯកសារ និងតំណភ្ជាប់ទៅស្ថានទូត។</li>
+      <li><a href="https://www.vjw.digital.go.jp" target="_blank" rel="noopener">Visit Japan Web</a>: ចុះឈ្មោះនីតិវិធីចូលប្រទេសរបស់អ្នក និងទទួលកូដ QR របស់អ្នក (ឥតគិតថ្លៃ ផ្លូវការ)។</li>
+    </ul>
+    <p class="note">(បានត្រួតពិនិត្យ ខែធ្នូ ឆ្នាំ២០២៦។ ច្បាប់ទិដ្ឋាការគឺជាព័ត៌មានដែលផ្លាស់ប្តូរលឿនបំផុតនៅលើទំព័រនេះ — សូមបញ្ជាក់តាមរយៈតំណភ្ជាប់ផ្លូវការខាងលើជានិច្ច មុនពេលកក់។)</p>
+  </section>
+  <section id="entry" aria-labelledby="entry-h">
+    <h2 id="entry-h">③ ការមកដល់ (អាកាសយានដ្ឋាន → កណ្តាលទីក្រុង ផ្លូវថោកបំផុត)</h2>
+    <p>អាកាសយានដ្ឋានធំៗរបស់ប្រទេសជប៉ុនស្ថិតនៅឆ្ងាយពីកណ្តាលទីក្រុង ហើយរថភ្លើងល្បឿនលឿនត្រូវបានកំណត់តម្លៃសម្រាប់អ្នកដែលកំពុងប្រញាប់។ ជម្រើសខាងក្រោមគឺជាជម្រើសថោកបំផុត និងសាមញ្ញបំផុត — អ្វីដែលអ្នកស្រុកពិតប្រាកដប្រើ។ តម្លៃត្រូវបានត្រួតពិនិត្យនៅខែធ្នូ ឆ្នាំ២០២៦។</p>
+    <ul class="body-list">
+      <li><strong>Narita (NRT) → តូក្យូ</strong>៖ ឡានក្រុងអាកាសយានដ្ឋានតម្លៃទាបទៅកាន់តំបន់ស្ថានីយ៍តូក្យូប្រហែល <strong>¥1,300</strong> រថភ្លើង Keisei Access Express ប្រហែល <strong>¥1,270</strong> ទៅកាន់ Asakusa និង Ueno។ Narita Express និង Keisei Skyliner លឿនជាង ប៉ុន្តែថ្លៃជាងពីរទៅបីដង — រំលងពួកវា ប្រសិនបើថវិកាសំខាន់។</li>
+      <li><strong>Haneda (HND) → តូក្យូ</strong>៖ Haneda នៅជិតកណ្តាលទីក្រុង។ ខ្សែ Keikyu (ទៅ Shinagawa) ឬ Tokyo Monorail (ទៅ Hamamatsucho) ប្រហែល <strong>¥300</strong> — មួយក្នុងចំណោមការធ្វើដំណើរពីអាកាសយានដ្ឋានទៅទីក្រុងថោកបំផុតនៅក្នុងប្រទេស។</li>
+      <li><strong>Kansai (KIX) → អូសាកា</strong>៖ រថភ្លើង Nankai Airport Express ទៅ Namba ប្រហែល <strong>¥970</strong> ហើយជាការធ្វើដំណើរសាមញ្ញថោកបំផុត។ សេវាកម្ម airport rapid របស់ JR ទៅ Tennoji និងស្ថានីយ៍អូសាកាថ្លៃជាងបន្តិច។</li>
+      <li>នៅគ្រប់អាកាសយានដ្ឋាន សូមដើរតាមផ្លាក «Trains» ឬ «Buses» នៅជាន់មកដល់។ ការទិញកាត IC សម្រាប់ធ្វើដំណើរ (Suica និងកាតស្រដៀងគ្នា) នៅស្ថានីយ៍អាកាសយានដ្ឋាន ធ្វើឲ្យការធ្វើដំណើរក្នុងទីក្រុងកាន់តែងាយស្រួល — សូមមើលផ្នែក ④។</li>
+    </ul>
+  </section>
+  <section id="local" aria-labelledby="local-h">
+    <h2 id="local-h">④ នៅក្នុងប្រទេសជប៉ុន</h2>
+    <div class="subsec" id="atm">
+      <h3>សាច់ប្រាក់ និងម៉ាស៊ីន ATM (កាតបរទេស)</h3>
+    <ul class="body-list">
+      <li>ប្រើ<strong>ម៉ាស៊ីន ATM របស់ Seven Bank</strong> — ម៉ាស៊ីនដែលនៅខាងក្នុងហាងងាយស្រួល 7-Eleven។ ពួកវាទទួលកាតអន្តរជាតិភាគច្រើន (Visa, Mastercard, UnionPay និងផ្សេងៗ) មានម៉ឺនុយភាសាអង់គ្លេសពេញលេញ និងភាគច្រើនបើក ២៤ ម៉ោង។ នៅក្នុងទីក្រុងណាមួយ អ្នកកម្រនឹងត្រូវដើរលើសពីប៉ុន្មាននាទីដើម្បីរកម៉ាស៊ីនមួយ។</li>
+      <li><strong>ម៉ាស៊ីន ATM របស់ Japan Post Bank</strong> (នៅការិយាល័យប្រៃសណីយ៍ មានសញ្ញា ゆうちょ / JP Bank) ក៏ទទួលកាតជាច្រើនដែលចេញនៅបរទេសផងដែរ។</li>
+      <li>ការព្រមាន៖ ម៉ាស៊ីន ATM របស់ធនាគារជប៉ុនធម្មតាជាច្រើន<strong>មិន</strong>ទទួលកាតដែលចេញនៅក្រៅប្រទេសជប៉ុនទេ។ ប្រសិនបើម៉ាស៊ីនបដិសេធកាតរបស់អ្នក កុំភ័យស្លន់ស្លោ — ដើរទៅ 7-Eleven ដែលនៅជិតបំផុត។</li>
+      <li>ដែនកំណត់ក្នុងមួយប្រតិបត្តិការសម្រាប់កាតបរទេសជាធម្មតាប្រហែល ¥50,000–¥100,000 ហើយធនាគារដែលចេញកាតរបស់អ្នកអាចគិតថ្លៃសេវាផ្ទាល់ខ្លួន។ ប្រសិនបើម៉ាស៊ីនផ្តល់ជូនឲ្យគិតថ្លៃជារូបិយប័ណ្ណប្រទេសរបស់អ្នក សូមបដិសេធ ហើយជ្រើសរើសយ៉េន (JPY) — អត្រាប្តូរប្រាក់របស់ម៉ាស៊ីនជាធម្មតាអាក្រក់ជាង។</li>
+    </ul>
+    <p class="note">(បានត្រួតពិនិត្យ ខែធ្នូ ឆ្នាំ២០២៦។ ថ្លៃសេវា និងដែនកំណត់ផ្លាស់ប្តូរ — សូមពិនិត្យជាមួយធនាគាររបស់អ្នកមុនពេលចេញដំណើរ។)</p>
+    </div>
+    <div class="subsec" id="sim">
+      <h3>ស៊ីម និង eSIM</h3>
+    <ul class="body-list">
+      <li>វិធីងាយស្រួលបំផុត៖ ទិញ <strong>eSIM</strong> តាមអ៊ីនធឺណិតមុនពេលមកដល់ ហើយបើកដំណើរការវានៅពេលចុះចត។ គ្មានការតម្រង់ជួរ គ្មានបញ្ជរ គ្មានឯកសារទេ។</li>
+      <li>ស៊ីមទិន្នន័យជាកាតក៏ត្រូវបានលក់នៅបញ្ជរអាកាសយានដ្ឋាន និងហាងអេឡិចត្រូនិកផងដែរ។ ស៊ីមសម្រាប់ភ្ញៀវទេសចរស្ទើរតែទាំងអស់គឺ<strong>សម្រាប់តែទិន្នន័យប៉ុណ្ណោះ</strong> (គ្មានលេខទូរស័ព្ទជប៉ុនទេ) — គ្រប់គ្រាន់សម្រាប់ផែនទី ការបកប្រែ និងកម្មវិធីផ្ញើសារ។</li>
+      <li>Wi-Fi ឥតគិតថ្លៃមាននៅអាកាសយានដ្ឋាន ស្ថានីយ៍ និងហាងងាយស្រួល ប៉ុន្តែមិនទូលំទូលាយទេ។ ចាត់ទុកវាជាប្រាក់រង្វាន់បន្ថែម មិនមែនជាការតភ្ជាប់ចម្បងរបស់អ្នកទេ។</li>
+    </ul>
+    </div>
+    <div class="subsec" id="stay">
+      <h3>កន្លែងស្នាក់នៅ</h3>
+    <ul class="body-list">
+      <li>ជម្រើសសន្សំសំចៃស្តង់ដារគឺ <strong>ផ្ទះសំណាក់ និងផ្ទះភ្ញៀវ សណ្ឋាគារកាបស៊ុល និងបណ្តាញសណ្ឋាគារធុរកិច្ច</strong> — ស្អាត និងមានសុវត្ថិភាពជាគោល សូម្បីតែនៅកម្រិតថោកបំផុតក៏ដោយ។</li>
+      <li>ការស្នាក់នៅជិតស្ថានីយ៍ធំមួយ ជាធម្មតាល្អជាងការស្នាក់នៅក្នុងស្រុកទេសចរណ៍ល្បីឈ្មោះ៖ ថោកជាង ធ្វើដំណើរងាយស្រួលជាង និងព័ទ្ធជុំវិញដោយភោជនីយដ្ឋានដែលអ្នកស្រុកពិតប្រាកដញ៉ាំ។</li>
+    </ul>
+    </div>
+    <div class="subsec" id="food">
+      <h3>ម្ហូបអាហារ និងទឹក</h3>
+    <p>ទឹកម៉ាស៊ីនមានសុវត្ថិភាពនៅគ្រប់កន្លែង ដូច្នេះបញ្ហាប្រឈមនៃការញ៉ាំនៅប្រទេសជប៉ុនមិនមែនជាអនាម័យទេ — គឺជាការជ្រើសរើស។ ចាប់ផ្តើមនៅទីនេះ៖</p>
+    <div class="dishes">
+      <h4>គ្រាន់តែញ៉ាំរបស់ទាំងនេះ៖ ជម្រើសសុវត្ថិភាព ៣ មុខ</h4>
+      <p class="dishes-lead">ថោក រកបានស្ទើរតែគ្រប់កន្លែង និងងាយស្រួលបញ្ជាទិញ ទោះបីជាអ្នកមិនចេះភាសាជប៉ុនទាល់តែសោះក៏ដោយ។ ចាប់ផ្តើមជាមួយរបស់ទាំងនេះ ហើយអ្នកនឹងមិនដែលអត់ឃ្លានឡើយ។</p>
+      <div class="dish">
+        <p><span class="dish-local">牛丼</span> <span class="dish-read">(gyūdon)</span><br>
+        <span class="dish-name">Gyudon (បាយសាច់គោ)</span> <span class="dish-price">¥400–¥550</span></p>
+        <p>សាច់គោហាន់ស្តើង និងខ្ទឹមបារាំងដែលស្ងោរក្នុងទឹកជ្រលក់ស៊ីអ៊ីវផ្អែម បរិភោគលើបាយ។ បណ្តាញដូចជា Yoshinoya, Sukiya និង Matsuya មាននៅគ្រប់កន្លែង បើកយឺត ហើយបាយរបស់អ្នកមកដល់ក្នុងរយៈពេលមួយ ឬពីរនាទីបន្ទាប់ពីបញ្ជាទិញ។</p>
+      </div>
+      <div class="dish">
+        <p><span class="dish-local">回転寿司</span> <span class="dish-read">(kaiten-zushi)</span><br>
+        <span class="dish-name">ស៊ូស៊ីខ្សែបញ្ជូន</span> <span class="dish-price">from about ¥120 per plate</span></p>
+        <p>យកចានពីខ្សែបញ្ជូនដែលរំកិលកាត់ ឬបញ្ជាទិញពីអេក្រង់ប៉ះ (ម៉ឺនុយភាសាអង់គ្លេសគឺជារឿងធម្មតា)។ អ្នកបង់ប្រាក់តាមចំនួនចាននៅចុងបញ្ចប់ ដូច្នេះថវិកាងាយស្រួលគ្រប់គ្រង។</p>
+      </div>
+      <div class="dish">
+        <p><span class="dish-local">ラーメン</span> <span class="dish-read">(rāmen)</span><br>
+        <span class="dish-name">រ៉ាមេន</span> <span class="dish-price">¥800–¥1,200</span></p>
+        <p>ហាងភាគច្រើនមានម៉ាស៊ីនលក់សំបុត្រនៅច្រកចូល៖ ដាក់សាច់ប្រាក់ ចុចប៊ូតុងសម្រាប់ចានដែលអ្នកចង់បាន ហើយប្រគល់សំបុត្រទៅបុគ្គលិក។ មិនត្រូវការភាសាជប៉ុនក្រៅពីការចង្អុលប៊ូតុងរូបភាពទេ។</p>
+      </div>
+    </div>
+    </div>
+    <div class="subsec" id="manners">
+      <h3>សីលធម៌ និងអ្វីដែលត្រូវជៀសវាង</h3>
+    <ul class="body-list">
+      <li>នៅលើរថភ្លើង សូមដាក់ទូរស័ព្ទរបស់អ្នកនៅលើរបៀបស្ងាត់ (នៅប្រទេសជប៉ុនហៅថា «manner mode») ហើយ<strong>កុំទទួលទូរស័ព្ទនៅលើរថភ្លើង</strong>។ ការសន្ទនាស្ងាត់ៗគឺមិនអីទេ។</li>
+      <li><strong>កុំឲ្យធីប</strong> នៅកន្លែងណាក៏ដោយ។ (សូមមើលផ្នែក ①។)</li>
+      <li>ធុងសំរាមសាធារណៈមានតិចតួចណាស់។ ដាក់សំរាមរបស់អ្នកនៅជាមួយអ្នក ហើយបោះវាចោលនៅសណ្ឋាគាររបស់អ្នក ឬហាងងាយស្រួល។</li>
+      <li>ដោះស្បែកជើងនៅគ្រប់កន្លែងដែលអ្នកឃើញច្រកចូលដែលលើកខ្ពស់ កន្ទេល tatami ឬជួរនៃស្បែកជើងផ្ទះដែលបានរៀបចំសម្រាប់អ្នក — ហើយមិនដែលជាន់លើ tatami ដោយពាក់ស្បែកជើងផ្ទះឡើយ។</li>
+      <li>ជណ្តើរយន្ត៖ ឈរ<strong>នៅខាងឆ្វេងនៅតូក្យូ</strong> និងជប៉ុនខាងកើត <strong>នៅខាងស្តាំនៅអូសាកា</strong> និងខាងលិច។ នៅពេលមិនប្រាកដ សូមធ្វើតាមអ្នកនៅខាងមុខអ្នក។</li>
+      <li>នៅលើវេទិកា សូមតម្រង់ជួរនៅសញ្ញាសម្គាល់លើដី ហើយទុកឲ្យមនុស្សគ្រប់គ្នាចុះពីរថភ្លើងមុនពេលអ្នកឡើង។</li>
+    </ul>
+    </div>
+    <div class="subsec" id="videos">
+      <h3>វីដេអូ</h3>
+    <div class="link-cards">
+      <a class="link-card" href="https://www.youtube.com/playlist?list=PLABNkLv99jM4" target="_blank" rel="noopener">
+        <span class="lc-title">អូគីណាវ៉ា (Naha) — បញ្ជីចាក់វីដេអូ</span>
+        <p class="lc-desc">បញ្ជីចាក់ YouTube (RANTAU)</p>
+      </a>
+    </div>
+    </div>
+    <div class="subsec" id="booking">
+      <h3>កក់ដំណើរ និងកន្លែងស្នាក់នៅ</h3>
+    <div class="booking-box">
+      <p>ជើងហោះហើរ រថភ្លើង និងសណ្ឋាគារនៅទូទាំងប្រទេសជប៉ុន អាចត្រូវបានប្រៀបធៀប និងកក់នៅកន្លែងតែមួយនៅ Trip.com។</p>
+      <a class="btn" href="https://jp.trip.com/?Allianceid=4156342&SID=334940355" target="_blank" rel="sponsored noopener">ស្វែងរកនៅ Trip.com</a>
+    </div>
+    </div>
+  </section>
+  <section id="emergency" aria-labelledby="emergency-h">
+    <h2 id="emergency-h">⑤ លេខបន្ទាន់</h2>
+    <p class="emg-lead">លេខពីរខ្សែដោះស្រាយស្ទើរតែគ្រប់យ៉ាងនៅក្នុងប្រទេសជប៉ុន។ ប៉ះលេខមួយដើម្បីហៅ។ ភាសាជប៉ុនត្រូវបានសរសេរនៅជាប់លេខនីមួយៗ — ប្រសិនបើអ្នកមិនអាចពន្យល់ស្ថានភាពបានទេ សូមបង្ហាញអេក្រង់នេះទៅអ្នកណាម្នាក់នៅជិត ហើយចង្អុល។</p>
+    <div class="emg-first">
+      <h3>ជំហានដំបូង (តាមស្ថានភាព)</h3>
+      <div class="emg-case">
+        <p class="emg-case-t">បាត់កាបូប ឬកាត</p>
+        <ol>
+          <li>បិទកាតរបស់អ្នកភ្លាមៗនៅក្នុងកម្មវិធីធនាគារ ឬតាមទូរស័ព្ទ។</li>
+          <li>រាយការណ៍ទៅប៉ូលិស ហើយទទួលរបាយការណ៍ជាលាយលក្ខណ៍អក្សរ (ត្រូវការសម្រាប់ការទាមទារធានារ៉ាប់រង)។</li>
+          <li>ទាក់ទងស្ថានទូត ឬស្ថានកុងស៊ុលរបស់អ្នក (សូមមើលខាងក្រោម)។</li>
+          <li>រៀបចំសាច់ប្រាក់បណ្តោះអាសន្ន — កាតបម្រុង សេវាផ្ទេរប្រាក់ ឬដៃគូធ្វើដំណើរ។</li>
+        </ol>
+      </div>
+      <div class="emg-case">
+        <p class="emg-case-t">បាត់លិខិតឆ្លងដែន</p>
+        <ol>
+          <li>រាយការណ៍ទៅប៉ូលិស ហើយទទួលរបាយការណ៍ជាលាយលក្ខណ៍អក្សរ។</li>
+          <li>ទៅស្ថានទូត ឬស្ថានកុងស៊ុលរបស់អ្នកសម្រាប់ឯកសារធ្វើដំណើរបន្ទាន់។</li>
+          <li>ទាក់ទងក្រុមហ៊ុនអាកាសចរណ៍របស់អ្នកអំពីការកក់ជើងហោះហើរត្រឡប់មកវិញឡើងវិញ។</li>
+        </ol>
+      </div>
+      <div class="emg-case">
+        <p class="emg-case-t">ជំងឺ ឬគ្រោះថ្នាក់</p>
+        <ol>
+          <li>ហៅ 119 សម្រាប់ឡានពេទ្យ (ឥតគិតថ្លៃនៅក្នុងប្រទេសជប៉ុន)។</li>
+          <li>ទាក់ទងមជ្ឈមណ្ឌលជំនួយនៃធានារ៉ាប់រងធ្វើដំណើររបស់អ្នក។</li>
+          <li>បង្ហាញលិខិតឆ្លងដែន និងព័ត៌មានលម្អិតធានារ៉ាប់រងរបស់អ្នកនៅមន្ទីរពេទ្យ។</li>
+        </ol>
+      </div>
+      <div class="emg-case">
+        <p class="emg-case-t">បាត់ទូរស័ព្ទ</p>
+        <ol>
+          <li>ប្រើ «find my device» ពីឧបករណ៍មួយផ្សេងទៀតដើម្បីកំណត់ទីតាំង និងចាក់សោវា។</li>
+          <li>សុំឲ្យក្រុមហ៊ុនផ្តល់សេវារបស់អ្នកផ្អាកស៊ីម។</li>
+          <li>រាយការណ៍ទៅប៉ូលិស។</li>
+        </ol>
+      </div>
+    </div>
+    <ul class="emg-list">
+      <li><span class="emg-label">ប៉ូលិស<span class="emg-local">警察 (keisatsu)</span></span><a class="emg-num" href="tel:110" aria-label="ប៉ូលិស 110">110</a></li>
+      <li><span class="emg-label">អគ្គីភ័យ / ឡានពេទ្យ<span class="emg-local">消防・救急 (shōbō / kyūkyū)</span></span><a class="emg-num" href="tel:119" aria-label="អគ្គីភ័យ និងឡានពេទ្យ 119">119</a></li>
+    </ul>
+    <p style="margin-top:14px">លេខទាំងពីរដំណើរការទូទាំងប្រទេស និងឥតគិតថ្លៃ។ សម្រាប់លិខិតឆ្លងដែនដែលបាត់ ឬបញ្ហាធំផ្សេងទៀត ស្ថានទូត ឬស្ថានកុងស៊ុលរបស់ប្រទេសអ្នកផ្ទាល់ (ភាគច្រើននៅតូក្យូ) គឺជាកន្លែងដែលអ្នកទៅរក — ស្វែងរកលេខរបស់ពួកគេមុនពេលធ្វើដំណើរ ហើយរក្សាទុកវានៅក្នុងទូរស័ព្ទរបស់អ្នក។</p>
+    <div class="emg-nosim">
+      <h3>គ្មានស៊ីម / គ្មានសេវា?</h3>
+      <ul>
+        <li>ការហៅបន្ទាន់គឺឥតគិតថ្លៃ ហើយនៅលើទូរស័ព្ទជាច្រើន លេខ 110 និង 119 ដំណើរការទោះបីជាគ្មានកាតស៊ីម ឬគម្រោងក្នុងស្រុកក៏ដោយ។</li>
+        <li>ប្រសិនបើអ្នកមិនអាចហៅបានទេ សូមសុំអ្នកណាម្នាក់នៅជិត — បុគ្គលិកស្ថានីយ៍ អ្នកទទួលភ្ញៀវសណ្ឋាគារ បុគ្គលិកហាងងាយស្រួល — ឲ្យហៅជំនួសអ្នក។ បង្ហាញអេក្រង់នេះទៅពួកគេ។</li>
+        <li>Wi-Fi នៅអាកាសយានដ្ឋាន សណ្ឋាគារ និងហាងកាហ្វេអាចបើកទំព័រនេះបាន។</li>
+        <li>រក្សាទុកកាតបន្ទាន់ខាងក្រោមនៅក្នុងរូបថតរបស់អ្នក ដើម្បីឲ្យអ្នកមានលេខទាំងនេះ ទោះបីជាគ្មានការតភ្ជាប់ទាល់តែសោះក៏ដោយ។</li>
+      </ul>
+    </div>
+    <p class="emg-save">
+      <a class="btn btn-save" href="https://yuichiro-morimoto.github.io/rantau/emergency-jp.png" download>រក្សាទុកកាតបន្ទាន់ (រូបភាព)</a>
+      <span class="cap" style="display:block">រក្សាវានៅក្នុងកម្មវិធីរូបថតរបស់អ្នក — ដំណើរការក្រៅបណ្តាញ គ្មានស៊ីមត្រូវការទេ។</span>
+    </p>
+    <p class="note">លេខ៖ ព័ត៌មានផ្លូវការរបស់រដ្ឋាភិបាលជប៉ុន (ប៉ូលិស 110 / អគ្គីភ័យ និងឡានពេទ្យ 119 ទូទាំងប្រទេស)។ បានត្រួតពិនិត្យ ខែធ្នូ ឆ្នាំ២០២៦។</p>
+  </section>
+  <section id="question" aria-labelledby="question-h">
+    <h2 id="question-h">សំណួរអំពីប្រទេសជប៉ុន</h2>
+    <div class="booking-box">
+      <p>ប្រសិនបើមានអ្វីមួយអំពីការទស្សនាប្រទេសជប៉ុនដែលមិនត្រូវបានគ្របដណ្តប់នៅទីនេះ សូមសួរតាមរយៈទម្រង់។ សំណួរត្រូវបានប្រើដើម្បីសម្រេចថាត្រូវបន្ថែមអ្វីទៅទំព័រនេះបន្ទាប់។ (ទម្រង់ខ្លួនវាជាភាសាជប៉ុន — សូមសរសេរសំណួររបស់អ្នកជាភាសាខ្មែរដោយសេរី។)</p>
+      <a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLSfI6CfC6_WKhwnAaPkiQFoDnYqJyp2DiS-t7_hc_ntVtD770g/viewform?entry.915332069=%E6%97%A5%E6%9C%AC" target="_blank" rel="noopener">សួរសំណួរអំពីប្រទេសជប៉ុន</a>
+    </div>
+  </section>
+</main>
+
+<a class="emg-bar" href="#emergency">🚨 បន្ទាន់</a>
+
+<footer class="site-footer">
+  <div class="site-footer-in">
+    <p class="foot-brand">RANTAU DATABASE</p>
+    <nav aria-label="Site links">
+      <a href="https://yuichiro-morimoto.github.io/">ទំព័រដើមគេហទំព័រផ្លូវការ (ផែនទីពិភពលោក)</a>
+      <a href="https://yuichiro-morimoto.github.io/rantau/">ទំព័រដើមមូលដ្ឋានទិន្នន័យ RANTAU</a>
+      <a href="https://yuichiro-morimoto.github.io/rantau/japan/km/">ប្រទេសជប៉ុន (ទំព័រនេះ)</a>
+      <a href="https://yuichiro-morimoto.github.io/rantau/vietnam/">វៀតណាម</a>
+      <a href="https://yuichiro-morimoto.github.io/rantau/malaysia/">ម៉ាឡេស៊ី</a>
+      <a href="https://yuichiro-morimoto.github.io/rantau/philippines/">ហ្វីលីពីន</a>
+      <a href="https://yuichiro-morimoto.github.io/rantau/thailand/">ថៃ</a>
+      <a href="https://yuichiro-morimoto.github.io/rantau/indonesia/">ឥណ្ឌូនេស៊ី</a>
+      <a href="https://yuichiro-morimoto.github.io/rantau/cambodia/">កម្ពុជា</a>
+      <a href="https://yuichiro-morimoto.github.io/rantau/korea/">កូរ៉េ</a>
+      <a href="https://yuichiro-morimoto.github.io/lcc7kg/">Nanakiro (ធ្វើដំណើរជាមួយ ៧ គីឡូក្រាម)</a>
+    </nav>
+    <p>ព័ត៌មាននៅលើទំព័រនេះត្រូវបានត្រួតពិនិត្យនៅខែធ្នូ ឆ្នាំ២០២៦។ ច្បាប់ទិដ្ឋាការ តម្លៃសំបុត្រ និងថ្លៃសេវាផ្លាស់ប្តូរជាញឹកញាប់ — សូមបញ្ជាក់ព័ត៌មានលម្អិតចុងក្រោយបំផុតពីប្រភពផ្លូវការដែលមានតំណភ្ជាប់នៅលើទំព័រនេះជានិច្ច មុនពេលធ្វើដំណើរ។</p>
+  </div>
+</footer>
+
+</body>
+</html>
