@@ -377,7 +377,6 @@ body{padding-bottom:76px}
       <span class="rantau">RANTAU</span>
       <span class="brand-sub">データベース</span>
     </a>
-    <a class="back-link" href="https://yuichiro-morimoto.github.io/">← 公式HPトップ（世界地図）へ</a>
   </div>
 </header>
 
@@ -394,66 +393,94 @@ body{padding-bottom:76px}
     <p>出発前に各国のページを開いて、<strong>ホーム画面に追加</strong>しておくのがおすすめです。緊急連絡先は、各国ページの緊急セクションから<strong>画像でも保存</strong>できます。写真アプリに入れておけば、圏外・SIMなしでも見返せます。</p>
   </div>
 
+
+<style>
+.country-search{margin:18px 0 4px}
+.country-search .cs-label{display:block;font-weight:800;font-size:0.875rem;color:var(--blue-dark);letter-spacing:.04em;margin-bottom:6px}
+.country-search input{width:100%;min-height:48px;padding:10px 18px;font-size:1rem;font-family:inherit;color:var(--ink);background:var(--card);border:1.5px solid var(--line);border-radius:999px;-webkit-appearance:none;appearance:none}
+.country-search input:focus{outline:3px solid var(--blue-dark);outline-offset:2px;border-color:var(--blue-dark)}
+.region-block{margin-top:28px}
+.region-h{font-size:1.0625rem;font-weight:800;color:var(--blue-dark);letter-spacing:.06em;margin-bottom:12px;display:flex;align-items:center;gap:12px}
+.region-h::after{content:"";flex:1;border-top:1px solid var(--line)}
+.no-result{margin-top:22px;color:var(--muted)}
+</style>
+
   <section id="countries" aria-labelledby="countries-h">
     <h2 id="countries-h">国一覧</h2>
-    <p>実地メモのある国と、公式情報をもとにした「基本情報版」の国があります。各ページの冒頭で、どちらのページか分かるように明記しています。</p>
-    <div class="country-grid">
-      <a class="country-card" href="https://yuichiro-morimoto.github.io/rantau/vietnam/">
+    <p>実地メモのある国と、公式情報をもとにした「基本情報版」の国があります。各ページの冒頭で、どちらのページか分かるように明記しています。地域ごとに分けてあります。日本は、日本を旅する外国人向けの英語ページです（東アジアに入れてあります）。</p>
+    <div class="country-search">
+      <label class="cs-label" for="country-q">国名で探す</label>
+      <input type="search" id="country-q" placeholder="例：ベトナム、Vietnam、タイ" autocomplete="off">
+    </div>
+    <div class="region-block">
+      <h3 class="region-h">東南アジア</h3>
+      <div class="country-grid">
+      <a class="country-card" href="https://yuichiro-morimoto.github.io/rantau/vietnam/" data-search="ベトナム vietnam việt nam betonamu 東南アジア とうなんあじあ">
         <span class="cc-name">ベトナム</span><span class="cc-en">VIETNAM</span>
         <p class="cc-desc">ATMはVPBankが手数料無料の代表格。道の渡り方のコツ、宿エリア、SIMの買い方まで。</p>
       </a>
-      <a class="country-card" href="https://yuichiro-morimoto.github.io/rantau/malaysia/">
+      <a class="country-card" href="https://yuichiro-morimoto.github.io/rantau/malaysia/" data-search="マレーシア malaysia mareshia 東南アジア とうなんあじあ">
         <span class="cc-name">マレーシア</span><span class="cc-en">MALAYSIA</span>
         <p class="cc-desc">空港バスの乗り方と座席指定の注意点、宿の選び方、親指で指す作法。</p>
       </a>
-      <a class="country-card" href="https://yuichiro-morimoto.github.io/rantau/philippines/">
+      <a class="country-card" href="https://yuichiro-morimoto.github.io/rantau/philippines/" data-search="フィリピン philippines pilipinas firipin 東南アジア とうなんあじあ">
         <span class="cc-name">フィリピン</span><span class="cc-en">PHILIPPINES</span>
         <p class="cc-desc">ATM手数料の実態（1回₱250・HSBCだけ例外）と、オスロブの歩き方。</p>
       </a>
-      <a class="country-card" href="https://yuichiro-morimoto.github.io/rantau/thailand/">
+      <a class="country-card" href="https://yuichiro-morimoto.github.io/rantau/thailand/" data-search="タイ thailand ประเทศไทย tai タイランド 東南アジア とうなんあじあ">
         <span class="cc-name">タイ</span><span class="cc-en">THAILAND</span>
         <p class="cc-desc">バンコクの移動（BTS）とATM手数料、マナー。宿・通信は2027年2月の再訪で更新予定。</p>
       </a>
-      <a class="country-card" href="https://yuichiro-morimoto.github.io/rantau/indonesia/">
+      <a class="country-card" href="https://yuichiro-morimoto.github.io/rantau/indonesia/" data-search="インドネシア indonesia indoneshia 東南アジア とうなんあじあ">
         <span class="cc-name">インドネシア</span><span class="cc-en">INDONESIA</span>
         <p class="cc-desc">ジョグジャカルタの空港鉄道、バリの移動、SIMの「税金」の噂の正体。</p>
       </a>
-      <a class="country-card" href="https://yuichiro-morimoto.github.io/rantau/cambodia/">
+      <a class="country-card" href="https://yuichiro-morimoto.github.io/rantau/cambodia/" data-search="カンボジア cambodia កម្ពុជា kampuchea kanbojia 東南アジア とうなんあじあ">
         <span class="cc-name">カンボジア</span><span class="cc-en">CAMBODIA</span>
         <p class="cc-desc">空港バスとACLEDAのATM、リエルとドルの使い分け。</p>
       </a>
-      <a class="country-card" href="https://yuichiro-morimoto.github.io/rantau/korea/">
-        <span class="cc-name">韓国</span><span class="cc-en">KOREA</span>
-        <p class="cc-desc">空港から地下鉄、カード社会で現金いらず。情報はまだ薄めです。</p>
-      </a>
-      <a class="country-card" href="https://yuichiro-morimoto.github.io/rantau/singapore/">
+      <a class="country-card" href="https://yuichiro-morimoto.github.io/rantau/singapore/" data-search="シンガポール singapore singapura shingaporu 東南アジア とうなんあじあ">
         <span class="cc-name">シンガポール</span><span class="cc-en">SINGAPORE</span>
         <p class="cc-desc">基本情報版（公式情報ベース）：ビザ免除とSGアライバルカード、チャンギ空港からMRTで市内へ、緊急連絡先。</p>
       </a>
-      <a class="country-card" href="https://yuichiro-morimoto.github.io/rantau/sweden/">
-        <span class="cc-name">スウェーデン</span><span class="cc-en">SWEDEN</span>
-        <p class="cc-desc">基本情報版（公式情報ベース）：シェンゲン90日とETIAS、アーランダ空港からの最安ルート、緊急番号112。</p>
+      </div>
+    </div>
+    <div class="region-block">
+      <h3 class="region-h">東アジア</h3>
+      <div class="country-grid">
+      <a class="country-card" href="https://yuichiro-morimoto.github.io/rantau/korea/" data-search="韓国 korea south korea 한국 kankoku 東アジア ひがしあじあ">
+        <span class="cc-name">韓国</span><span class="cc-en">KOREA</span>
+        <p class="cc-desc">空港から地下鉄、カード社会で現金いらず。情報はまだ薄めです。</p>
       </a>
-      <a class="country-card" href="https://yuichiro-morimoto.github.io/rantau/india/">
-        <span class="cc-name">インド</span><span class="cc-en">INDIA</span>
-        <p class="cc-desc">基本情報版（公式情報ベース）：e-Visaの事前申請、デリー空港メトロ、緊急番号112。</p>
-      </a>
-      <a class="country-card" href="https://yuichiro-morimoto.github.io/rantau/taiwan/">
+      <a class="country-card" href="https://yuichiro-morimoto.github.io/rantau/taiwan/" data-search="台湾 taiwan 臺灣 台灣 東アジア ひがしあじあ">
         <span class="cc-name">台湾</span><span class="cc-en">TAIWAN</span>
         <p class="cc-desc">基本情報版（公式情報ベース）：ビザ免除90日とオンライン入国カード、桃園空港からの移動、緊急連絡先。</p>
       </a>
-    </div>
-  </section>
-
-  <section id="japan" aria-labelledby="japan-h">
-    <h2 id="japan-h">For visitors to Japan（日本を旅する外国人向け）</h2>
-    <p>日本に来る外国人旅行者のための、英語のページです。ビザは国籍でルールが大きく違うので、国籍グループ別に整理しました。</p>
-    <div class="country-grid">
-      <a class="country-card" href="https://yuichiro-morimoto.github.io/rantau/japan/">
+      <a class="country-card" href="https://yuichiro-morimoto.github.io/rantau/japan/" data-search="日本 japan nippon nihon にっぽん にほん 東アジア ひがしあじあ">
         <span class="cc-name">日本</span><span class="cc-en">JAPAN — IN ENGLISH</span>
         <p class="cc-desc">For travellers coming to Japan: visa rules by nationality (5 groups), the cheapest airport transfers, ATMs that accept foreign cards, and emergency numbers. In English.</p>
       </a>
+      </div>
     </div>
+    <div class="region-block">
+      <h3 class="region-h">南アジア</h3>
+      <div class="country-grid">
+      <a class="country-card" href="https://yuichiro-morimoto.github.io/rantau/india/" data-search="インド india भारत indo 南アジア みなみあじあ">
+        <span class="cc-name">インド</span><span class="cc-en">INDIA</span>
+        <p class="cc-desc">基本情報版（公式情報ベース）：e-Visaの事前申請、デリー空港メトロ、緊急番号112。</p>
+      </a>
+      </div>
+    </div>
+    <div class="region-block">
+      <h3 class="region-h">北欧</h3>
+      <div class="country-grid">
+      <a class="country-card" href="https://yuichiro-morimoto.github.io/rantau/sweden/" data-search="スウェーデン sweden sverige suweden 北欧 ほくおう">
+        <span class="cc-name">スウェーデン</span><span class="cc-en">SWEDEN</span>
+        <p class="cc-desc">基本情報版（公式情報ベース）：シェンゲン90日とETIAS、アーランダ空港からの最安ルート、緊急番号112。</p>
+      </a>
+      </div>
+    </div>
+    <p class="no-result" id="country-noresult" hidden>該当する国が見つかりませんでした。</p>
   </section>
 
   <section id="request" aria-labelledby="request-h">
@@ -468,12 +495,8 @@ body{padding-bottom:76px}
     <h2 id="map-h">世界地図で見る</h2>
     <div class="link-cards">
       <a class="link-card" href="https://yuichiro-morimoto.github.io/">
-        <span class="lc-title">公式HPトップ（世界地図）</span>
+        <span class="lc-title">作者HP</span>
         <p class="lc-desc">訪問した国を地図でたどる、もりーの公式サイト</p>
-      </a>
-      <a class="link-card" href="https://yuichiro-morimoto.github.io/lcc7kg/">
-        <span class="lc-title">ナナキロ（荷物7kgの相棒）</span>
-        <p class="lc-desc">機内持ち込み7kgで旅するための相棒アプリ</p>
       </a>
     </div>
   </section>
@@ -483,6 +506,16 @@ body{padding-bottom:76px}
     <div class="booking-box">
       <p>各国のページに載っていないことで知りたいことがあれば、フォームから聞いてください。いただいた質問は、各国ページの追記に役立てます。</p>
       <a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLSfI6CfC6_WKhwnAaPkiQFoDnYqJyp2DiS-t7_hc_ntVtD770g/viewform" target="_blank" rel="noopener">質問フォームを開く</a>
+    </div>
+  </section>
+
+  <section id="before-you-go" aria-labelledby="before-you-go-h">
+    <h2 id="before-you-go-h">渡航前に</h2>
+    <div class="link-cards">
+      <a class="link-card" href="https://yuichiro-morimoto.github.io/lcc7kg/">
+        <span class="lc-title">ナナキロ（荷物チェックツール）</span>
+        <p class="lc-desc">出発前に荷物の重さをチェックして、機内持ち込みの目安7kgに収まるか確認できるツールです</p>
+      </a>
     </div>
   </section>
 
@@ -497,7 +530,7 @@ body{padding-bottom:76px}
   <div class="site-footer-in">
     <p class="foot-brand">RANTAU DATABASE</p>
     <nav aria-label="サイト内リンク">
-      <a href="https://yuichiro-morimoto.github.io/">公式HPトップ（世界地図）</a>
+      <a href="https://yuichiro-morimoto.github.io/">作者HP</a>
       <a href="https://yuichiro-morimoto.github.io/rantau/">RANTAUデータベース トップ</a>
       <a href="https://yuichiro-morimoto.github.io/rantau/vietnam/">ベトナム</a>
       <a href="https://yuichiro-morimoto.github.io/rantau/malaysia/">マレーシア</a>
@@ -511,10 +544,36 @@ body{padding-bottom:76px}
       <a href="https://yuichiro-morimoto.github.io/rantau/india/">インド</a>
       <a href="https://yuichiro-morimoto.github.io/rantau/taiwan/">台湾</a>
       <a href="https://yuichiro-morimoto.github.io/rantau/japan/">日本（外国人向け・英語）</a>
-      <a href="https://yuichiro-morimoto.github.io/lcc7kg/">ナナキロ（荷物7kgの相棒）</a>
     </nav>
     <p>このサイトの情報は、実際に各国を旅した記録をもとに、2026年12月に確認・整理したものです。変わりやすい情報は、現地・出発前に最新情報をご確認ください。</p>
   </div>
 </footer>
+
+<script>
+(function () {
+  var input = document.getElementById('country-q');
+  if (!input) return;
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#countries .country-card'));
+  var blocks = Array.prototype.slice.call(document.querySelectorAll('#countries .region-block'));
+  var noresult = document.getElementById('country-noresult');
+  function norm(s) { return (s || '').toLowerCase().trim(); }
+  input.addEventListener('input', function () {
+    var tokens = norm(input.value).split(' ').filter(function (t) { return t !== ''; });
+    var visible = 0;
+    cards.forEach(function (c) {
+      var hay = norm(c.getAttribute('data-search'));
+      var hit = tokens.every(function (t) { return hay.indexOf(t) !== -1; });
+      c.style.display = hit ? '' : 'none';
+      if (hit) visible++;
+    });
+    blocks.forEach(function (b) {
+      var any = Array.prototype.some.call(b.querySelectorAll('.country-card'), function (c) { return c.style.display !== 'none'; });
+      b.style.display = any ? '' : 'none';
+    });
+    if (noresult) noresult.hidden = visible !== 0;
+  });
+})();
+</script>
+
 </body>
 </html>
