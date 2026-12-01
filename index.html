@@ -161,7 +161,7 @@ a.wm-link{cursor:pointer}
 a.wm-link .wm-dot{transition:transform .18s ease;transform-box:fill-box;transform-origin:center}
 a.wm-link:hover .wm-dot{transform:scale(1.6)}
 a.wm-link.wm-hover .wm-dot{transform:scale(1.6)}
-.wm-pin{cursor:default}
+.wm-pin{cursor:pointer}
 .wm-tip{position:fixed;z-index:300;background:#1c1e22;color:#fff;font-size:12.5px;font-weight:600;letter-spacing:.03em;line-height:1.5;padding:7px 13px;border-radius:8px;white-space:nowrap;pointer-events:none;box-shadow:0 8px 24px rgba(20,30,40,.22)}
 /* ---------- hobisaya spacing (scoped) ---------- */
 #hobisaya .link-grid{margin-top:20px}
@@ -184,6 +184,27 @@ a.wm-link.wm-hover .wm-dot{transform:scale(1.6)}
 .wmz-stage{width:min(1180px,92vw,calc((94dvh - 100px)*2.4096));max-width:100%}
 .wmz-stage svg{width:100%;height:auto;display:block;direction:ltr}
 body.wmz-open{overflow:hidden}
+/* ---------- world map country detail (2026-12-01) ---------- */
+.wm-detail-btn{font:inherit;display:inline-block;margin-top:10px;font-size:12.5px;font-weight:600;letter-spacing:.05em;color:var(--ink);background:#fff;border:1px solid var(--line-dark);border-radius:999px;padding:5px 14px;cursor:pointer;transition:border-color .18s ease,background .18s ease}
+.wm-detail-btn:hover{border-color:var(--ink);background:rgba(1,161,221,.06)}
+.wmd{position:fixed;inset:0;z-index:500;display:flex;align-items:center;justify-content:center}
+.wmd[hidden]{display:none}
+.wmd-backdrop{position:absolute;inset:0;background:rgba(18,24,30,.62)}
+.wmd-panel{position:relative;width:min(680px,94vw);max-height:88dvh;overflow-y:auto;background:#fff;border-radius:16px;box-shadow:0 24px 60px rgba(10,20,30,.35);padding:32px 32px 28px}
+.wmd-bar{position:absolute;top:10px;right:12px;z-index:5}
+.wmd-name{font-size:21px;font-weight:700;letter-spacing:.08em;line-height:1.5;padding-right:40px}
+.wmd-sub{color:var(--muted);font-size:13px;margin-top:2px}
+.wmd-sec{margin-top:20px}
+.wmd-sec h5{font-size:11.5px;font-weight:700;letter-spacing:.28em;color:var(--ink);margin-bottom:6px}
+.wmd-sec p{font-size:14.5px;line-height:1.95}
+.wmd-sec ul{list-style:none}
+.wmd-sec li{font-size:14.5px;line-height:1.95;padding-left:16px;position:relative}
+.wmd-sec li::before{content:"";position:absolute;left:0;top:15px;width:6px;height:6px;border-radius:50%;background:var(--ink-soft)}
+.wmd-none{color:var(--faint)}
+.wmd-videos a{display:inline-block;margin:0 14px 2px 0}
+body.wmd-open{overflow:hidden}
+@media(max-width:640px){.wmd-panel{padding:26px 20px 22px}}
+
 
 
 /* ---------- header ---------- */
@@ -817,14 +838,14 @@ details.law-fold[open]>summary::after,details.ach-fold[open]>summary::after{cont
     <p class="sec-lead">世界に目を向ける活動です。ただし観光とは異なります。世界の多様な価値観を、評価も感動の押し売りもせず、その土地の朝の音、市場の匂い、人の暮らしとともに、できるだけリアルに、飾らずに届ける。見る人自身の『あたりまえ』に揺らぎを持ち込む、その呼び水を作る試みです。</p>
     <div class="world-map">
       <h3>訪れた都市</h3>
-      <p class="wm-note">水色のドットをクリックすると、その土地のプレイリストが開きます</p>
+      <p class="wm-note">水色のドットや国名を選ぶと、その国のメモ・ベストシーズンと動画が開きます</p>
       <div class="wm-actions"><button type="button" class="wm-expand" aria-haspopup="dialog"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.3 15.3 21 21"/><path d="M10.5 7.8v5.4M7.8 10.5h5.4"/></svg>地図を拡大</button></div>
       <svg viewBox="0 10 1000 415" role="img" aria-label="World map">
         <use href="#wm-land"></use>
-        <a class="wm-link" href="https://www.youtube.com/playlist?list=PLOCIy67_sjv4" target="_blank" rel="noopener" data-tip="ベトナム・ハノイ"><circle class="wm-hit" cx="794.0" cy="191.6" r="13" data-r0="13"/><circle class="wm-dot" cx="794.0" cy="191.6" r="4.4" data-r0="4.4"/></a><a class="wm-link" href="https://www.youtube.com/playlist?list=PLftQnUfrQDGo" target="_blank" rel="noopener" data-tip="ベトナム・ダナン"><circle class="wm-hit" cx="796.6" cy="201.4" r="13" data-r0="13"/><circle class="wm-dot" cx="796.6" cy="201.4" r="4.4" data-r0="4.4"/></a><a class="wm-link" href="https://www.youtube.com/playlist?list=PLOCIy67_sjv4" target="_blank" rel="noopener" data-tip="ベトナム・ホイアン"><circle class="wm-hit" cx="804.9" cy="209.9" r="13" data-r0="13"/><circle class="wm-dot" cx="804.9" cy="209.9" r="4.4" data-r0="4.4"/></a><a class="wm-link" href="https://www.youtube.com/playlist?list=PL0a3grFpJiXrptAnM517RLBpGa5vwsROP" target="_blank" rel="noopener" data-tip="ベトナム・ホーチミン"><circle class="wm-hit" cx="799.2" cy="222.9" r="13" data-r0="13"/><circle class="wm-dot" cx="799.2" cy="222.9" r="4.4" data-r0="4.4"/></a><a class="wm-link" href="https://www.youtube.com/playlist?list=PLOCIy67_sjv4" target="_blank" rel="noopener" data-tip="ベトナム・ダラット"><circle class="wm-hit" cx="805.2" cy="217.8" r="13" data-r0="13"/><circle class="wm-dot" cx="805.2" cy="217.8" r="4.4" data-r0="4.4"/></a><a class="wm-link" href="https://www.youtube.com/playlist?list=PLOCIy67_sjv4" target="_blank" rel="noopener" data-tip="ベトナム・ブンタウ"><circle class="wm-hit" cx="805.4" cy="227.2" r="13" data-r0="13"/><circle class="wm-dot" cx="805.4" cy="227.2" r="4.4" data-r0="4.4"/></a><a class="wm-link" href="https://www.youtube.com/playlist?list=PL0a3grFpJiXqLbkYDELUmI_rrD9SOAS-p" target="_blank" rel="noopener" data-tip="マレーシア・クアラルンプール"><circle class="wm-hit" cx="780.5" cy="244.3" r="13" data-r0="13"/><circle class="wm-dot" cx="780.5" cy="244.3" r="4.4" data-r0="4.4"/></a><a class="wm-link" href="https://www.youtube.com/playlist?list=PL0a3grFpJiXqLbkYDELUmI_rrD9SOAS-p" target="_blank" rel="noopener" data-tip="マレーシア・クアラトレンガヌ"><circle class="wm-hit" cx="790.5" cy="234.2" r="13" data-r0="13"/><circle class="wm-dot" cx="790.5" cy="234.2" r="4.4" data-r0="4.4"/></a><a class="wm-link" href="https://www.youtube.com/playlist?list=PL0a3grFpJiXqLbkYDELUmI_rrD9SOAS-p" target="_blank" rel="noopener" data-tip="マレーシア・イポー"><circle class="wm-hit" cx="781.8" cy="234.2" r="13" data-r0="13"/><circle class="wm-dot" cx="781.8" cy="234.2" r="4.4" data-r0="4.4"/></a><a class="wm-link" href="https://www.youtube.com/playlist?list=PL0a3grFpJiXqLbkYDELUmI_rrD9SOAS-p" target="_blank" rel="noopener" data-tip="マレーシア・ペナン"><circle class="wm-hit" cx="774.7" cy="237.0" r="13" data-r0="13"/><circle class="wm-dot" cx="774.7" cy="237.0" r="4.4" data-r0="4.4"/></a><a class="wm-link" href="https://www.youtube.com/playlist?list=PL0a3grFpJiXqLbkYDELUmI_rrD9SOAS-p" target="_blank" rel="noopener" data-tip="マレーシア・ランカウイ"><circle class="wm-hit" cx="772.2" cy="228.4" r="13" data-r0="13"/><circle class="wm-dot" cx="772.2" cy="228.4" r="4.4" data-r0="4.4"/></a><a class="wm-link" href="https://www.youtube.com/playlist?list=PL0a3grFpJiXqLbkYDELUmI_rrD9SOAS-p" target="_blank" rel="noopener" data-tip="マレーシア・コタキナバル"><circle class="wm-hit" cx="822.4" cy="233.4" r="13" data-r0="13"/><circle class="wm-dot" cx="822.4" cy="233.4" r="4.4" data-r0="4.4"/></a><a class="wm-link" href="https://www.youtube.com/playlist?list=PLYAgueprUEMU" target="_blank" rel="noopener" data-tip="フィリピン・セブシティ"><circle class="wm-hit" cx="840.2" cy="218.3" r="13" data-r0="13"/><circle class="wm-dot" cx="840.2" cy="218.3" r="4.4" data-r0="4.4"/></a><a class="wm-link" href="https://www.youtube.com/playlist?list=PLYAgueprUEMU" target="_blank" rel="noopener" data-tip="フィリピン・ミングラニーラ"><circle class="wm-hit" cx="847.9" cy="225.5" r="13" data-r0="13"/><circle class="wm-dot" cx="847.9" cy="225.5" r="4.4" data-r0="4.4"/></a><a class="wm-link" href="https://www.youtube.com/playlist?list=PLYAgueprUEMU" target="_blank" rel="noopener" data-tip="フィリピン・オスロブ"><circle class="wm-hit" cx="839.9" cy="225.6" r="13" data-r0="13"/><circle class="wm-dot" cx="839.9" cy="225.6" r="4.4" data-r0="4.4"/></a><g class="wm-pin" data-tip="タイ・バンコク" tabindex="0"><circle class="wm-hit" cx="775.2" cy="214.8" r="13" data-r0="13"/><circle class="wm-dot" cx="775.2" cy="214.8" r="4.4" data-r0="4.4"/></g><g class="wm-pin" data-tip="タイ・アユタヤ" tabindex="0"><circle class="wm-hit" cx="784.4" cy="205.1" r="13" data-r0="13"/><circle class="wm-dot" cx="784.4" cy="205.1" r="4.4" data-r0="4.4"/></g><a class="wm-link" href="https://www.youtube.com/playlist?list=PLUAEe9C1lY80" target="_blank" rel="noopener" data-tip="インドネシア・ジョグジャカルタ"><circle class="wm-hit" cx="806.6" cy="271.6" r="13" data-r0="13"/><circle class="wm-dot" cx="806.6" cy="271.6" r="4.4" data-r0="4.4"/></a><a class="wm-link" href="https://www.youtube.com/playlist?list=PL0a3grFpJiXr0CX55h4plc935xIys597d" target="_blank" rel="noopener" data-tip="インドネシア・バリ"><circle class="wm-hit" cx="820.0" cy="274.1" r="13" data-r0="13"/><circle class="wm-dot" cx="820.0" cy="274.1" r="4.4" data-r0="4.4"/></a><a class="wm-link" href="https://www.youtube.com/playlist?list=PL0a3grFpJiXpAOT43Jrwq1SqHE-riT_r1" target="_blank" rel="noopener" data-tip="カンボジア・プノンペン"><circle class="wm-hit" cx="790.5" cy="221.9" r="13" data-r0="13"/><circle class="wm-dot" cx="790.5" cy="221.9" r="4.4" data-r0="4.4"/></a><a class="wm-link" href="https://www.youtube.com/playlist?list=PL0a3grFpJiXpAOT43Jrwq1SqHE-riT_r1" target="_blank" rel="noopener" data-tip="カンボジア・シェムリアップ"><circle class="wm-hit" cx="788.5" cy="212.9" r="13" data-r0="13"/><circle class="wm-dot" cx="788.5" cy="212.9" r="4.4" data-r0="4.4"/></a><g class="wm-pin" data-tip="インド・ニューデリー" tabindex="0"><circle class="wm-hit" cx="712.5" cy="168.5" r="13" data-r0="13"/><circle class="wm-dot" cx="712.5" cy="168.5" r="4.4" data-r0="4.4"/></g><g class="wm-pin" data-tip="インド・アグラ" tabindex="0"><circle class="wm-hit" cx="718.7" cy="176.5" r="13" data-r0="13"/><circle class="wm-dot" cx="718.7" cy="176.5" r="4.4" data-r0="4.4"/></g><g class="wm-pin" data-tip="インド・ジャイプル" tabindex="0"><circle class="wm-hit" cx="710.5" cy="175.3" r="13" data-r0="13"/><circle class="wm-dot" cx="710.5" cy="175.3" r="4.4" data-r0="4.4"/></g><g class="wm-pin" data-tip="インド・バラナシ" tabindex="0"><circle class="wm-hit" cx="730.5" cy="179.7" r="13" data-r0="13"/><circle class="wm-dot" cx="730.5" cy="179.7" r="4.4" data-r0="4.4"/></g><g class="wm-pin" data-tip="韓国・ソウル" tabindex="0"><circle class="wm-hit" cx="852.7" cy="145.6" r="13" data-r0="13"/><circle class="wm-dot" cx="852.7" cy="145.6" r="4.4" data-r0="4.4"/></g><g class="wm-pin" data-tip="中国・蘇州" tabindex="0"><circle class="wm-hit" cx="834.9" cy="163.1" r="13" data-r0="13"/><circle class="wm-dot" cx="834.9" cy="163.1" r="4.4" data-r0="4.4"/></g><g class="wm-pin" data-tip="台湾・高雄" tabindex="0"><circle class="wm-hit" cx="834.2" cy="187.2" r="13" data-r0="13"/><circle class="wm-dot" cx="834.2" cy="187.2" r="4.4" data-r0="4.4"/></g><g class="wm-pin" data-tip="スウェーデン・ストックホルム" tabindex="0"><circle class="wm-hit" cx="550.2" cy="85.2" r="13" data-r0="13"/><circle class="wm-dot" cx="550.2" cy="85.2" r="4.4" data-r0="4.4"/></g><g class="wm-pin" data-tip="シンガポール・シンガポール" tabindex="0"><circle class="wm-hit" cx="788.4" cy="246.3" r="13" data-r0="13"/><circle class="wm-dot" cx="788.4" cy="246.3" r="4.4" data-r0="4.4"/></g><g class="wm-pin" data-tip="アメリカ・ホノルル" tabindex="0"><circle class="wm-hit" cx="61.5" cy="190.8" r="13" data-r0="13"/><circle class="wm-dot" cx="61.5" cy="190.8" r="4.4" data-r0="4.4"/></g><g class="wm-pin" data-tip="アメリカ・グアム" tabindex="0"><circle class="wm-hit" cx="902.2" cy="212.7" r="13" data-r0="13"/><circle class="wm-dot" cx="902.2" cy="212.7" r="4.4" data-r0="4.4"/></g><a class="wm-link" href="https://www.youtube.com/playlist?list=PLABNkLv99jM4" target="_blank" rel="noopener" data-tip="日本・那覇"><circle class="wm-hit" cx="854.7" cy="177.2" r="13" data-r0="13"/><circle class="wm-dot" cx="854.7" cy="177.2" r="4.4" data-r0="4.4"/></a>
+        <a class="wm-link" href="https://www.youtube.com/playlist?list=PLOCIy67_sjv4" target="_blank" rel="noopener" data-tip="ベトナム・ハノイ" data-country="vn"><circle class="wm-hit" cx="794.0" cy="191.6" r="13" data-r0="13"/><circle class="wm-dot" cx="794.0" cy="191.6" r="4.4" data-r0="4.4"/></a><a class="wm-link" href="https://www.youtube.com/playlist?list=PLftQnUfrQDGo" target="_blank" rel="noopener" data-tip="ベトナム・ダナン" data-country="vn"><circle class="wm-hit" cx="796.6" cy="201.4" r="13" data-r0="13"/><circle class="wm-dot" cx="796.6" cy="201.4" r="4.4" data-r0="4.4"/></a><a class="wm-link" href="https://www.youtube.com/playlist?list=PLOCIy67_sjv4" target="_blank" rel="noopener" data-tip="ベトナム・ホイアン" data-country="vn"><circle class="wm-hit" cx="804.9" cy="209.9" r="13" data-r0="13"/><circle class="wm-dot" cx="804.9" cy="209.9" r="4.4" data-r0="4.4"/></a><a class="wm-link" href="https://www.youtube.com/playlist?list=PL0a3grFpJiXrptAnM517RLBpGa5vwsROP" target="_blank" rel="noopener" data-tip="ベトナム・ホーチミン" data-country="vn"><circle class="wm-hit" cx="799.2" cy="222.9" r="13" data-r0="13"/><circle class="wm-dot" cx="799.2" cy="222.9" r="4.4" data-r0="4.4"/></a><a class="wm-link" href="https://www.youtube.com/playlist?list=PLOCIy67_sjv4" target="_blank" rel="noopener" data-tip="ベトナム・ダラット" data-country="vn"><circle class="wm-hit" cx="805.2" cy="217.8" r="13" data-r0="13"/><circle class="wm-dot" cx="805.2" cy="217.8" r="4.4" data-r0="4.4"/></a><a class="wm-link" href="https://www.youtube.com/playlist?list=PLOCIy67_sjv4" target="_blank" rel="noopener" data-tip="ベトナム・ブンタウ" data-country="vn"><circle class="wm-hit" cx="805.4" cy="227.2" r="13" data-r0="13"/><circle class="wm-dot" cx="805.4" cy="227.2" r="4.4" data-r0="4.4"/></a><a class="wm-link" href="https://www.youtube.com/playlist?list=PL0a3grFpJiXqLbkYDELUmI_rrD9SOAS-p" target="_blank" rel="noopener" data-tip="マレーシア・クアラルンプール" data-country="my"><circle class="wm-hit" cx="780.5" cy="244.3" r="13" data-r0="13"/><circle class="wm-dot" cx="780.5" cy="244.3" r="4.4" data-r0="4.4"/></a><a class="wm-link" href="https://www.youtube.com/playlist?list=PL0a3grFpJiXqLbkYDELUmI_rrD9SOAS-p" target="_blank" rel="noopener" data-tip="マレーシア・クアラトレンガヌ" data-country="my"><circle class="wm-hit" cx="790.5" cy="234.2" r="13" data-r0="13"/><circle class="wm-dot" cx="790.5" cy="234.2" r="4.4" data-r0="4.4"/></a><a class="wm-link" href="https://www.youtube.com/playlist?list=PL0a3grFpJiXqLbkYDELUmI_rrD9SOAS-p" target="_blank" rel="noopener" data-tip="マレーシア・イポー" data-country="my"><circle class="wm-hit" cx="781.8" cy="234.2" r="13" data-r0="13"/><circle class="wm-dot" cx="781.8" cy="234.2" r="4.4" data-r0="4.4"/></a><a class="wm-link" href="https://www.youtube.com/playlist?list=PL0a3grFpJiXqLbkYDELUmI_rrD9SOAS-p" target="_blank" rel="noopener" data-tip="マレーシア・ペナン" data-country="my"><circle class="wm-hit" cx="774.7" cy="237.0" r="13" data-r0="13"/><circle class="wm-dot" cx="774.7" cy="237.0" r="4.4" data-r0="4.4"/></a><a class="wm-link" href="https://www.youtube.com/playlist?list=PL0a3grFpJiXqLbkYDELUmI_rrD9SOAS-p" target="_blank" rel="noopener" data-tip="マレーシア・ランカウイ" data-country="my"><circle class="wm-hit" cx="772.2" cy="228.4" r="13" data-r0="13"/><circle class="wm-dot" cx="772.2" cy="228.4" r="4.4" data-r0="4.4"/></a><a class="wm-link" href="https://www.youtube.com/playlist?list=PL0a3grFpJiXqLbkYDELUmI_rrD9SOAS-p" target="_blank" rel="noopener" data-tip="マレーシア・コタキナバル" data-country="my"><circle class="wm-hit" cx="822.4" cy="233.4" r="13" data-r0="13"/><circle class="wm-dot" cx="822.4" cy="233.4" r="4.4" data-r0="4.4"/></a><a class="wm-link" href="https://www.youtube.com/playlist?list=PLYAgueprUEMU" target="_blank" rel="noopener" data-tip="フィリピン・セブシティ" data-country="ph"><circle class="wm-hit" cx="840.2" cy="218.3" r="13" data-r0="13"/><circle class="wm-dot" cx="840.2" cy="218.3" r="4.4" data-r0="4.4"/></a><a class="wm-link" href="https://www.youtube.com/playlist?list=PLYAgueprUEMU" target="_blank" rel="noopener" data-tip="フィリピン・ミングラニーラ" data-country="ph"><circle class="wm-hit" cx="847.9" cy="225.5" r="13" data-r0="13"/><circle class="wm-dot" cx="847.9" cy="225.5" r="4.4" data-r0="4.4"/></a><a class="wm-link" href="https://www.youtube.com/playlist?list=PLYAgueprUEMU" target="_blank" rel="noopener" data-tip="フィリピン・オスロブ" data-country="ph"><circle class="wm-hit" cx="839.9" cy="225.6" r="13" data-r0="13"/><circle class="wm-dot" cx="839.9" cy="225.6" r="4.4" data-r0="4.4"/></a><g class="wm-pin" data-tip="タイ・バンコク" data-country="th" tabindex="0"><circle class="wm-hit" cx="775.2" cy="214.8" r="13" data-r0="13"/><circle class="wm-dot" cx="775.2" cy="214.8" r="4.4" data-r0="4.4"/></g><g class="wm-pin" data-tip="タイ・アユタヤ" data-country="th" tabindex="0"><circle class="wm-hit" cx="784.4" cy="205.1" r="13" data-r0="13"/><circle class="wm-dot" cx="784.4" cy="205.1" r="4.4" data-r0="4.4"/></g><a class="wm-link" href="https://www.youtube.com/playlist?list=PLUAEe9C1lY80" target="_blank" rel="noopener" data-tip="インドネシア・ジョグジャカルタ" data-country="id"><circle class="wm-hit" cx="806.6" cy="271.6" r="13" data-r0="13"/><circle class="wm-dot" cx="806.6" cy="271.6" r="4.4" data-r0="4.4"/></a><a class="wm-link" href="https://www.youtube.com/playlist?list=PL0a3grFpJiXr0CX55h4plc935xIys597d" target="_blank" rel="noopener" data-tip="インドネシア・バリ" data-country="id"><circle class="wm-hit" cx="820.0" cy="274.1" r="13" data-r0="13"/><circle class="wm-dot" cx="820.0" cy="274.1" r="4.4" data-r0="4.4"/></a><a class="wm-link" href="https://www.youtube.com/playlist?list=PL0a3grFpJiXpAOT43Jrwq1SqHE-riT_r1" target="_blank" rel="noopener" data-tip="カンボジア・プノンペン" data-country="kh"><circle class="wm-hit" cx="790.5" cy="221.9" r="13" data-r0="13"/><circle class="wm-dot" cx="790.5" cy="221.9" r="4.4" data-r0="4.4"/></a><a class="wm-link" href="https://www.youtube.com/playlist?list=PL0a3grFpJiXpAOT43Jrwq1SqHE-riT_r1" target="_blank" rel="noopener" data-tip="カンボジア・シェムリアップ" data-country="kh"><circle class="wm-hit" cx="788.5" cy="212.9" r="13" data-r0="13"/><circle class="wm-dot" cx="788.5" cy="212.9" r="4.4" data-r0="4.4"/></a><g class="wm-pin" data-tip="インド・ニューデリー" data-country="in" tabindex="0"><circle class="wm-hit" cx="712.5" cy="168.5" r="13" data-r0="13"/><circle class="wm-dot" cx="712.5" cy="168.5" r="4.4" data-r0="4.4"/></g><g class="wm-pin" data-tip="インド・アグラ" data-country="in" tabindex="0"><circle class="wm-hit" cx="718.7" cy="176.5" r="13" data-r0="13"/><circle class="wm-dot" cx="718.7" cy="176.5" r="4.4" data-r0="4.4"/></g><g class="wm-pin" data-tip="インド・ジャイプル" data-country="in" tabindex="0"><circle class="wm-hit" cx="710.5" cy="175.3" r="13" data-r0="13"/><circle class="wm-dot" cx="710.5" cy="175.3" r="4.4" data-r0="4.4"/></g><g class="wm-pin" data-tip="インド・バラナシ" data-country="in" tabindex="0"><circle class="wm-hit" cx="730.5" cy="179.7" r="13" data-r0="13"/><circle class="wm-dot" cx="730.5" cy="179.7" r="4.4" data-r0="4.4"/></g><g class="wm-pin" data-tip="韓国・ソウル" data-country="kr" tabindex="0"><circle class="wm-hit" cx="852.7" cy="145.6" r="13" data-r0="13"/><circle class="wm-dot" cx="852.7" cy="145.6" r="4.4" data-r0="4.4"/></g><g class="wm-pin" data-tip="中国・蘇州" data-country="cn" tabindex="0"><circle class="wm-hit" cx="834.9" cy="163.1" r="13" data-r0="13"/><circle class="wm-dot" cx="834.9" cy="163.1" r="4.4" data-r0="4.4"/></g><g class="wm-pin" data-tip="台湾・高雄" data-country="tw" tabindex="0"><circle class="wm-hit" cx="834.2" cy="187.2" r="13" data-r0="13"/><circle class="wm-dot" cx="834.2" cy="187.2" r="4.4" data-r0="4.4"/></g><g class="wm-pin" data-tip="スウェーデン・ストックホルム" data-country="se" tabindex="0"><circle class="wm-hit" cx="550.2" cy="85.2" r="13" data-r0="13"/><circle class="wm-dot" cx="550.2" cy="85.2" r="4.4" data-r0="4.4"/></g><g class="wm-pin" data-tip="シンガポール・シンガポール" data-country="sg" tabindex="0"><circle class="wm-hit" cx="788.4" cy="246.3" r="13" data-r0="13"/><circle class="wm-dot" cx="788.4" cy="246.3" r="4.4" data-r0="4.4"/></g><g class="wm-pin" data-tip="アメリカ・ホノルル" data-country="us" tabindex="0"><circle class="wm-hit" cx="61.5" cy="190.8" r="13" data-r0="13"/><circle class="wm-dot" cx="61.5" cy="190.8" r="4.4" data-r0="4.4"/></g><g class="wm-pin" data-tip="アメリカ・グアム" data-country="us" tabindex="0"><circle class="wm-hit" cx="902.2" cy="212.7" r="13" data-r0="13"/><circle class="wm-dot" cx="902.2" cy="212.7" r="4.4" data-r0="4.4"/></g><a class="wm-link" href="https://www.youtube.com/playlist?list=PLABNkLv99jM4" target="_blank" rel="noopener" data-tip="日本・那覇" data-country="jp"><circle class="wm-hit" cx="854.7" cy="177.2" r="13" data-r0="13"/><circle class="wm-dot" cx="854.7" cy="177.2" r="4.4" data-r0="4.4"/></a>
       </svg>
       <div class="wm-tip" hidden></div>
-      <div class="wm-countries"><details class="wm-country"><summary><span class="wm-cname">ベトナム</span><span class="wm-ccount">6</span></summary><div class="wm-cities"><a href="https://www.youtube.com/playlist?list=PLOCIy67_sjv4" target="_blank" rel="noopener">ハノイ</a><a href="https://www.youtube.com/playlist?list=PLftQnUfrQDGo" target="_blank" rel="noopener">ダナン</a><a href="https://www.youtube.com/playlist?list=PLOCIy67_sjv4" target="_blank" rel="noopener">ホイアン</a><a href="https://www.youtube.com/playlist?list=PL0a3grFpJiXrptAnM517RLBpGa5vwsROP" target="_blank" rel="noopener">ホーチミン</a><a href="https://www.youtube.com/playlist?list=PLOCIy67_sjv4" target="_blank" rel="noopener">ダラット</a><a href="https://www.youtube.com/playlist?list=PLOCIy67_sjv4" target="_blank" rel="noopener">ブンタウ</a></div></details><details class="wm-country"><summary><span class="wm-cname">マレーシア</span><span class="wm-ccount">6</span></summary><div class="wm-cities"><a href="https://www.youtube.com/playlist?list=PL0a3grFpJiXqLbkYDELUmI_rrD9SOAS-p" target="_blank" rel="noopener">クアラルンプール</a><a href="https://www.youtube.com/playlist?list=PL0a3grFpJiXqLbkYDELUmI_rrD9SOAS-p" target="_blank" rel="noopener">クアラトレンガヌ</a><a href="https://www.youtube.com/playlist?list=PL0a3grFpJiXqLbkYDELUmI_rrD9SOAS-p" target="_blank" rel="noopener">イポー</a><a href="https://www.youtube.com/playlist?list=PL0a3grFpJiXqLbkYDELUmI_rrD9SOAS-p" target="_blank" rel="noopener">ペナン</a><a href="https://www.youtube.com/playlist?list=PL0a3grFpJiXqLbkYDELUmI_rrD9SOAS-p" target="_blank" rel="noopener">ランカウイ</a><a href="https://www.youtube.com/playlist?list=PL0a3grFpJiXqLbkYDELUmI_rrD9SOAS-p" target="_blank" rel="noopener">コタキナバル</a></div></details><details class="wm-country"><summary><span class="wm-cname">フィリピン</span><span class="wm-ccount">3</span></summary><div class="wm-cities"><a href="https://www.youtube.com/playlist?list=PLYAgueprUEMU" target="_blank" rel="noopener">セブシティ</a><a href="https://www.youtube.com/playlist?list=PLYAgueprUEMU" target="_blank" rel="noopener">ミングラニーラ</a><a href="https://www.youtube.com/playlist?list=PLYAgueprUEMU" target="_blank" rel="noopener">オスロブ</a></div></details><details class="wm-country"><summary><span class="wm-cname">タイ</span><span class="wm-ccount">2</span></summary><div class="wm-cities"><span>バンコク</span><span>アユタヤ</span></div></details><details class="wm-country"><summary><span class="wm-cname">インドネシア</span><span class="wm-ccount">2</span></summary><div class="wm-cities"><a href="https://www.youtube.com/playlist?list=PLUAEe9C1lY80" target="_blank" rel="noopener">ジョグジャカルタ</a><a href="https://www.youtube.com/playlist?list=PL0a3grFpJiXr0CX55h4plc935xIys597d" target="_blank" rel="noopener">バリ</a></div></details><details class="wm-country"><summary><span class="wm-cname">カンボジア</span><span class="wm-ccount">2</span></summary><div class="wm-cities"><a href="https://www.youtube.com/playlist?list=PL0a3grFpJiXpAOT43Jrwq1SqHE-riT_r1" target="_blank" rel="noopener">プノンペン</a><a href="https://www.youtube.com/playlist?list=PL0a3grFpJiXpAOT43Jrwq1SqHE-riT_r1" target="_blank" rel="noopener">シェムリアップ</a></div></details><details class="wm-country"><summary><span class="wm-cname">インド</span><span class="wm-ccount">4</span></summary><div class="wm-cities"><span>ニューデリー</span><span>アグラ</span><span>ジャイプル</span><span>バラナシ</span></div></details><details class="wm-country"><summary><span class="wm-cname">韓国</span><span class="wm-ccount">1</span></summary><div class="wm-cities"><span>ソウル</span></div></details><details class="wm-country"><summary><span class="wm-cname">中国</span><span class="wm-ccount">1</span></summary><div class="wm-cities"><span>蘇州</span></div></details><details class="wm-country"><summary><span class="wm-cname">台湾</span><span class="wm-ccount">1</span></summary><div class="wm-cities"><span>高雄</span></div></details><details class="wm-country"><summary><span class="wm-cname">スウェーデン</span><span class="wm-ccount">1</span></summary><div class="wm-cities"><span>ストックホルム</span></div></details><details class="wm-country"><summary><span class="wm-cname">シンガポール</span><span class="wm-ccount">1</span></summary><div class="wm-cities"><span>シンガポール</span></div></details><details class="wm-country"><summary><span class="wm-cname">アメリカ</span><span class="wm-ccount">2</span></summary><div class="wm-cities"><span>ホノルル</span><span>グアム</span></div></details><details class="wm-country"><summary><span class="wm-cname">日本</span><span class="wm-ccount">1</span></summary><div class="wm-cities"><a href="https://www.youtube.com/playlist?list=PLABNkLv99jM4" target="_blank" rel="noopener">那覇</a></div></details></div>
+      <div class="wm-countries"><details class="wm-country"><summary><span class="wm-cname">ベトナム</span><span class="wm-ccount">6</span></summary><div class="wm-cities"><a href="https://www.youtube.com/playlist?list=PLOCIy67_sjv4" target="_blank" rel="noopener">ハノイ</a><a href="https://www.youtube.com/playlist?list=PLftQnUfrQDGo" target="_blank" rel="noopener">ダナン</a><a href="https://www.youtube.com/playlist?list=PLOCIy67_sjv4" target="_blank" rel="noopener">ホイアン</a><a href="https://www.youtube.com/playlist?list=PL0a3grFpJiXrptAnM517RLBpGa5vwsROP" target="_blank" rel="noopener">ホーチミン</a><a href="https://www.youtube.com/playlist?list=PLOCIy67_sjv4" target="_blank" rel="noopener">ダラット</a><a href="https://www.youtube.com/playlist?list=PLOCIy67_sjv4" target="_blank" rel="noopener">ブンタウ</a><button type="button" class="wm-detail-btn" data-country="vn">メモとベストシーズンを見る</button></div></details><details class="wm-country"><summary><span class="wm-cname">マレーシア</span><span class="wm-ccount">6</span></summary><div class="wm-cities"><a href="https://www.youtube.com/playlist?list=PL0a3grFpJiXqLbkYDELUmI_rrD9SOAS-p" target="_blank" rel="noopener">クアラルンプール</a><a href="https://www.youtube.com/playlist?list=PL0a3grFpJiXqLbkYDELUmI_rrD9SOAS-p" target="_blank" rel="noopener">クアラトレンガヌ</a><a href="https://www.youtube.com/playlist?list=PL0a3grFpJiXqLbkYDELUmI_rrD9SOAS-p" target="_blank" rel="noopener">イポー</a><a href="https://www.youtube.com/playlist?list=PL0a3grFpJiXqLbkYDELUmI_rrD9SOAS-p" target="_blank" rel="noopener">ペナン</a><a href="https://www.youtube.com/playlist?list=PL0a3grFpJiXqLbkYDELUmI_rrD9SOAS-p" target="_blank" rel="noopener">ランカウイ</a><a href="https://www.youtube.com/playlist?list=PL0a3grFpJiXqLbkYDELUmI_rrD9SOAS-p" target="_blank" rel="noopener">コタキナバル</a><button type="button" class="wm-detail-btn" data-country="my">メモとベストシーズンを見る</button></div></details><details class="wm-country"><summary><span class="wm-cname">フィリピン</span><span class="wm-ccount">3</span></summary><div class="wm-cities"><a href="https://www.youtube.com/playlist?list=PLYAgueprUEMU" target="_blank" rel="noopener">セブシティ</a><a href="https://www.youtube.com/playlist?list=PLYAgueprUEMU" target="_blank" rel="noopener">ミングラニーラ</a><a href="https://www.youtube.com/playlist?list=PLYAgueprUEMU" target="_blank" rel="noopener">オスロブ</a><button type="button" class="wm-detail-btn" data-country="ph">メモとベストシーズンを見る</button></div></details><details class="wm-country"><summary><span class="wm-cname">タイ</span><span class="wm-ccount">2</span></summary><div class="wm-cities"><span>バンコク</span><span>アユタヤ</span><button type="button" class="wm-detail-btn" data-country="th">メモとベストシーズンを見る</button></div></details><details class="wm-country"><summary><span class="wm-cname">インドネシア</span><span class="wm-ccount">2</span></summary><div class="wm-cities"><a href="https://www.youtube.com/playlist?list=PLUAEe9C1lY80" target="_blank" rel="noopener">ジョグジャカルタ</a><a href="https://www.youtube.com/playlist?list=PL0a3grFpJiXr0CX55h4plc935xIys597d" target="_blank" rel="noopener">バリ</a><button type="button" class="wm-detail-btn" data-country="id">メモとベストシーズンを見る</button></div></details><details class="wm-country"><summary><span class="wm-cname">カンボジア</span><span class="wm-ccount">2</span></summary><div class="wm-cities"><a href="https://www.youtube.com/playlist?list=PL0a3grFpJiXpAOT43Jrwq1SqHE-riT_r1" target="_blank" rel="noopener">プノンペン</a><a href="https://www.youtube.com/playlist?list=PL0a3grFpJiXpAOT43Jrwq1SqHE-riT_r1" target="_blank" rel="noopener">シェムリアップ</a><button type="button" class="wm-detail-btn" data-country="kh">メモとベストシーズンを見る</button></div></details><details class="wm-country"><summary><span class="wm-cname">インド</span><span class="wm-ccount">4</span></summary><div class="wm-cities"><span>ニューデリー</span><span>アグラ</span><span>ジャイプル</span><span>バラナシ</span><button type="button" class="wm-detail-btn" data-country="in">メモとベストシーズンを見る</button></div></details><details class="wm-country"><summary><span class="wm-cname">韓国</span><span class="wm-ccount">1</span></summary><div class="wm-cities"><span>ソウル</span><button type="button" class="wm-detail-btn" data-country="kr">メモとベストシーズンを見る</button></div></details><details class="wm-country"><summary><span class="wm-cname">中国</span><span class="wm-ccount">1</span></summary><div class="wm-cities"><span>蘇州</span><button type="button" class="wm-detail-btn" data-country="cn">メモとベストシーズンを見る</button></div></details><details class="wm-country"><summary><span class="wm-cname">台湾</span><span class="wm-ccount">1</span></summary><div class="wm-cities"><span>高雄</span><button type="button" class="wm-detail-btn" data-country="tw">メモとベストシーズンを見る</button></div></details><details class="wm-country"><summary><span class="wm-cname">スウェーデン</span><span class="wm-ccount">1</span></summary><div class="wm-cities"><span>ストックホルム</span><button type="button" class="wm-detail-btn" data-country="se">メモとベストシーズンを見る</button></div></details><details class="wm-country"><summary><span class="wm-cname">シンガポール</span><span class="wm-ccount">1</span></summary><div class="wm-cities"><span>シンガポール</span><button type="button" class="wm-detail-btn" data-country="sg">メモとベストシーズンを見る</button></div></details><details class="wm-country"><summary><span class="wm-cname">アメリカ</span><span class="wm-ccount">2</span></summary><div class="wm-cities"><span>ホノルル</span><span>グアム</span><button type="button" class="wm-detail-btn" data-country="us">メモとベストシーズンを見る</button></div></details><details class="wm-country"><summary><span class="wm-cname">日本</span><span class="wm-ccount">1</span></summary><div class="wm-cities"><a href="https://www.youtube.com/playlist?list=PLABNkLv99jM4" target="_blank" rel="noopener">那覇</a><button type="button" class="wm-detail-btn" data-country="jp">メモとベストシーズンを見る</button></div></details></div>
 
     </div>
     <div class="link-grid">
@@ -1257,6 +1278,16 @@ details.law-fold[open]>summary::after,details.ach-fold[open]>summary::after{cont
     <div class="wm-tip wmz-tip" hidden></div>
   </div>
 </div>
+<div class="wmd" id="wm-detail" hidden role="dialog" aria-modal="true" aria-labelledby="wmd-title">
+  <div class="wmd-backdrop"></div>
+  <div class="wmd-panel">
+    <div class="wmd-bar">
+      <button type="button" class="wmz-btn" data-wmd="close" aria-label="閉じる">&times;</button>
+    </div>
+    <div class="wmd-body"></div>
+  </div>
+</div>
+
 
 <script>
 /* ---------- language menu ---------- */
@@ -1552,6 +1583,8 @@ function wmFitDots(svg, scale){
   function handleTap(x, y){
     var el = nearest(x, y, 36);
     if(!el){ hideTip(); return; }
+    var ck = el.getAttribute('data-country');
+    if(ck && window.wmOpenCountry){ hideTip(); window.wmOpenCountry(ck); return; }
     if(el.tagName.toLowerCase() === 'a'){
       if(current !== el){ showTip(el); }
       else { hideTip(); window.open(el.getAttribute('href'), '_blank'); }
@@ -1716,6 +1749,205 @@ const HERO_BG_VIDEOS = ['/videos/hero-02-en.mp4'];
     entries.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target);} });
   },{threshold:.12,rootMargin:'0px 0px -6% 0px'});
   els.forEach(function(el){io.observe(el)});
+})();
+</script>
+
+<script>
+/* ---------- world map country detail data (2026-12-01) ----------
+   出典: 本人の訪問国リストと各国メモ（社内正本）。メモは公開用に要約・一般化している。 */
+var WM_DATA = {
+vn:{name:"ベトナム",
+  cities:[["ハノイ","https://www.youtube.com/playlist?list=PLOCIy67_sjv4"],["ダナン","https://www.youtube.com/playlist?list=PLftQnUfrQDGo"],["ホイアン","https://www.youtube.com/playlist?list=PLOCIy67_sjv4"],["ホーチミン","https://www.youtube.com/playlist?list=PL0a3grFpJiXrptAnM517RLBpGa5vwsROP"],["ダラット","https://www.youtube.com/playlist?list=PLOCIy67_sjv4"],["ブンタウ","https://www.youtube.com/playlist?list=PLOCIy67_sjv4"]],
+  season:"本人の月別メモでは、ホーチミンは1〜2月と12月、ダナンは2〜8月、ハノイは10〜12月が候補に挙がっています（あくまで参考程度のメモです）。",
+  notes:["空港と市内は路線バスで移動できる。帰りの便の日は、余裕を持って早めに空港へ向かうのが安心",
+         "入国手続きはオンラインで事前に済ませておける",
+         "食事は大衆食堂の定食（cơm bình dân）が定番。ローカルの味を気軽に楽しめる"],
+  videos:[["ハノイ・ホイアン・ダラット・ブンタウの動画","https://www.youtube.com/playlist?list=PLOCIy67_sjv4"],["ダナンの動画","https://www.youtube.com/playlist?list=PLftQnUfrQDGo"],["ホーチミンの動画","https://www.youtube.com/playlist?list=PL0a3grFpJiXrptAnM517RLBpGa5vwsROP"]]},
+my:{name:"マレーシア",
+  cities:[["クアラルンプール","https://www.youtube.com/playlist?list=PL0a3grFpJiXqLbkYDELUmI_rrD9SOAS-p"],["クアラトレンガヌ","https://www.youtube.com/playlist?list=PL0a3grFpJiXqLbkYDELUmI_rrD9SOAS-p"],["イポー","https://www.youtube.com/playlist?list=PL0a3grFpJiXqLbkYDELUmI_rrD9SOAS-p"],["ペナン","https://www.youtube.com/playlist?list=PL0a3grFpJiXqLbkYDELUmI_rrD9SOAS-p"],["ランカウイ","https://www.youtube.com/playlist?list=PL0a3grFpJiXqLbkYDELUmI_rrD9SOAS-p"],["コタキナバル","https://www.youtube.com/playlist?list=PL0a3grFpJiXqLbkYDELUmI_rrD9SOAS-p"]],
+  season:null,
+  notes:["コンセントの形状が違うので、変換アダプターが必要",
+         "空港はあまり印象が良くなかった（本人の感想）",
+         "コタキナバルは2025年5月、最初の旅行動画を撮った場所"],
+  videos:[["マレーシアの動画","https://www.youtube.com/playlist?list=PL0a3grFpJiXqLbkYDELUmI_rrD9SOAS-p"]]},
+ph:{name:"フィリピン",
+  cities:[["セブシティ","https://www.youtube.com/playlist?list=PLYAgueprUEMU"],["ミングラニーラ","https://www.youtube.com/playlist?list=PLYAgueprUEMU"],["オスロブ","https://www.youtube.com/playlist?list=PLYAgueprUEMU"]],
+  season:"本人の月別メモでは、セブは3月と12月、ドゥマゲテは1〜4月が候補に挙がっています（あくまで参考程度のメモです）。",
+  notes:["入国には事前にeTravelへの登録が必要",
+         "緊急連絡先: 警察166 / 救急車161",
+         "Sisig（豚の鉄板焼き）が名物"],
+  videos:[["フィリピンの動画","https://www.youtube.com/playlist?list=PLYAgueprUEMU"]]},
+th:{name:"タイ",
+  cities:[["バンコク",null],["アユタヤ",null]],
+  season:"本人の月別メモでは、バンコクは1月、プーケットは3〜4月、チェンマイは10月、タイ全体では2月・11月・12月が候補に挙がっています（あくまで参考程度のメモです）。",
+  notes:["ATMの引き出し手数料が高めなので、現金は回数を減らしてまとめて下ろすのがコツ"],
+  videos:[]},
+id:{name:"インドネシア",
+  cities:[["ジョグジャカルタ","https://www.youtube.com/playlist?list=PLUAEe9C1lY80"],["バリ","https://www.youtube.com/playlist?list=PL0a3grFpJiXr0CX55h4plc935xIys597d"]],
+  season:"本人の月別メモでは、サヌール（バリ）は5〜10月が候補に挙がっています（あくまで参考程度のメモです）。",
+  notes:["入国手続きは事前にオンラインで申告しておく",
+         "到着ビザで30日ほど滞在できる",
+         "食事はローカル食堂が楽しい。rawon sapi（牛肉の煮込みスープ）、babi guling（豚の丸焼き）、Nasi pecel（野菜のピーナッツソースがけご飯）が名物",
+         "ジャカルタは乗り継ぎのみで未訪問"],
+  videos:[["ジョグジャカルタの動画","https://www.youtube.com/playlist?list=PLUAEe9C1lY80"],["バリの動画","https://www.youtube.com/playlist?list=PL0a3grFpJiXr0CX55h4plc935xIys597d"]]},
+kh:{name:"カンボジア",
+  cities:[["プノンペン","https://www.youtube.com/playlist?list=PL0a3grFpJiXpAOT43Jrwq1SqHE-riT_r1"],["シェムリアップ","https://www.youtube.com/playlist?list=PL0a3grFpJiXpAOT43Jrwq1SqHE-riT_r1"]],
+  season:"本人の月別メモでは、シェムリアップは1〜2月と11〜12月が候補に挙がっています（あくまで参考程度のメモです）。",
+  notes:["ビザはオンラインのe-VISAで事前に取れる",
+         "入国カードもオンラインで事前登録できる",
+         "ATMでは米ドルを引き出せる",
+         "シェムリアップの空港と市内はバスで移動できる。早朝便の日は小銭を用意しておくと安心",
+         "国内線でも液体物の持ち込みはNG",
+         "食事はロックラックが名物で、チキンがおすすめ。コーヒーはベトナム式の濃いめ"],
+  videos:[["カンボジアの動画","https://www.youtube.com/playlist?list=PL0a3grFpJiXpAOT43Jrwq1SqHE-riT_r1"]]},
+in:{name:"インド",
+  cities:[["ニューデリー",null],["アグラ",null],["ジャイプル",null],["バラナシ",null]],
+  season:null, notes:null, videos:[]},
+kr:{name:"韓国",
+  cities:[["ソウル",null]],
+  season:null, notes:null, videos:[]},
+cn:{name:"中国",
+  cities:[["蘇州",null]],
+  season:null, notes:null, videos:[]},
+tw:{name:"台湾",
+  cities:[["高雄",null]],
+  season:"本人の月別メモでは、高雄・台南は1〜2月と11〜12月が候補に挙がっています（あくまで参考程度のメモです）。",
+  notes:["子どもの頃、台湾の日本人学校に通っていた"], videos:[]},
+se:{name:"スウェーデン",
+  cities:[["ストックホルム",null]],
+  season:null,
+  notes:["ストックホルムは展示で滞在",
+         "北欧メモ: 180日間で90日以内の滞在はビザ不要。北欧4カ国間なら国境手続き不要"], videos:[]},
+sg:{name:"シンガポール",
+  cities:[["シンガポール",null]],
+  season:null, notes:null, videos:[]},
+us:{name:"アメリカ",
+  cities:[["ホノルル",null],["グアム",null]],
+  season:null,
+  notes:["ハワイ（オアフ島ホノルル）とグアム。訪問した地域として数え、国数には入れていない"], videos:[]},
+jp:{name:"日本",
+  cities:[["那覇","https://www.youtube.com/playlist?list=PLABNkLv99jM4"]],
+  season:"本人の月別メモでは、日本は5〜10月が候補に挙がっています（あくまで参考程度のメモです）。",
+  notes:null,
+  videos:[["沖縄の動画","https://www.youtube.com/playlist?list=PLABNkLv99jM4"]]}
+};
+
+/* ---------- world map country detail panel (2026-12-01) ---------- */
+(function(){
+  var modal = document.getElementById('wm-detail');
+  if(!modal) return;
+  var body = modal.querySelector('.wmd-body');
+  var panel = modal.querySelector('.wmd-panel');
+  function esc(s){ return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;'); }
+  function secList(title, items){
+    if(!items || !items.length) return '<div class="wmd-sec"><h5>' + title + '</h5><p class="wmd-none">まだ記録がありません</p></div>';
+    var lis = items.map(function(t){ return '<li>' + esc(t) + '</li>'; }).join('');
+    return '<div class="wmd-sec"><h5>' + title + '</h5><ul>' + lis + '</ul></div>';
+  }
+  function secText(title, text){
+    if(!text) return '<div class="wmd-sec"><h5>' + title + '</h5><p class="wmd-none">まだ記録がありません</p></div>';
+    return '<div class="wmd-sec"><h5>' + title + '</h5><p>' + esc(text) + '</p></div>';
+  }
+  function render(key){
+    var d = WM_DATA[key];
+    if(!d) return;
+    var cities = d.cities.map(function(c){
+      return c[1] ? '<a href="' + c[1] + '" target="_blank" rel="noopener">' + esc(c[0]) + '</a>' : esc(c[0]);
+    }).join('、');
+    var vids = '';
+    if(d.videos && d.videos.length){
+      vids = '<div class="wmd-sec"><h5>動画</h5><p class="wmd-videos">' + d.videos.map(function(v){
+        return '<a href="' + v[1] + '" target="_blank" rel="noopener">' + esc(v[0]) + ' →</a>';
+      }).join('') + '</p></div>';
+    }
+    body.innerHTML =
+      '<h4 class="wmd-name" id="wmd-title">' + esc(d.name) + '</h4>' +
+      '<p class="wmd-sub">訪れた都市 ' + d.cities.length + '</p>' +
+      '<div class="wmd-sec"><h5>訪れた都市</h5><p>' + cities + '</p></div>' +
+      secText('ベストシーズン', d.season) +
+      secList('もりーのメモ', d.notes) +
+      vids;
+    panel.scrollTop = 0;
+  }
+  function open(key){
+    if(!WM_DATA[key]) return;
+    render(key);
+    modal.hidden = false;
+    document.body.classList.add('wmd-open');
+    var btn = modal.querySelector('[data-wmd="close"]');
+    if(btn) btn.focus();
+  }
+  function close(){
+    modal.hidden = true;
+    document.body.classList.remove('wmd-open');
+  }
+  window.wmOpenCountry = open;
+  modal.querySelector('[data-wmd="close"]').addEventListener('click', close);
+  modal.querySelector('.wmd-backdrop').addEventListener('click', close);
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && !modal.hidden) close();
+  });
+
+  /* 地図ドットのクリック/タップでパネルを開く（ドラッグでのパンと区別する） */
+  document.querySelectorAll('.world-map').forEach(function(map){
+    var svg = null;
+    var svgs = map.querySelectorAll('svg');
+    for(var i = 0; i < svgs.length; i++){
+      if(svgs[i].querySelector('[data-country]')){ svg = svgs[i]; break; }
+    }
+    if(!svg) return;
+    var downX = null, downY = null;
+    map.addEventListener('pointerdown', function(e){ downX = e.clientX; downY = e.clientY; }, {passive: true});
+    svg.addEventListener('click', function(e){
+      if(downX !== null && Math.abs(e.clientX - downX) + Math.abs(e.clientY - downY) > 8) return;
+      var pins = svg.querySelectorAll('[data-country]');
+      var best = null, bestD = 34;
+      pins.forEach(function(el){
+        var dot = el.querySelector('.wm-dot') || el;
+        var r = dot.getBoundingClientRect();
+        var dx = r.left + r.width / 2 - e.clientX, dy = r.top + r.height / 2 - e.clientY;
+        var dist = Math.sqrt(dx * dx + dy * dy);
+        if(dist < bestD){ bestD = dist; best = el; }
+      });
+      if(best){
+        e.preventDefault();
+        e.stopPropagation();
+        open(best.getAttribute('data-country'));
+      }
+    }, true);
+    svg.querySelectorAll('[data-country]').forEach(function(el){
+      el.addEventListener('keydown', function(e){
+        if(e.key === 'Enter' || e.key === ' '){
+          e.preventDefault();
+          open(el.getAttribute('data-country'));
+        }
+      });
+    });
+  });
+
+  /* 拡大モーダル内のドット（マウス）でもパネルを開く */
+  var zoom = document.getElementById('wm-zoom');
+  if(zoom){
+    zoom.querySelector('.wmz-stage').addEventListener('click', function(e){
+      var zsvg = zoom.querySelector('.wmz-stage svg');
+      if(!zsvg) return;
+      var pins = zsvg.querySelectorAll('[data-country]');
+      var best = null, bestD = 34;
+      pins.forEach(function(el){
+        var dot = el.querySelector('.wm-dot') || el;
+        var r = dot.getBoundingClientRect();
+        var dx = r.left + r.width / 2 - e.clientX, dy = r.top + r.height / 2 - e.clientY;
+        var dist = Math.sqrt(dx * dx + dy * dy);
+        if(dist < bestD){ bestD = dist; best = el; }
+      });
+      if(best) open(best.getAttribute('data-country'));
+    });
+  }
+
+  /* 国リストのボタン */
+  document.querySelectorAll('.wm-detail-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){ open(btn.getAttribute('data-country')); });
+  });
 })();
 </script>
 
