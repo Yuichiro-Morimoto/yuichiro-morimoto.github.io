@@ -43,7 +43,9 @@
  "alternateName": [
   "もりー",
   "ホビサヤ もりー",
-  "Molly"
+  "Molly",
+  "守本悠一郎",
+  "Yuichiro Morimoto"
  ],
  "jobTitle": "哲学屋／著者",
  "description": "Laman web rasmi Molly. Molly menjalankan dua kegiatan: RANTAU, yang berkongsi dunia sebagaimana adanya, dan HOBISAYA, yang mempersoalkan nilai-nilai sedia ada. Tema perbincangan, buku, serta permohonan jemputan penampilan dan syarahan ada di sini.",
@@ -56,7 +58,6 @@
   "https://medium.com/@molly.hobisaya",
   "https://note.com/yuichiro_morimo",
   "https://open.spotify.com/show/2Oml261e22eWThP2hbKcse",
-  "https://x.com/yuichiro_morimo",
   "https://www.tiktok.com/@molly_japanese",
   "https://hobisaya.beehiiv.com/"
  ]
@@ -519,6 +520,27 @@ details.law-fold[open]>summary::after,details.ach-fold[open]>summary::after{cont
 .support-progress{margin-top:18px;padding-top:14px;border-top:1px dashed var(--line-soft)}
 .support-progress p{font-size:13.5px;line-height:1.9}
 .speaking-note{margin-top:14px;font-size:14px;color:var(--muted);line-height:1.9;text-align:center}
+.btn-letter{background:#fff;color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--ink)}
+.btn-letter:hover{background:rgba(1,161,221,.07);text-decoration:none}
+.hero .btn-letter{padding:20px 34px;align-self:center}
+@media(max-width:640px){.hero .btn-letter{white-space:nowrap;padding:10px 18px}}
+.btn-door{background:#fff;color:var(--text);box-shadow:inset 0 0 0 1.5px var(--line-dark);display:inline-flex;flex-direction:column;align-items:center;gap:2px;line-height:1.35}
+.btn-door:hover{box-shadow:inset 0 0 0 1.5px var(--ink);color:var(--ink);text-decoration:none}
+.btn-door .door-main{font-size:17px;font-weight:700;letter-spacing:.16em}
+.btn-door .door-sub{font-size:9.5px;font-weight:600;letter-spacing:.3em;color:var(--muted)}
+[lang="ar"] .btn-door .door-main{letter-spacing:.02em}
+.hero .btn-door{padding:12px 32px;align-self:center}
+@media(max-width:640px){.hero .btn-door{padding:9px 20px}.hero .btn-door .door-main{font-size:15px}}
+.letter-block{max-width:640px;margin:30px auto 0;padding:30px 28px;border:1px solid var(--line-dark);background:#fbfcfd;text-align:center}
+.letter-block h3{font-size:17px;font-weight:700;letter-spacing:.05em;margin-bottom:12px}
+.letter-block p{color:var(--muted);font-size:14.5px;line-height:1.9}
+.letter-block .btn{margin-top:20px}
+.letter-block .sample-line{margin-top:14px;font-size:13.5px}
+.block-title{font-size:19px;font-weight:700;letter-spacing:.05em;text-align:center;margin-bottom:18px}
+.format-note{max-width:560px;margin:14px auto 0;font-size:13.5px;color:var(--muted);line-height:1.9;text-align:center}
+.consult-photo{display:block;width:100%;max-width:520px;margin:0 auto 26px}
+.nda-quote{max-width:560px;margin:0 auto 22px;padding:18px 22px;border-inline-start:3px solid var(--ink);background:#fbfcfd;color:#3c4046;font-size:14.5px;line-height:2.0;text-align:start}
+.advisory-note{max-width:640px;margin:56px auto 0;padding-top:44px;border-top:1px solid var(--line-soft);font-size:14px;color:var(--muted);line-height:1.9;text-align:center}
 </style>
 <script>document.documentElement.classList.add('jsa')</script>
 <meta name="author" content="もりー (Molly)">
@@ -709,7 +731,6 @@ details.law-fold[open]>summary::after,details.ach-fold[open]>summary::after{cont
     <nav class="f-sns" dir="ltr" aria-label="SNS">
       <a href="https://www.youtube.com/@molly_travel1994" target="_blank" rel="noopener" aria-label="YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg></a>
       <a href="https://www.tiktok.com/@molly_japanese" target="_blank" rel="noopener" aria-label="TikTok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg></a>
-      <a href="https://x.com/yuichiro_morimo" target="_blank" rel="noopener" aria-label="X"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.234 10.162 22.977 0h-2.072l-7.591 8.824L7.251 0H.258l9.168 13.343L.258 24H2.33l8.016-9.318L16.749 24h6.993zm-2.837 3.299-.929-1.329L3.076 1.56h3.182l5.965 8.532.929 1.329 7.754 11.09h-3.182z"/></svg></a>
       <a href="https://note.com/yuichiro_morimo" target="_blank" rel="noopener" aria-label="note"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M0 .279c4.623 0 10.953-.235 15.498-.117 6.099.156 8.39 2.813 8.468 9.374.077 3.71 0 14.335 0 14.335h-6.598c0-9.296.04-10.83 0-13.759-.078-2.578-.814-3.807-2.795-4.041-2.097-.235-7.975-.04-7.975-.04v17.84H0Z"/></svg></a>
       <a href="https://stand.fm/channels/687f93ed2d8270496ec18d41" target="_blank" rel="noopener" aria-label="stand.fm"><svg class="mic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><line x1="12" y1="19" x2="12" y2="23"/><line x1="8" y1="23" x2="16" y2="23"/></svg></a>
     </nav>
@@ -724,10 +745,10 @@ details.law-fold[open]>summary::after,details.ach-fold[open]>summary::after{cont
     <h1>もりー <span class="by">/ Molly</span></h1>
     <p class="hero-intro">Saya mengendalikan HOBISAYA, podcast untuk turun daripada tolok ukur orang lain, dan RANTAU, perjalanan yang menunjukkan dunia sebagaimana adanya.</p>
     <div class="cta-row">
-      <a class="btn btn-primary" href="#contact">Permohonan Jemputan &amp; Syarahan</a>
-      <a class="btn btn-ghost" href="https://stand.fm/channels/687f93ed2d8270496ec18d41" target="_blank" rel="noopener">Dengar</a>
-      <a class="btn btn-ghost" href="#yobimizu">Tonton</a>
-      <a class="btn btn-ghost" href="#books">Baca</a>
+      <a class="btn btn-primary" href="#books">Lihat Buku</a>
+      <a class="btn btn-letter" href="https://hobisaya.beehiiv.com/" target="_blank" rel="noopener">Langgan Letter</a>
+      <a class="btn btn-door" href="#hobisaya"><span class="door-main">Falsafah</span><span class="door-sub">HOBISAYA</span></a>
+      <a class="btn btn-door" href="#yobimizu"><span class="door-main">Perjalanan</span><span class="door-sub">RANTAU</span></a>
     </div>
   </div>
   <div class="waves" aria-hidden="true">
@@ -795,7 +816,6 @@ details.law-fold[open]>summary::after,details.ach-fold[open]>summary::after{cont
     <h2 class="sec-title">RANTAU</h2>
     <img class="illo rantau-top-illo" src="/illo-rantau-t.png" alt="Ilustrasi RANTAU">
     <p class="sec-lead">Suatu kegiatan mengalihkan pandangan ke dunia — namun ia bukan pelancongan. Ia menyampaikan kepelbagaian nilai dunia seadanya, tanpa penilaian dan tanpa menjual emosi, bersama bunyi pagi di sesuatu tempat, bau pasarnya, dan kehidupan penduduknya — senyata dan sepolos mungkin. Ia adalah usaha untuk mewujudkan pencetus yang membawa sedikit kegoyahan pada rasa “biasa” penonton itu sendiri.</p>
-    <p style="margin:16px 0 0"><a class="b-link" href="https://www.youtube.com/watch?v=YT4lFdNipJI" target="_blank" rel="noopener">Sokong melalui Super Thanks →</a></p>
     <div class="world-map">
       <h3>Bandar yang Dilawati</h3>
       <p class="wm-note">Klik titik biru untuk membuka senarai main tempat tersebut.</p>
@@ -834,7 +854,7 @@ details.law-fold[open]>summary::after,details.ach-fold[open]>summary::after{cont
       
       <div class="support-progress"><p>Kemajuan projek sokongan aplikasi<br>Sasaran: $25 (pendaftaran pembangun Google Play)<br>Sokongan semasa: belum ada — baru bermula.<br>Penyokong (nama pena): —</p></div>
       </div>
-      <img class="illo illo-support" src="/illo-tipjar-t.png" alt="Ilustrasi sokongan">
+      <img class="illo illo-support" src="/illo-piggybank-t.png" alt="Ilustrasi sokongan">
     </div>
   </div>
 </section>
@@ -852,10 +872,14 @@ details.law-fold[open]>summary::after,details.ach-fold[open]>summary::after{cont
     </div>
     <div class="hobisaya-actions">
       <a class="btn btn-ghost" href="https://stand.fm/channels/687f93ed2d8270496ec18d41" target="_blank" rel="noopener">Dengar</a>
-      <a class="btn btn-ghost" href="https://stand.fm/channels/687f93ed2d8270496ec18d41" target="_blank" rel="noopener">Hantar mesej</a>
-      <a class="btn btn-ghost" href="https://hobisaya.beehiiv.com/" target="_blank" rel="noopener">Langgan Letter</a>
+      <a class="btn btn-ghost" href="https://stand.fm/channels/687f93ed2d8270496ec18d41/letter" target="_blank" rel="noopener">Hantar mesej</a>
     </div>
-    <p class="letter-note">Hobisaya Letter ialah surat berita e-mel percuma mingguan: satu LAW minggu ini, ringkasan sepekan, dan satu soalan daripada Molly. <a href="https://hobisaya.beehiiv.com/p/letter-2" target="_blank" rel="noopener">Baca sampel (#2)</a> ／ <a href="https://hobisaya.beehiiv.com/" target="_blank" rel="noopener">Langgan</a></p>
+    <div class="letter-block">
+      <h3>Hobisaya Letter</h3>
+      <p>Hobisaya Letter ialah surat berita e-mel percuma mingguan: satu LAW minggu ini, ringkasan sepekan, dan satu soalan daripada Molly.</p>
+      <a class="btn btn-primary" href="https://hobisaya.beehiiv.com/" target="_blank" rel="noopener">Langgan Letter</a>
+      <p class="sample-line"><a href="https://hobisaya.beehiiv.com/p/letter-2" target="_blank" rel="noopener">Baca sampel (#2)</a></p>
+    </div>
 <div class="distill-diagram" style="max-width:760px;margin:28px auto 8px;">
       <style>.distill-diagram a,.distill-diagram a:hover{text-decoration:none}.distill-diagram a:hover polygon{filter:brightness(1.08)}</style>
       <svg class="distill" viewBox="0 0 1080 740" width="100%" role="img" aria-label="Distillation diagram" style="display:block;height:auto;">
@@ -926,8 +950,6 @@ details.law-fold[open]>summary::after,details.ach-fold[open]>summary::after{cont
       <p>Sokongan ini bukan mengharapkan balasan, sebaliknya sokongan kepada aktiviti itu sendiri. Podcast dan video akan kekal percuma dan terbuka. Sebagai tanda terima kasih, ahli juga menerima pemberitahuan awal tentang buku baharu dan akses awal kepada manuskrip.Ahli ialah orang-orang yang terus memegang cara melihat Hobisaya bersama saya.</p>
       <a class="b-link" href="https://note.com/yuichiro_morimo/membership" target="_blank" rel="noopener">Sokong melalui keahlian →</a>
       <p class="b-price">Keahlian note: ¥500/bulan</p><br><a class="b-link" href="https://www.youtube.com/channel/UC-xLx-75XGMt-rVkqOAJu-g/join" target="_blank" rel="noopener">Anda juga boleh menyokong melalui keahlian YouTube →</a>
-      
-      <div class="support-progress"><p>Kemajuan projek sokongan aplikasi<br>Sasaran: $25 (pendaftaran pembangun Google Play)<br>Sokongan semasa: belum ada — baru bermula.<br>Penyokong (nama pena): —</p></div>
       </div>
       <img class="illo illo-support" src="/illo-donate-t.png" alt="Ilustrasi sokongan">
     </div>
@@ -1149,40 +1171,26 @@ details.law-fold[open]>summary::after,details.ach-fold[open]>summary::after{cont
 <section id="contact">
   <div class="wrap">
     <div class="sec-label" style="text-align:center">Contact</div>
-    <h2 class="sec-title" style="text-align:center">Permohonan Jemputan &amp; Syarahan</h2>
-    <p class="fee-note" style="text-align:center;margin:12px 0 0">Ceramah & pembentangan: bermula dari ¥50,000 setiap sesi</p>
+    <h2 class="sec-title" style="text-align:center">Permohonan</h2>
         <img class="illo illo-speaking" src="/illo-speaking.png" alt="Ilustrasi ceramah">
     <div class="contact-box">
+      <div class="request-block">
+        <h3 class="block-title">Permohonan Jemputan &amp; Syarahan</h3>
       <p>Untuk rancangan bual bicara, penampilan tetamu dalam podcast atau radio, syarahan, serta perbincangan penulisan bersama dan sumbangan artikel, sila hubungi saya melalui borang ini. (Saya hanya menerima jemputan sebagai tetamu atau penceramah. Saya tidak menganjurkan acara atau mengumpul peserta sendiri.)</p>
       <a class="btn btn-primary btn-big" href="https://docs.google.com/forms/d/e/1FAIpQLSf0Uhc8mAmSJMSolHMZtL5gKjye0BMOym5LWNIUpBn-Idz7dg/viewform" target="_blank" rel="noopener">Borang Permohonan Jemputan &amp; Syarahan</a>
       <div class="formats">
-        <span>Rancangan bual bicara / perbincangan panel</span>
-        <span>Penampilan tetamu dalam podcast, radio &amp; program striming</span>
-        <span>Syarahan &amp; acara bual bicara</span>
-        <span>Penulisan bersama, sumbangan artikel &amp; wawancara dialog</span>
-
+        <span>Perbincangan panel</span>
+        <span>Acara bual bicara</span>
+        <span>Dialog</span>
+        <span>Tetamu radio &amp; podcast</span>
+        <span>Penulisan bersama &amp; sumbangan</span>
       </div>
       <p class="fee-note">Ceramah & pembentangan: bermula dari ¥50,000 setiap sesi (bergantung pada kandungan dan tempoh — sila bertanya)</p>
+      <p class="format-note">Saya tidak menerima syarahan dalam format pembentangan solo. Untuk penampilan tetamu di radio dan podcast, yuran boleh dirunding — termasuk di bawah ¥50,000.</p>
       <p class="speaking-note">Rekod: Pemenang Grand Prix Anugerah Senden Kaigi ke-60 / Tetamu acara kickoff Anugerah Senden Kaigi ke-61</p>
       <p class="sample-video"><a class="btn btn-ghost" href="https://www.youtube.com/playlist?list=PLPQCtXNqXQgmcmhrh1J-ALXb5xVnrxiyw" target="_blank" rel="noopener">Lihat saya bercakap (video perbincangan)</a></p>
-      <div class="advisory">
-        <h3>Perundingan</h3>
-        <p>Saya akan menyertai mesyuarat syarikat anda dengan pandangan seorang pemerhati, dan menyampaikan perspektif yang membantu menyedari bias dalam perkara yang dianggap &lsquo;biasa&rsquo; &mdash; yang sukar dilihat dari dalam.</p>
-        <p>Aliran permohonan: 1) Mohon melalui borang → 2) Pertemuan (saringan) → 3) Kontrak dan mula. Oleh kerana melalui saringan, saya mungkin tidak dapat menerima selepas pertemuan.</p>
-        <p>Contoh tema perundingan:</p>
-        <ul>
-          <li>Menyemak semula perkara yang “dianggap biasa” dalam mesyuarat dan lapangan — perspektif penambahbaikan berasaskan pemerhatian</li>
-          <li>Perundingan tentang cara pandang untuk komunikasi dan kandungan</li>
-        </ul>
-        <p>Perunding: Molly (pemenang Grand Prix Anugerah Senden Kaigi ke-60; penulis siri buku Hobisaya)</p>
-        <ul>
-          <li>Saya menyertai mesyuarat sebulan sekali (dalam talian atau bersemuka, kedua-duanya boleh)</li>
-          <li>Anda boleh menyenaraikan “Advisor: Molly” di laman web dan media sosial syarikat anda. Anda juga dialu-alukan untuk mengambil gambar atau merakam sesi kita dan memperkenalkannya di saluran anda sendiri.</li>
-          <li>Apa yang anda kongsikan dengan saya akan kekal rahsia. Cadangan yang saya sendiri kemukakan mungkin muncul dalam podcast dan kandungan saya yang lain sebagai wawasan saya sendiri, dalam bentuk yang diubah supaya tidak dapat diketahui konsultasi siapa itu. Skopnya akan kita sepakati semasa menandatangani kontrak.</li>
-        </ul>
-        <p class="a-terms">Saya hanya menerima untuk sebilangan kecil syarikat.<br>50,000 yen sebulan (termasuk cukai)<br>Bergantung pada kandungannya, ada kemungkinan saya tidak dapat menerima.</p>
-        <div class="a-cta"><a class="btn btn-ghost" href="https://docs.google.com/forms/d/e/1FAIpQLSdiTZdZi7lWL-tjgq4_g2ROW85E0NZcZwcs8rpoXiPe01rsOQ/viewform" target="_blank" rel="noopener">Borang Permohonan</a></div>
       </div>
+      <p class="advisory-note">Perundingan: Saya juga menawarkan perkhidmatan nasihat bulanan untuk organisasi, dalam bahasa Jepun sahaja. Lihat <a href="/#contact">halaman bahasa Jepun</a> untuk butiran.</p>
     </div>
   </div>
 </section>
@@ -1193,7 +1201,6 @@ details.law-fold[open]>summary::after,details.ach-fold[open]>summary::after{cont
     <nav class="f-sns" dir="ltr" aria-label="SNS">
       <a href="https://www.youtube.com/@molly_travel1994" target="_blank" rel="noopener" aria-label="YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg></a>
       <a href="https://www.tiktok.com/@molly_japanese" target="_blank" rel="noopener" aria-label="TikTok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg></a>
-      <a href="https://x.com/yuichiro_morimo" target="_blank" rel="noopener" aria-label="X"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.234 10.162 22.977 0h-2.072l-7.591 8.824L7.251 0H.258l9.168 13.343L.258 24H2.33l8.016-9.318L16.749 24h6.993zm-2.837 3.299-.929-1.329L3.076 1.56h3.182l5.965 8.532.929 1.329 7.754 11.09h-3.182z"/></svg></a>
       <a href="https://note.com/yuichiro_morimo" target="_blank" rel="noopener" aria-label="note"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M0 .279c4.623 0 10.953-.235 15.498-.117 6.099.156 8.39 2.813 8.468 9.374.077 3.71 0 14.335 0 14.335h-6.598c0-9.296.04-10.83 0-13.759-.078-2.578-.814-3.807-2.795-4.041-2.097-.235-7.975-.04-7.975-.04v17.84H0Z"/></svg></a>
       <a href="https://stand.fm/channels/687f93ed2d8270496ec18d41" target="_blank" rel="noopener" aria-label="stand.fm"><svg class="mic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><line x1="12" y1="19" x2="12" y2="23"/><line x1="8" y1="23" x2="16" y2="23"/></svg></a>
     </nav>
