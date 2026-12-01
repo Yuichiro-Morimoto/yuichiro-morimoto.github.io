@@ -108,23 +108,6 @@
    "inLanguage": "ja",
    "isbn": "9798146850863",
    "url": "https://www.amazon.co.jp/dp/B0HS8XNLJP"
-  },
-  {
-   "@type": "Book",
-   "name": "アルファベットで読むハングル",
-   "author": {
-    "@id": "https://yuichiro-morimoto.github.io/#person"
-   },
-   "inLanguage": "ja"
-  },
-  {
-   "@type": "Book",
-   "name": "はじめてのタイ文字",
-   "author": {
-    "@id": "https://yuichiro-morimoto.github.io/#person"
-   },
-   "inLanguage": "ja",
-   "isbn": "9798143077591"
   }
  ]
 }
@@ -316,7 +299,6 @@ a:hover .app-icon{transform:translateY(-4px) scale(1.05);box-shadow:0 14px 28px 
 @media(min-width:641px){
   #apps .book-grid,#books .book-grid{grid-template-columns:1fr 1fr;gap:0 44px}
   #apps .book:nth-child(2),#books .book:nth-child(2){border-top:none;padding-top:26px}
-  #books .yp-channels{grid-column:1/-1}
 }
 .book{padding:40px 0 36px;border-top:1px solid var(--line-soft)}
 .book:first-child{border-top:none;padding-top:26px}
@@ -342,8 +324,8 @@ a:hover .app-icon{transform:translateY(-4px) scale(1.05);box-shadow:0 14px 28px 
 .support-box .b-link{display:inline-block;font-size:14px;font-weight:600;letter-spacing:.04em;margin-top:16px}
 .illo{display:block;height:auto}
 .illo-speaking{width:140px;margin:2px auto 22px}
-.law-illo{width:96px;margin:0 auto 16px;border-radius:16px}
-.law-illo-head{width:120px;margin:0 auto 30px;border-radius:18px}
+.law-illo{width:128px;margin:0 auto 16px;border-radius:16px}
+.law-illo-head{width:144px;margin:0 auto 30px;border-radius:18px}
 .support-box.has-illo{display:flex;gap:28px;align-items:flex-start}
 .support-box.has-illo .support-text{flex:1;min-width:0}
 .support-box.has-illo .illo-support{width:200px;flex-shrink:0;margin:2px 0 0}
@@ -508,13 +490,12 @@ html.jsa .rv.in{opacity:1;transform:none}
 .hobisaya-actions .btn{border:1px solid var(--line-dark);background:#fff;color:var(--text);box-shadow:none;padding:14px 30px}
 .hobisaya-actions .btn:hover{border-color:var(--ink);color:var(--ink);background:rgba(1,161,221,.06);box-shadow:none}
 .b-meta{font-size:12.5px;color:var(--muted);letter-spacing:.03em}
-.yp-channels{margin-top:24px;font-size:14px;color:var(--muted)}
 details.law-fold>summary,details.ach-fold>summary{cursor:pointer;color:var(--ink);font-weight:600;font-size:14.5px;letter-spacing:.05em;padding:12px 0 4px;list-style:none}
 details.law-fold>summary::-webkit-details-marker,details.ach-fold>summary::-webkit-details-marker{display:none}
 details.law-fold>summary::after,details.ach-fold>summary::after{content:" +"}
 details.law-fold[open]>summary::after,details.ach-fold[open]>summary::after{content:" -"}
 .fee-note{margin-top:28px;font-size:15px}
-.b-price{font-size:13px;font-weight:400;color:var(--ink);letter-spacing:.14em;margin-top:14px}
+.b-price{font-size:12px;font-weight:400;color:var(--ink);letter-spacing:.14em;margin-top:14px}
 .letter-note{max-width:640px;margin:18px auto 0;font-size:14px;color:var(--muted);line-height:1.9;text-align:center}
 .letter-note a{font-weight:600}
 .support-progress{margin-top:18px;padding-top:14px;border-top:1px dashed var(--line-soft)}
@@ -524,13 +505,6 @@ details.law-fold[open]>summary::after,details.ach-fold[open]>summary::after{cont
 .btn-letter:hover{background:rgba(1,161,221,.07);text-decoration:none}
 .hero .btn-letter{padding:20px 34px;align-self:center}
 @media(max-width:640px){.hero .btn-letter{white-space:nowrap;padding:10px 18px}}
-.btn-door{background:#fff;color:var(--text);box-shadow:inset 0 0 0 1.5px var(--line-dark);display:inline-flex;flex-direction:column;align-items:center;gap:2px;line-height:1.35}
-.btn-door:hover{box-shadow:inset 0 0 0 1.5px var(--ink);color:var(--ink);text-decoration:none}
-.btn-door .door-main{font-size:17px;font-weight:700;letter-spacing:.16em}
-.btn-door .door-sub{font-size:9.5px;font-weight:600;letter-spacing:.3em;color:var(--muted)}
-[lang="ar"] .btn-door .door-main{letter-spacing:.02em}
-.hero .btn-door{padding:12px 32px;align-self:center}
-@media(max-width:640px){.hero .btn-door{padding:9px 20px}.hero .btn-door .door-main{font-size:15px}}
 .letter-block{max-width:640px;margin:30px auto 0;padding:30px 28px;border:1px solid var(--line-dark);background:#fbfcfd;text-align:center}
 .letter-block h3{font-size:17px;font-weight:700;letter-spacing:.05em;margin-bottom:12px}
 .letter-block p{color:var(--muted);font-size:14.5px;line-height:1.9}
@@ -747,8 +721,6 @@ details.law-fold[open]>summary::after,details.ach-fold[open]>summary::after{cont
     <div class="cta-row">
       <a class="btn btn-primary" href="#books">查看書籍</a>
       <a class="btn btn-letter" href="https://hobisaya.beehiiv.com/" target="_blank" rel="noopener">訂閱 Letter</a>
-      <a class="btn btn-door" href="#hobisaya"><span class="door-main">哲学</span><span class="door-sub">HOBISAYA</span></a>
-      <a class="btn btn-door" href="#yobimizu"><span class="door-main">旅行</span><span class="door-sub">RANTAU</span></a>
     </div>
   </div>
   <div class="waves" aria-hidden="true">
@@ -777,7 +749,7 @@ details.law-fold[open]>summary::after,details.ach-fold[open]>summary::after{cont
         <div class="career-row"><dt>2000</dt><dd>在臺灣的日本人學校就讀</dd></div>
         <div class="career-row"><dt>2014</dt><dd>進入千葉大學工學部設計學科就讀</dd></div>
         <div class="career-row"><dt>2016</dt><dd>轉入武藏野美術大學造形學部基礎設計學科</dd></div>
-        <div class="career-row"><dt>2018</dt><dd>成為自由設計師（設計公司 eau → 設計公會 NEWPLAIN）</dd></div>
+        <div class="career-row"><dt>2018</dt><dd>成為自由設計師</dd></div>
         <div class="career-row"><dt>2019</dt><dd>參展世界三大一流傢俱展之一的斯德哥爾摩傢俱展</dd></div>
         <div class="career-row"><dt>2023</dt><dd>榮獲第 60 屆「宣伝會議賞」大獎</dd></div>
         <div class="career-row"><dt>2023</dt><dd>在 YouTube 開設語言頻道「YellowPen」</dd></div>
@@ -940,6 +912,9 @@ details.law-fold[open]>summary::after,details.ach-fold[open]>summary::after{cont
       <h3 class="law-more">對缺點取絕對值</h3>
       <img class="illo law-illo" src="/illo-law14-t.png" alt="『對缺點取絕對值』的插图">
       <p>缺點也一樣，取了絕對值之後，不過是『特徵的大小』罷了。符號是評價的一方在相對評價中隨意加上去的。沒有必要對『特徵』作絕對評價。</p>
+      <h3 class="law-more">覺得有答案，才會產生武斷</h3>
+      <img class="illo law-illo" src="/illo-law15-t.png" alt="『覺得有答案，才會產生武斷』的插图">
+      <p>對於本來沒有答案的事物，卻帶著彷彿有答案的感覺去面對，於是就產生了武斷的結論。</p>
     </details>
     </div>
   </div>
@@ -986,25 +961,6 @@ details.law-fold[open]>summary::after,details.ach-fold[open]>summary::after{cont
         <p class="b-price">電子書 ¥1,650／紙本書 ¥2,200</p>
         <a class="b-link" href="https://www.amazon.co.jp/dp/B0HS8XNLJP?tag=hpsite-22" target="_blank" rel="noopener">在 Amazon 查看 →</a>
       </div>
-      <div class="book">
-        <div class="b-tag">YellowPen</div>
-        <div class="yp-covers"><a href="https://www.amazon.co.jp/dp/B0HSKHJCMD?tag=hpsite-22" target="_blank" rel="noopener"><img class="book-cover yp-cover" src="/book-yellowpen-korean.jpg" alt="Cover of 『アルファベットで読むハングル』"></a><a href="https://www.amazon.co.jp/dp/B0HS6SF3P1?tag=hpsite-22" target="_blank" rel="noopener"><img class="book-cover yp-cover" src="/book-yellowpen-thai.jpg" alt="Cover of 『はじめてのタイ文字』"></a></div>
-        <h3>语言书系列「YellowPen」</h3>
-        <p>源自 YouTube 语言频道「YellowPen」的语言书：韩语『アルファベットで読むハングル』与泰语『はじめてのタイ文字』。</p>
-        <p class="b-meta">適合：完全看不懂文字的初學者｜電子書・紙本書</p>
-        <a class="b-link" href="https://www.amazon.co.jp/dp/B0HSKHJCMD?tag=hpsite-22" target="_blank" rel="noopener">『アルファベットで読むハングル』 — 在 Amazon 查看 →</a>
-        <a class="b-link" href="https://www.amazon.co.jp/dp/B0HS6SF3P1?tag=hpsite-22" target="_blank" rel="noopener">『はじめてのタイ文字』 — 在 Amazon 查看 →</a>
-      </div>
-      <div class="book">
-        <div class="b-tag">YellowPen</div>
-        <a href="https://www.amazon.co.jp/dp/B0GZ8YMWB9?tag=hpsite-22" target="_blank" rel="noopener"><img class="book-cover" src="/book-gogaku.jpg" alt="Cover of 『極力楽する語学習得法』"></a>
-        <h3>『極力楽する語学習得法：語学は「勉強」じゃなくて、CMソングでした』</h3>
-        <p>語言學習不是「讀書」，而是像廣告歌一樣。讓語言滲入日常生活、不背單字本也不鑽研文法書的輕鬆習得法（日文版）。</p>
-        <p class="b-meta">適合：認真學習卻不見進步的人｜電子書</p>
-        <p class="b-price">電子書 ¥1,650</p>
-        <a class="b-link" href="https://www.amazon.co.jp/dp/B0GZ8YMWB9?tag=hpsite-22" target="_blank" rel="noopener">在 Amazon 查看 →</a>
-      </div>
-      <p class="yp-channels">YellowPen 的 YouTube 頻道：<a href="https://www.youtube.com/@yellow_korean" target="_blank" rel="noopener">韓語</a>／<a href="https://www.youtube.com/@yellow_languages" target="_blank" rel="noopener">泰語</a></p>
     </div>
   </div>
 </section>
