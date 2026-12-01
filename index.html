@@ -154,6 +154,8 @@ section{padding:112px 0;border-top:1px solid var(--line)}
 .world-map{margin:38px 0 8px;width:min(1160px,96vw);margin-left:calc(50% - min(580px,48vw))}
 .world-map h3{font-size:15px;font-weight:700;letter-spacing:.12em;margin-bottom:4px}
 .world-map .wm-note{color:var(--muted);font-size:13px;margin-bottom:14px}
+.world-map .wm-nanakiro{color:var(--muted);font-size:13px;margin:-8px 0 14px}
+.world-map .wm-nanakiro a{text-decoration:underline;text-underline-offset:3px}
 .world-map svg{width:100%;height:auto;display:block;direction:ltr}
 .wm-dot{fill:var(--ink)}
 .wm-hit{fill:#ffffff;fill-opacity:0}
@@ -201,6 +203,7 @@ body.wmz-open{overflow:hidden}
 .wmd-sec li{font-size:14.5px;line-height:1.95;padding-left:16px;position:relative}
 .wmd-sec li::before{content:"";position:absolute;left:0;top:15px;width:6px;height:6px;border-radius:50%;background:var(--ink-soft)}
 .wmd-none{color:var(--faint)}
+.wmd-note-sm{color:var(--muted);font-size:12.5px;margin-top:6px;line-height:1.7}
 .wmd-videos a{display:inline-block;margin:0 14px 2px 0}
 body.wmd-open{overflow:hidden}
 @media(max-width:640px){.wmd-panel{padding:26px 20px 22px}}
@@ -839,6 +842,7 @@ details.law-fold[open]>summary::after,details.ach-fold[open]>summary::after{cont
     <div class="world-map">
       <h3>訪れた都市</h3>
       <p class="wm-note">水色のドットや国名を選ぶと、その国のメモ・ベストシーズンと動画が開きます</p>
+      <p class="wm-nanakiro">荷物は7kg以内に：<a href="https://yuichiro-morimoto.github.io/lcc7kg/" target="_blank" rel="noopener">ナナキロ</a></p>
       <div class="wm-actions"><button type="button" class="wm-expand" aria-haspopup="dialog"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.3 15.3 21 21"/><path d="M10.5 7.8v5.4M7.8 10.5h5.4"/></svg>地図を拡大</button></div>
       <svg viewBox="0 10 1000 415" role="img" aria-label="World map">
         <use href="#wm-land"></use>
@@ -1762,7 +1766,12 @@ vn:{name:"ベトナム",
   notes:["空港と市内は路線バスで移動できる。帰りの便の日は、余裕を持って早めに空港へ向かうのが安心",
          "入国手続きはオンラインで事前に済ませておける",
          "食事は大衆食堂の定食（cơm bình dân）が定番。ローカルの味を気軽に楽しめる"],
-  videos:[["ハノイ・ホイアン・ダラット・ブンタウの動画","https://www.youtube.com/playlist?list=PLOCIy67_sjv4"],["ダナンの動画","https://www.youtube.com/playlist?list=PLftQnUfrQDGo"],["ホーチミンの動画","https://www.youtube.com/playlist?list=PL0a3grFpJiXrptAnM517RLBpGa5vwsROP"]]},
+  atm:["手数料無料の代表格はVPBank（緑と赤のロゴ）。海外カードでもATM側の手数料は0ドンで、1回の引き出し上限は1,000万ドンが目安",
+       "ハノイ・ノイバイ空港は、国際線ターミナル（T2）の1階・到着側にVPBankのATMがある",
+       "ACBはJCBカードなら手数料なし。それ以外の海外カードは4.4%の手数料がかかるので、基本はVPBankがおすすめ"],
+  atmNote:"（訪問・確認時点の情報です。手数料などは変わることがあります）",
+  videos:[["ハノイ・ホイアン・ダラット・ブンタウの動画","https://www.youtube.com/playlist?list=PLOCIy67_sjv4"],["ダナンの動画","https://www.youtube.com/playlist?list=PLftQnUfrQDGo"],["ホーチミンの動画","https://www.youtube.com/playlist?list=PL0a3grFpJiXrptAnM517RLBpGa5vwsROP"]],
+  aff:"https://jp.trip.com/?Allianceid=4156342&SID=334940355"},
 my:{name:"マレーシア",
   cities:[["クアラルンプール","https://www.youtube.com/playlist?list=PL0a3grFpJiXqLbkYDELUmI_rrD9SOAS-p"],["クアラトレンガヌ","https://www.youtube.com/playlist?list=PL0a3grFpJiXqLbkYDELUmI_rrD9SOAS-p"],["イポー","https://www.youtube.com/playlist?list=PL0a3grFpJiXqLbkYDELUmI_rrD9SOAS-p"],["ペナン","https://www.youtube.com/playlist?list=PL0a3grFpJiXqLbkYDELUmI_rrD9SOAS-p"],["ランカウイ","https://www.youtube.com/playlist?list=PL0a3grFpJiXqLbkYDELUmI_rrD9SOAS-p"],["コタキナバル","https://www.youtube.com/playlist?list=PL0a3grFpJiXqLbkYDELUmI_rrD9SOAS-p"]],
   season:null,
@@ -1781,6 +1790,10 @@ th:{name:"タイ",
   cities:[["バンコク",null],["アユタヤ",null]],
   season:"本人の月別メモでは、バンコクは1月、プーケットは3〜4月、チェンマイは10月、タイ全体では2月・11月・12月が候補に挙がっています（あくまで参考程度のメモです）。",
   notes:["ATMの引き出し手数料が高めなので、現金は回数を減らしてまとめて下ろすのがコツ"],
+  atm:["手数料は大抵220バーツかかるので、1回で多めに引き出すのが前提",
+       "Aeon Bankなら手数料が150バーツの可能性",
+       "大手銀行はBangkok Bank、SCB、Krungthai Bank",
+       "銀行やカードの種類によっては、手数料が250〜350バーツに上がっているところもある"],
   videos:[]},
 id:{name:"インドネシア",
   cities:[["ジョグジャカルタ","https://www.youtube.com/playlist?list=PLUAEe9C1lY80"],["バリ","https://www.youtube.com/playlist?list=PL0a3grFpJiXr0CX55h4plc935xIys597d"]],
@@ -1795,11 +1808,13 @@ kh:{name:"カンボジア",
   season:"本人の月別メモでは、シェムリアップは1〜2月と11〜12月が候補に挙がっています（あくまで参考程度のメモです）。",
   notes:["ビザはオンラインのe-VISAで事前に取れる",
          "入国カードもオンラインで事前登録できる",
-         "ATMでは米ドルを引き出せる",
          "シェムリアップの空港と市内はバスで移動できる。早朝便の日は小銭を用意しておくと安心",
          "国内線でも液体物の持ち込みはNG",
          "食事はロックラックが名物で、チキンがおすすめ。コーヒーはベトナム式の濃いめ"],
-  videos:[["カンボジアの動画","https://www.youtube.com/playlist?list=PL0a3grFpJiXpAOT43Jrwq1SqHE-riT_r1"]]},
+  atm:["おすすめはACLEDA Bank。500ドルを手数料5ドルで下ろせた実績あり",
+       "ATMでは米ドルを引き出せる"],
+  videos:[["カンボジアの動画","https://www.youtube.com/playlist?list=PL0a3grFpJiXpAOT43Jrwq1SqHE-riT_r1"],["ATMを使っている初日の動画","https://www.youtube.com/watch?v=_WIIdrY5rrA"]],
+  aff:"https://jp.trip.com/?Allianceid=4156342&SID=334940355"},
 in:{name:"インド",
   cities:[["ニューデリー",null],["アグラ",null],["ジャイプル",null],["バラナシ",null]],
   season:null, notes:null, videos:[]},
@@ -1848,6 +1863,16 @@ jp:{name:"日本",
     if(!text) return '<div class="wmd-sec"><h5>' + title + '</h5><p class="wmd-none">まだ記録がありません</p></div>';
     return '<div class="wmd-sec"><h5>' + title + '</h5><p>' + esc(text) + '</p></div>';
   }
+  function secAtm(items, note){
+    if(!items || !items.length) return '';
+    var lis = items.map(function(t){ return '<li>' + esc(t) + '</li>'; }).join('');
+    return '<div class="wmd-sec"><h5>ATM</h5><ul>' + lis + '</ul>' +
+      '<p class="wmd-note-sm">' + esc(note || '（訪問時点の情報です。手数料などは変わることがあります）') + '</p></div>';
+  }
+  function secAff(url){
+    if(!url) return '';
+    return '<div class="wmd-sec"><h5>移動・宿の予約</h5><p><a href="' + url + '" target="_blank" rel="sponsored noopener">Trip.comで空港送迎・宿を探す →</a></p></div>';
+  }
   function render(key){
     var d = WM_DATA[key];
     if(!d) return;
@@ -1866,6 +1891,8 @@ jp:{name:"日本",
       '<div class="wmd-sec"><h5>訪れた都市</h5><p>' + cities + '</p></div>' +
       secText('ベストシーズン', d.season) +
       secList('もりーのメモ', d.notes) +
+      secAtm(d.atm, d.atmNote) +
+      secAff(d.aff) +
       vids;
     panel.scrollTop = 0;
   }
