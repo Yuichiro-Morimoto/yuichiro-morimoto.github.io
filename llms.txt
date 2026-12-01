@@ -29,6 +29,7 @@
 - カンボジア： https://yuichiro-morimoto.github.io/rantau/cambodia/
 - 韓国： https://yuichiro-morimoto.github.io/rantau/korea/
 - 日本（外国人旅行者向け・英語。ビザは国籍グループ別）： https://yuichiro-morimoto.github.io/rantau/japan/
+- 日本ページの言語版（インドネシア語／タイ語／ベトナム語／クメール語。内容は英語版と同一）： https://yuichiro-morimoto.github.io/rantau/japan/id/ ／ https://yuichiro-morimoto.github.io/rantau/japan/th/ ／ https://yuichiro-morimoto.github.io/rantau/japan/vi/ ／ https://yuichiro-morimoto.github.io/rantau/japan/km/
 
 ## HOBISAYA（ホビサヤ）
 
