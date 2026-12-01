@@ -1,0 +1,684 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cẩm nang du lịch Nhật Bản cho du khách nước ngoài｜Thị thực theo quốc tịch, đường đi rẻ nhất từ sân bay và ATM｜Cơ sở dữ liệu RANTAU</title>
+<meta name="description" content="Những điều tối thiểu cần biết để du lịch Nhật Bản: quy định thị thực chia 5 nhóm theo quốc tịch, Visit Japan Web, cách rẻ nhất từ sân bay Narita, Haneda và Kansai, ATM nhận thẻ nước ngoài, SIM, món ăn, phép ứng xử và số khẩn cấp. Kiểm tra tháng 12/2026.">
+<style>
+:root{
+  --blue:#01A1DD;
+  --blue-dark:#01658c;
+  --blue-darker:#014d6b;
+  --blue-pale:#eaf6fb;
+  --red:#b3261e;
+  --ink:#22303c;
+  --ink-soft:#46545f;
+  --muted:#54687a;
+  --line:#dde6ec;
+  --bg:#f7fafc;
+  --card:#ffffff;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans","Noto Sans CJK JP","Yu Gothic",YuGothic,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.9;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+a{color:var(--blue-dark)}
+a:hover{color:var(--blue-dark);text-decoration-thickness:2px}
+a:focus-visible,.btn:focus-visible{
+  outline:3px solid var(--blue-dark);outline-offset:2px;border-radius:4px;
+}
+
+/* ---------- header ---------- */
+.site-header{background:var(--card);border-bottom:1px solid var(--line)}
+.site-header-in{
+  max-width:820px;margin:0 auto;padding:14px 24px;
+  display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;
+}
+.brand{display:flex;align-items:baseline;gap:12px;text-decoration:none;padding:8px 0}
+.brand .rantau{
+  font-family:"Archivo","Arial Black","Hiragino Kaku Gothic ProN",sans-serif;
+  font-weight:700;font-stretch:125%;letter-spacing:.14em;font-size:1.375rem;color:var(--ink);
+}
+.brand .brand-sub{font-size:0.8125rem;color:var(--muted);letter-spacing:.18em}
+.back-link{font-size:0.84375rem;text-decoration:none;white-space:nowrap;padding:12px 4px;display:inline-block}
+.back-link:hover{text-decoration:underline}
+
+/* ---------- layout ---------- */
+.wrap{max-width:820px;margin:0 auto;padding:0 24px 72px}
+.country-head{padding:44px 0 8px}
+.country-head .kicker{font-family:"Archivo","Arial Black",sans-serif;font-stretch:125%;font-size:0.78125rem;letter-spacing:.28em;color:var(--blue-dark);font-weight:700;margin-bottom:10px}
+.logo-rantau{font-family:"Archivo","Arial Black",sans-serif;font-weight:700;font-stretch:125%;letter-spacing:.03em}
+h1{font-size:2.125rem;font-weight:800;letter-spacing:.04em;line-height:1.4}
+.country-meta{margin-top:12px;color:var(--ink-soft);font-size:0.90625rem}
+.country-meta .cities{margin-top:4px;color:var(--muted);font-size:0.84375rem}
+
+/* ---------- conclusion box ---------- */
+.conclusion{
+  margin:30px 0 8px;background:var(--blue-pale);
+  border:1px solid #cfe9f5;border-left:4px solid var(--blue);
+  border-radius:12px;padding:24px 28px;
+}
+.conclusion h2{font-size:0.9375rem;letter-spacing:.14em;color:var(--blue-dark);margin-bottom:12px;font-weight:800}
+.conclusion ul{list-style:none}
+.conclusion li{position:relative;padding-left:22px;margin:6px 0;font-size:0.96875rem;line-height:1.8}
+.conclusion li::before{content:"";position:absolute;left:2px;top:13px;width:7px;height:7px;border-radius:50%;background:var(--blue)}
+
+/* ---------- sections ---------- */
+section{margin-top:44px}
+section h2{
+  font-size:1.3125rem;font-weight:800;letter-spacing:.03em;line-height:1.5;
+  padding-bottom:10px;border-bottom:2px solid var(--blue);margin-bottom:18px;
+}
+section p{margin:12px 0;color:var(--ink)}
+section ul.body-list{list-style:none;margin:12px 0}
+section ul.body-list li{position:relative;padding-left:22px;margin:8px 0}
+section ul.body-list li::before{content:"";position:absolute;left:2px;top:13px;width:6px;height:6px;border-radius:50%;background:var(--blue)}
+.note{font-size:0.84375rem;color:var(--muted);margin-top:10px}
+.placeholder{
+  border:1.5px dashed #b9cbd6;border-radius:10px;padding:16px 20px;
+  color:var(--ink-soft);background:#fbfdfe;font-size:0.9375rem;margin:12px 0;
+}
+
+/* ---------- emergency ---------- */
+.emergency{
+  margin-top:36px;background:var(--card);
+  border:2px solid var(--red);border-radius:14px;padding:26px 28px;
+}
+.emergency h2{border-bottom:2px solid var(--red)}
+.emg-lead{font-size:0.9375rem;margin:10px 0 4px}
+.emg-list{list-style:none;margin:8px 0}
+.emg-list li{
+  display:flex;justify-content:space-between;align-items:center;gap:16px;
+  padding:8px 0;border-bottom:1px solid var(--line);
+}
+.emg-label{font-weight:700;line-height:1.5}
+.emg-local{display:block;font-weight:400;font-size:0.875rem;color:var(--blue-dark)}
+.emg-num{
+  font-size:1.75rem;font-weight:800;color:var(--red);text-decoration:none;
+  padding:6px 10px;min-height:44px;display:inline-flex;align-items:center;
+  letter-spacing:.03em;white-space:nowrap;line-height:1.2;
+}
+.emg-num:hover{color:var(--red);text-decoration:underline}
+.emg-subhead{margin:22px 0 2px;font-weight:800;font-size:1rem;color:var(--blue-dark)}
+.emg-list li.emg-embassy-row .emg-label{font-weight:600;font-size:0.9375rem}
+.emg-num-long{font-size:1.1875rem;color:var(--blue-dark)}
+.emg-num-long:hover{color:var(--blue-dark)}
+.emg-nosim{margin-top:22px;background:var(--blue-pale);border-radius:10px;padding:16px 20px}
+.emg-nosim h3{font-size:0.9375rem;margin-bottom:8px}
+.emg-nosim ul{list-style:none}
+.emg-nosim li{position:relative;padding-left:20px;margin:6px 0;font-size:0.9375rem;line-height:1.75}
+.emg-nosim li::before{content:"";position:absolute;left:2px;top:12px;width:6px;height:6px;border-radius:50%;background:var(--blue)}
+.emg-save{margin-top:20px}
+.emg-save .cap{font-size:0.84375rem;color:var(--muted);margin-top:8px}
+
+/* ---------- essentials ---------- */
+.ess{margin:6px 0}
+.ess>div{
+  display:grid;grid-template-columns:9.5rem 1fr;gap:4px 18px;
+  padding:12px 0;border-bottom:1px solid var(--line);
+}
+.ess dt{font-weight:800}
+.ess dd{margin:0}
+
+/* ---------- mori's point (speech bubble) ---------- */
+.point{
+  position:relative;margin:24px 0 6px;
+  background:var(--blue-pale);border:1px solid #cfe9f5;border-radius:14px;
+  padding:16px 22px 12px;
+}
+.point::before{
+  content:"";position:absolute;top:-8px;left:36px;width:15px;height:15px;
+  background:var(--blue-pale);border-left:1px solid #cfe9f5;border-top:1px solid #cfe9f5;
+  transform:rotate(45deg);
+}
+.point .point-label{
+  display:inline-block;font-size:0.8125rem;font-weight:800;
+  letter-spacing:.1em;color:var(--blue-dark);margin-bottom:2px;
+}
+.point p{margin:4px 0}
+
+/* ---------- block subsections ---------- */
+.emg-jump{margin:14px 0 0;font-size:0.9375rem}
+.emg-jump a{font-weight:700}
+.subsec{margin-top:32px}
+.subsec>h3{
+  font-size:1.125rem;font-weight:800;letter-spacing:.02em;line-height:1.5;
+  border-left:4px solid var(--blue);padding-left:12px;margin-bottom:12px;
+}
+.subsec p{margin:12px 0}
+.emg-official{margin-top:22px}
+
+/* ---------- dishes (これを食べればOK) ---------- */
+.dishes{
+  margin-top:20px;background:#fffdf5;
+  border:1px solid #eadfc0;border-left:4px solid #d9a514;
+  border-radius:12px;padding:18px 22px 10px;
+}
+.dishes h4{font-size:1rem;font-weight:800;margin-bottom:6px}
+.dishes .dishes-lead{font-size:0.875rem;color:var(--ink-soft);margin:0 0 8px}
+.dish{padding:10px 0;border-top:1px dashed #e3d9b8}
+.dish:first-of-type{border-top:none}
+.dish .dish-name{font-weight:800;font-size:1.0625rem}
+.dish .dish-local{font-weight:800;color:var(--blue-dark)}
+.dish .dish-read{font-size:0.875rem;color:var(--muted)}
+.dish .dish-price{font-size:0.875rem;font-weight:700;color:#8a6d00}
+.dish p{margin:4px 0;font-size:0.9375rem}
+
+/* ---------- link cards / booking ---------- */
+.link-cards{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:6px}
+.link-card{
+  display:block;background:var(--card);border:1px solid var(--line);border-radius:12px;
+  padding:18px 20px;text-decoration:none;color:var(--ink);min-height:44px;
+}
+.link-card:hover{border-color:var(--blue-dark)}
+.link-card .lc-title{font-weight:700;font-size:0.96875rem;color:var(--ink)}
+.link-card .lc-desc{font-size:0.84375rem;color:var(--muted);margin-top:4px;line-height:1.7}
+.booking-box{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:24px 28px}
+.booking-box p{margin:0 0 14px}
+.btn{
+  display:inline-flex;align-items:center;min-height:48px;
+  background:var(--blue-dark);color:#fff;text-decoration:none;
+  font-weight:700;font-size:0.9375rem;letter-spacing:.05em;
+  padding:12px 30px;border-radius:999px;
+}
+.btn:hover{background:var(--blue-darker);color:#fff}
+.btn-save{background:var(--red)}
+.btn-save:hover{background:#8f1d16}
+
+/* ---------- top page ---------- */
+.country-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:6px}
+.country-card{
+  display:block;background:var(--card);border:1px solid var(--line);border-radius:12px;
+  padding:20px 22px;text-decoration:none;color:var(--ink);min-height:44px;
+}
+.country-card:hover{border-color:var(--blue-dark)}
+.country-card .cc-name{font-weight:800;font-size:1.125rem}
+.country-card .cc-en{font-size:0.75rem;letter-spacing:.22em;color:var(--blue-dark);font-weight:700;margin-left:8px}
+.country-card .cc-desc{font-size:0.875rem;color:var(--ink-soft);margin-top:6px;line-height:1.75}
+.soon-list{list-style:none;margin:12px 0}
+.soon-list li{
+  display:flex;gap:14px;align-items:baseline;padding:10px 0;border-bottom:1px solid var(--line);
+}
+.soon-badge{
+  flex:none;font-size:0.75rem;font-weight:800;letter-spacing:.08em;color:var(--blue-dark);
+  border:1.5px solid var(--blue-dark);border-radius:999px;padding:2px 12px;
+}
+.soon-list .soon-name{font-weight:700;white-space:nowrap}
+.soon-list .soon-desc{font-size:0.875rem;color:var(--ink-soft)}
+.cta-box{
+  background:var(--blue-pale);border:1px solid #cfe9f5;border-radius:14px;
+  padding:26px 28px;margin-top:8px;
+}
+.cta-box h2{border-bottom:none;margin-bottom:10px;padding-bottom:0}
+.tip-box{
+  background:var(--card);border:1px solid var(--line);border-left:4px solid var(--blue);
+  border-radius:12px;padding:20px 24px;margin-top:26px;
+}
+.tip-box .tip-title{font-weight:800;color:var(--blue-dark);margin-bottom:6px}
+
+/* ---------- footer ---------- */
+.site-footer{border-top:1px solid var(--line);background:var(--card);margin-top:64px}
+.site-footer-in{max-width:820px;margin:0 auto;padding:32px 24px 40px;font-size:0.84375rem;color:var(--muted)}
+.site-footer nav{display:flex;gap:6px 22px;flex-wrap:wrap;margin-bottom:14px}
+.site-footer nav a{text-decoration:none;padding:10px 2px;display:inline-block}
+.site-footer nav a:hover{text-decoration:underline}
+.site-footer .foot-brand{
+  font-family:"Archivo","Arial Black",sans-serif;
+  font-weight:700;font-stretch:125%;letter-spacing:.14em;color:var(--ink-soft);font-size:0.875rem;margin-bottom:8px;
+}
+
+/* ---------- quick jump (P1-2) ---------- */
+body{padding-bottom:76px}
+.quick-jump{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 0}
+.quick-jump a{
+  display:inline-flex;align-items:center;min-height:44px;padding:8px 16px;
+  background:var(--card);border:1.5px solid var(--blue-dark);border-radius:999px;
+  color:var(--blue-dark);font-weight:700;font-size:0.875rem;text-decoration:none;
+}
+.quick-jump a:hover{background:var(--blue-pale)}
+.quick-jump a.qj-emg{border-color:var(--red);color:var(--red)}
+.quick-jump a.qj-emg:hover{background:#fdf3f2}
+
+/* ---------- fixed emergency bar (P1-1) ---------- */
+.emg-bar{
+  position:fixed;left:50%;transform:translateX(-50%);bottom:14px;z-index:50;
+  display:inline-flex;align-items:center;min-height:48px;padding:10px 24px;
+  background:var(--red);color:#fff;font-weight:800;font-size:0.9375rem;letter-spacing:.03em;
+  border-radius:999px;text-decoration:none;box-shadow:0 4px 16px rgba(0,0,0,.28);white-space:nowrap;
+}
+.emg-bar:hover{background:#8f1d16;color:#fff}
+
+/* ---------- emergency first steps (P1-1) ---------- */
+.emg-first{margin:16px 0 6px;background:#fdf3f2;border:1px solid #f0d4d1;border-radius:10px;padding:16px 20px 8px}
+.emg-first>h3{font-size:0.9375rem;margin-bottom:6px;color:var(--red)}
+.emg-case{margin:10px 0}
+.emg-case-t{font-weight:800;font-size:0.9375rem;margin:0}
+.emg-case ol{margin:4px 0 0 22px}
+.emg-case li{margin:3px 0;font-size:0.9375rem;line-height:1.75}
+
+/* ---------- language switcher (Japan page) ---------- */
+.lang-switch{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0 0;align-items:center}
+.lang-switch .ls-label{font-size:0.8125rem;color:var(--muted);font-weight:700;letter-spacing:.06em}
+.lang-switch a,.lang-switch .ls-cur{
+  display:inline-flex;align-items:center;min-height:40px;padding:6px 14px;border-radius:999px;
+  border:1.5px solid var(--line);background:var(--card);
+  font-size:0.875rem;font-weight:700;text-decoration:none;color:var(--blue-dark);
+}
+.lang-switch a:hover{border-color:var(--blue-dark)}
+.lang-switch .ls-cur{border-color:var(--blue-dark);background:var(--blue-pale);color:var(--ink)}
+
+@media(max-width:640px){
+  body{font-size:0.9375rem}
+  h1{font-size:1.6875rem}
+  .country-head{padding-top:32px}
+  .conclusion{padding:20px}
+  section h2{font-size:1.15625rem}
+  .link-cards,.country-grid{grid-template-columns:1fr}
+  .booking-box{padding:20px}
+  .emergency{padding:20px}
+  .emg-num{font-size:1.5rem}
+  .emg-num-long{font-size:1.0625rem}
+  .ess>div{grid-template-columns:1fr;gap:2px}
+  .cta-box{padding:20px}
+}
+@media (prefers-reduced-motion: reduce){
+  html{scroll-behavior:auto}
+  *{transition:none !important;animation:none !important}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Tôi có cần thị thực để thăm Nhật Bản không?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Điều đó hoàn toàn phụ thuộc vào quốc tịch của bạn. Nhật Bản có thỏa thuận miễn thị thực với 74 quốc gia và vùng lãnh thổ; hầu hết nhận 90 ngày (Nhóm 1). Thái Lan nhận 15 ngày và Brunei 30 ngày (Nhóm 2), và Indonesia và Qatar phải đăng ký trước hộ chiếu IC (Nhóm 3). Các quốc tịch không được miễn trừ cần thị thực — trực tuyến qua JAPAN eVISA nếu đủ điều kiện (Nhóm 4) hoặc tại đại sứ quán hoặc lãnh sự quán Nhật Bản (Nhóm 5). Luôn xác nhận từ danh sách miễn trừ chính thức của MOFA trước khi đặt vé. (Kiểm tra tháng 12/2026.)"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Visit Japan Web có phải là thị thực không?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Không. Visit Japan Web là trang web miễn phí của chính phủ do Digital Agency vận hành, chỉ dành cho thủ tục nhập cảnh: bạn đăng ký trước hộ chiếu, chuyến bay và tờ khai hải quan, rồi trình một mã QR tại sân bay. Nó không liên quan gì đến việc bạn có cần thị thực hay không. Không có ứng dụng chính thức — hãy cẩn thận với các bản sao thu phí."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "ATM nào ở Nhật Bản nhận thẻ nước ngoài?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "ATM của Seven Bank trong cửa hàng tiện lợi 7-Eleven là lựa chọn mặc định đáng tin cậy: chúng nhận hầu hết thẻ quốc tế, có menu tiếng Anh, và hoạt động suốt ngày đêm. ATM của Japan Post Bank cũng nhận nhiều thẻ nước ngoài. Nhiều ATM của ngân hàng Nhật Bản thông thường không nhận thẻ phát hành ở nước ngoài."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Cách rẻ nhất từ sân bay Narita vào Tokyo là gì?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Xe buýt sân bay giá rẻ đến khu vực ga Tokyo khoảng ¥1,300, và tàu Keisei Access Express khoảng ¥1,270 về phía Asakusa và Ueno. Narita Express và Keisei Skyliner nhanh hơn nhưng đắt gấp hai đến ba lần. (Giá kiểm tra tháng 12/2026.)"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Số khẩn cấp của Nhật Bản là gì?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Cảnh sát: 110. Cứu hỏa và xe cứu thương: 119. Cả hai đều hoạt động trên toàn quốc, miễn phí, và trên nhiều điện thoại hoạt động ngay cả khi không có thẻ SIM."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Nước máy ở Nhật Bản có uống được không? Tôi có cần bo không?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Nước máy an toàn để uống ở mọi nơi. Tiền bo không tồn tại ở Nhật Bản — không ở nhà hàng, taxi hay khách sạn. Chỉ cần trả đúng số tiền trên hóa đơn."
+      }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="site-header-in">
+    <a class="brand" href="https://yuichiro-morimoto.github.io/rantau/">
+      <span class="rantau">RANTAU</span>
+      <span class="brand-sub">DATABASE</span>
+    </a>
+    <a class="back-link" href="https://yuichiro-morimoto.github.io/rantau/">← Về trang chủ cơ sở dữ liệu RANTAU</a>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <div class="country-head">
+    <p class="kicker">RANTAU DATABASE — JAPAN</p>
+    <h1>Nhật Bản</h1>
+    <p class="country-meta">Thông tin thiết thực để du lịch Nhật Bản — mức tối thiểu để di chuyển, ăn uống và xử lý sự cố, không thừa không thiếu. Trang này dành cho du khách đi <strong>vào</strong> Nhật Bản (các trang khác trong cơ sở dữ liệu này viết cho du khách bụi người Nhật đi ra nước ngoài).</p>
+    <p class="cities">Bao gồm: Tokyo (Narita · Haneda) · Osaka (Kansai) · thông tin cơ bản trên toàn quốc · Kiểm tra tháng 12/2026</p>
+  </div>
+
+  <nav class="lang-switch" aria-label="Language">
+    <span class="ls-label">Ngôn ngữ:</span>
+      <a href="https://yuichiro-morimoto.github.io/rantau/japan/">English</a>
+      <a href="https://yuichiro-morimoto.github.io/rantau/japan/id/">Bahasa Indonesia</a>
+      <a href="https://yuichiro-morimoto.github.io/rantau/japan/th/">ภาษาไทย</a>
+      <span class="ls-cur" aria-current="page">Tiếng Việt</span>
+      <a href="https://yuichiro-morimoto.github.io/rantau/japan/km/">ភាសាខ្មែរ</a>
+  </nav>
+
+  <div class="conclusion">
+    <h2>Tóm tắt nhanh</h2>
+    <ul>
+      <li>Quy định thị thực được chia thành <strong>5 nhóm theo quốc tịch</strong> — tìm nhóm của bạn trong bảng ở mục ② trước khi làm bất cứ việc gì khác.</li>
+      <li><strong>Nước máy an toàn để uống</strong>, và <strong>không cần bo</strong> ở bất cứ đâu.</li>
+      <li>Để rút tiền mặt, <strong>ATM của Seven Bank (trong cửa hàng 7-Eleven)</strong> là lựa chọn đáng tin cậy nhất để dùng thẻ nước ngoài.</li>
+      <li>Đường rẻ nhất từ sân bay: khoảng <strong>¥1,300 từ Narita</strong>, <strong>¥300 từ Haneda</strong>, <strong>¥970 từ Kansai</strong>.</li>
+      <li>Khẩn cấp: <strong>110 (cảnh sát) / 119 (cứu hỏa &amp; xe cứu thương)</strong> — miễn phí, trên toàn quốc.</li>
+    </ul>
+    <p class="emg-jump">Khẩn cấp → <a href="#emergency">⑤ Số khẩn cấp (cuối trang này)</a></p>
+  </div>
+
+  <nav class="quick-jump" aria-label="Điều hướng nhanh trong trang">
+      <a href="#preentry">Thị thực</a>
+      <a href="#entry">Sân bay</a>
+      <a href="#atm">ATM</a>
+      <a href="#stay">Nơi ở</a>
+      <a href="#sim">SIM</a>
+      <a href="#food">Ăn uống</a>
+      <a href="#emergency" class="qj-emg">Khẩn cấp</a>
+  </nav>
+
+  <section id="basics" aria-labelledby="basics-h">
+    <h2 id="basics-h">① Thông tin cơ bản</h2>
+    <dl class="ess">
+      <div><dt>Tiền tệ</dt><dd>Yên Nhật (円 / ¥ · JPY). Nhật Bản vẫn dùng nhiều tiền mặt: nhà hàng nhỏ, máy bán vé ga và đền thờ thường thích tiền mặt, nên hãy luôn mang theo một ít. Tiền xu lên tới ¥500, tiền giấy bắt đầu từ ¥1,000.</dd></div>
+      <div><dt>Ổ điện</dt><dd>Loại A (hai chân dẹt, giống Bắc Mỹ), 100V. Điện lưới là 50Hz ở miền đông Nhật Bản (bao gồm Tokyo) và 60Hz ở miền tây (bao gồm Osaka) — hầu hết bộ sạc điện thoại và laptop đều dùng được với cả hai.</dd></div>
+      <div><dt>Nước máy</dt><dd>An toàn để uống ở mọi nơi. Đổ nước vào chai tại khách sạn thay vì mua nước đóng chai.</dd></div>
+      <div><dt>Tiền bo</dt><dd>Nhật Bản không có văn hóa bo — không ở nhà hàng, taxi hay khách sạn. Nếu bạn để tiền trên bàn, nhân viên có thể chạy theo ra đường để trả lại cho bạn.</dd></div>
+    </dl>
+    <p class="note">(Kiểm tra tháng 12/2026)</p>
+  </section>
+  <section id="preentry" aria-labelledby="preentry-h">
+    <h2 id="preentry-h">② Trước chuyến đi (thị thực và nhập cảnh)</h2>
+    <p>Bạn có cần thị thực hay không hoàn toàn phụ thuộc vào quốc tịch — và đây là chỗ các chuyến đi Nhật Bản hay đổ vỡ nhất, vì ngay cả các nước láng giềng cũng thuộc những nhóm khác nhau. Tìm quốc tịch của bạn trong bảng, rồi đọc mục của nhóm mình. Mọi nội dung dưới đây được kiểm tra tháng 12/2026 từ các nguồn chính thức có liên kết ở cuối mục này.</p>
+    <dl class="ess">
+      <div><dt>Indonesia</dt><dd><strong>Nhóm 3 — bắt buộc đăng ký trước.</strong> 15 ngày. Cần hộ chiếu IC (hộ chiếu điện tử) và đăng ký hộ chiếu trước chuyến đi.</dd></div>
+      <div><dt>Thái Lan</dt><dd><strong>Nhóm 2 — miễn thị thực 15 ngày.</strong> Cần hộ chiếu IC.</dd></div>
+      <div><dt>Malaysia</dt><dd><strong>Nhóm 1 — miễn thị thực 90 ngày.</strong> Cần hộ chiếu IC.</dd></div>
+      <div><dt>Philippines</dt><dd><strong>Nhóm 5 — cần thị thực.</strong> Nộp qua đại lý ủy thác (eVISA Nhóm 4 chỉ áp dụng khi tham gia tour trọn gói được chỉ định).</dd></div>
+      <div><dt>Việt Nam</dt><dd><strong>Nhóm 5 — cần thị thực.</strong> (eVISA Nhóm 4 chỉ áp dụng khi tham gia tour trọn gói được chỉ định.)</dd></div>
+      <div><dt>Hàn Quốc</dt><dd><strong>Nhóm 1 — miễn thị thực 90 ngày.</strong> Không có điều kiện đặc biệt.</dd></div>
+      <div><dt>Đài Loan</dt><dd><strong>Nhóm 1 — miễn thị thực 90 ngày.</strong> Hộ chiếu phải có số căn cước cá nhân.</dd></div>
+      <div><dt>Trung Quốc</dt><dd><strong>Nhóm 5 — cần thị thực.</strong> Nếu bạn cư trú tại Trung Quốc, eVISA Nhóm 4 khả dụng qua đại lý ủy thác (15 hoặc 30 ngày).</dd></div>
+      <div><dt>Ấn Độ</dt><dd><strong>Nhóm 5 — cần thị thực.</strong> Nếu bạn cư trú tại Ấn Độ, eVISA Nhóm 4 khả dụng qua đại lý ủy thác.</dd></div>
+      <div><dt>Hoa Kỳ</dt><dd><strong>Nhóm 1 — miễn thị thực 90 ngày.</strong></dd></div>
+      <div><dt>Vương quốc Anh</dt><dd><strong>Nhóm 1 — miễn thị thực 90 ngày</strong> (có thể gia hạn tối đa 6 tháng — xem Nhóm 1).</dd></div>
+      <div><dt>Các nước EU</dt><dd><strong>Nhóm 1 — miễn thị thực 90 ngày.</strong> Cả 27 nước thành viên EU đều nằm trong danh sách miễn trừ.</dd></div>
+      <div><dt>Úc</dt><dd><strong>Nhóm 1 — miễn thị thực 90 ngày.</strong></dd></div>
+      <div><dt>Brunei</dt><dd><strong>Nhóm 2 — miễn thị thực 30 ngày.</strong></dd></div>
+      <div><dt>Qatar</dt><dd><strong>Nhóm 3 — bắt buộc đăng ký trước.</strong> 30 ngày.</dd></div>
+      <div><dt>Quốc tịch khác</dt><dd>Kiểm tra danh sách miễn trừ chính thức có liên kết bên dưới. Nếu nước bạn không có trong danh sách, bạn thuộc Nhóm 5.</dd></div>
+    </dl>
+    <div class="subsec" id="visa-g1">
+      <h3>Nhóm 1 — Miễn thị thực (90 ngày)</h3>
+    <ul class="body-list">
+      <li>Nhật Bản có thỏa thuận miễn thị thực với <strong>74 quốc gia và vùng lãnh thổ</strong>, và hầu hết nhận được <strong>90 ngày</strong> khi đến. Không cần thủ tục trước — chỉ cần mang hộ chiếu còn hạn.</li>
+      <li>Một số nước có điều kiện về hộ chiếu: <strong>Malaysia</strong> — việc miễn trừ chỉ áp dụng với hộ chiếu IC (hộ chiếu điện tử); nếu không có, bạn phải xin thị thực trước (hộ chiếu không phải IC sẽ bị kiểm tra nghiêm ngặt và có thể bị từ chối). <strong>Đài Loan</strong> — chỉ hộ chiếu có số căn cước cá nhân. <strong>Thổ Nhĩ Kỳ</strong> — cần hộ chiếu đọc được bằng máy.</li>
+      <li>Ở lâu hơn: Áo, Đức, Ireland, Liechtenstein, Mexico, Thụy Sĩ và Vương quốc Anh có thỏa thuận cho phép ở tối đa 6 tháng — nhưng ở quá 90 ngày phải xin gia hạn thời gian lưu trú tại cục quản lý xuất nhập cảnh ở Nhật Bản sau khi đến; không phải tự động.</li>
+      <li>Thay đổi cần theo dõi: hệ thống cấp phép trước chuyến đi dành cho du khách được miễn thị thực (JESTA) đã được thông qua thành luật ở Nhật Bản và dự kiến bắt đầu trong tương lai. Nó <strong>chưa hoạt động tính đến tháng 12/2026</strong> — hãy kiểm tra các trang chính thức trước chuyến đi, vì điều này có thể thay đổi.</li>
+    </ul>
+    </div>
+    <div class="subsec" id="visa-g2">
+      <h3>Nhóm 2 — Miễn thị thực, lưu trú ngắn (15–30 ngày)</h3>
+    <ul class="body-list">
+      <li><strong>Thái Lan: 15 ngày</strong> — và chỉ với hộ chiếu IC (hộ chiếu điện tử). Nếu hộ chiếu Thái của bạn không phải hộ chiếu IC, bạn phải xin thị thực trước khi đi; không có thị thực sẽ bị từ chối nhập cảnh.</li>
+      <li><strong>Brunei: 30 ngày</strong>, không có điều kiện đặc biệt.</li>
+    </ul>
+    <p>15 ngày trôi qua nhanh. Nếu chuyến đi của bạn có khả năng dài hơn, hãy lo thị thực (Nhóm 4–5) trước khi đặt vé, đừng để sau.</p>
+    </div>
+    <div class="subsec" id="visa-g3">
+      <h3>Nhóm 3 — Miễn thị thực nhưng chỉ khi đăng ký trước (Indonesia · Qatar)</h3>
+    <ul class="body-list">
+      <li><strong>Indonesia:</strong> việc miễn trừ chỉ áp dụng với người có hộ chiếu IC chuẩn ICAO (hộ chiếu điện tử) đã <strong>đăng ký trước hộ chiếu</strong> tại đại sứ quán hoặc lãnh sự quán Nhật Bản ở Indonesia. Việc đăng ký có hiệu lực <strong>3 năm, hoặc cho đến khi hộ chiếu hết hạn</strong>, tùy điều nào đến trước, và cho phép mỗi lần lưu trú tối đa <strong>15 ngày</strong>.</li>
+      <li>Việc đăng ký cũng có thể thực hiện trực tuyến qua hệ thống JAPAN eVISA; sau đó bạn hiển thị thông báo đăng ký trên điện thoại tại sân bay (ảnh chụp màn hình và bản in không được chấp nhận). Hãy xác nhận chi tiết hiện tại của kênh trực tuyến này với đại sứ quán Nhật Bản tại Indonesia trước khi dựa vào nó.</li>
+      <li>Chưa đăng ký — hoặc hộ chiếu của bạn không phải hộ chiếu IC? Vậy bạn cần thị thực thường; xem Nhóm 4 và 5.</li>
+      <li><strong>Qatar:</strong> cùng mô hình — người có hộ chiếu IC đã đăng ký nhận <strong>30 ngày</strong>.</li>
+    </ul>
+    </div>
+    <div class="subsec" id="visa-g4">
+      <h3>Nhóm 4 — JAPAN eVISA (thị thực trực tuyến)</h3>
+    <ul class="body-list">
+      <li>Thị thực <strong>nhập cảnh một lần, chỉ dành cho du lịch</strong>, cấp điện tử — không có nhãn dán trong hộ chiếu. Tại sân bay, bạn phải hiển thị "visa issuance notice" trên thiết bị có kết nối internet; PDF, ảnh chụp màn hình và bản in <strong>không</strong> được chấp nhận.</li>
+      <li>Đối tượng được nộp phụ thuộc vào <strong>nơi bạn cư trú</strong>, không chỉ quốc tịch:
+        <ul class="body-list">
+          <li><strong>Nộp trực tuyến trực tiếp</strong>: mọi người cư trú tại Úc, Brazil, Campuchia, Canada, Ả Rập Xê Út, Nam Phi, Đài Loan, Vương quốc Anh hoặc Hoa Kỳ (trừ những người đã được miễn thị thực).</li>
+          <li><strong>Qua đại lý ủy thác</strong>: cư dân Trung Quốc (công dân Trung Quốc 15 hoặc 30 ngày), Hồng Kông, Ấn Độ, Indonesia, Ma Cao, Mông Cổ, Hàn Quốc, Singapore hoặc Các Tiểu vương quốc Ả Rập Thống nhất.</li>
+          <li><strong>Philippines / Việt Nam</strong>: eVISA chỉ khả dụng nếu bạn cư trú tại đó <em>và</em> tham gia tour trọn gói của công ty lữ hành được chỉ định (15 ngày). Mọi trường hợp khác thuộc Nhóm 5.</li>
+        </ul>
+      </li>
+      <li>Chỉ áp dụng với hộ chiếu phổ thông, và chuyến đi phải bằng máy bay (hoặc tuyến phà quốc tế Busan / Thượng Hải). Thời gian xử lý khoảng 5 ngày làm việc chỉ là con số tham khảo — mùa cao điểm lâu hơn, và bạn có thể được yêu cầu đến trực tiếp lãnh sự quán.</li>
+      <li>Lệ phí đã được sửa đổi vào tháng 7/2026 (tương đương ¥15,000 cho thị thực nhập cảnh một lần, giảm hoặc miễn ở một số quốc gia). Hãy xác nhận số tiền chính xác bằng tiền tệ địa phương của bạn với đại sứ quán hoặc lãnh sự quán phụ trách khu vực của bạn.</li>
+    </ul>
+    </div>
+    <div class="subsec" id="visa-g5">
+      <h3>Nhóm 5 — Nộp tại đại sứ quán hoặc lãnh sự quán</h3>
+    <ul class="body-list">
+      <li>Nếu quốc tịch của bạn không được miễn trừ và eVISA không áp dụng, hãy nộp tại nước bạn cư trú, tại đại sứ quán hoặc lãnh sự quán Nhật Bản. Ở nhiều quốc gia, việc nộp hồ sơ <strong>chỉ được tiếp nhận qua đại lý ủy thác hoặc trung tâm tiếp nhận thị thực</strong> — hãy kiểm tra trang web của cơ quan đó trước, vì đó là nguồn thông tin chính xác nhất.</li>
+      <li>Hồ sơ điển hình cho thị thực du lịch tự túc: hộ chiếu còn hạn, đơn xin, một ảnh, lịch trình chuyến bay (đặt chỗ), bằng chứng khả năng chi trả cho chuyến đi (sao kê ngân hàng, giấy tờ thu nhập hoặc thuế), giấy xác nhận việc làm, và lịch trình hoạt động từng ngày ở Nhật Bản. Thăm bạn bè hoặc người thân cần thêm giấy tờ (thư mời, hồ sơ người bảo lãnh, bằng chứng quan hệ).</li>
+      <li>Thời gian xử lý thường được nêu khoảng 5 ngày làm việc sau khi tiếp nhận hồ sơ, nhưng khác nhau theo quốc gia và mùa. Hãy nộp sớm.</li>
+      <li>Thị thực không bao giờ đảm bảo việc nhập cảnh — quyết định cuối cùng thuộc về nhân viên kiểm soát nhập cảnh khi bạn đến.</li>
+    </ul>
+    </div>
+    <div class="subsec" id="visit-japan-web">
+      <h3>Dành cho mọi người, có thị thực hay không: Visit Japan Web</h3>
+    <ul class="body-list">
+      <li>Visit Japan Web là dịch vụ trực tuyến của chính phủ Nhật Bản dành cho <strong>thủ tục nhập cảnh</strong> — nó <strong>không phải</strong> là thị thực, và không liên quan gì đến việc miễn thị thực hay eVISA.</li>
+      <li>Đăng ký trước hộ chiếu, chuyến bay và tờ khai hải quan, và bạn nhận được <strong>một mã QR duy nhất</strong> để trình tại cửa nhập cảnh và hải quan khi đến. Mã cũng dùng được cho thủ tục mua hàng miễn thuế.</li>
+      <li>Miễn phí, do Digital Agency vận hành, và chỉ có trên web — <strong>không có ứng dụng chính thức</strong>. Hãy cảnh giác với các trang web và ứng dụng giả mạo thu phí.</li>
+      <li>Thẻ nhập cảnh bằng giấy vẫn còn nếu bạn thích; mã QR nhanh hơn.</li>
+    </ul>
+    </div>
+    <p class="emg-subhead">Liên kết chính thức</p>
+    <ul class="body-list">
+      <li><a href="https://www.mofa.go.jp/j_info/visit/visa/short/Novisa.html" target="_blank" rel="noopener">MOFA: Danh sách các nước được miễn thị thực (lưu trú ngắn hạn)</a>: Danh sách chính thức 74 quốc gia và vùng lãnh thổ được miễn trừ, kèm điều kiện của từng nơi.</li>
+      <li><a href="https://www.mofa.go.jp/j_info/visit/visa/visaonline.html" target="_blank" rel="noopener">MOFA: Về hệ thống JAPAN eVISA</a>: Ai có thể nộp và nộp như thế nào.</li>
+      <li><a href="https://www.evisa.mofa.go.jp/index" target="_blank" rel="noopener">Trang nộp JAPAN eVISA</a>: Nơi chính thức duy nhất để nộp trực tuyến, hoặc đăng ký hộ chiếu IC của Indonesia.</li>
+      <li><a href="https://www.mofa.go.jp/j_info/visit/visa/index.html" target="_blank" rel="noopener">MOFA: Thị thực — trang chủ</a>: Mẫu đơn, danh sách kiểm tra hồ sơ và liên kết đến các đại sứ quán.</li>
+      <li><a href="https://www.vjw.digital.go.jp" target="_blank" rel="noopener">Visit Japan Web</a>: Đăng ký thủ tục nhập cảnh và lấy mã QR của bạn (miễn phí, chính thức).</li>
+    </ul>
+    <p class="note">(Kiểm tra tháng 12/2026. Quy định thị thực là thông tin thay đổi nhanh nhất trên trang này — luôn xác nhận qua các liên kết chính thức ở trên trước khi đặt vé.)</p>
+  </section>
+  <section id="entry" aria-labelledby="entry-h">
+    <h2 id="entry-h">③ Khi đến (sân bay → trung tâm thành phố, cách rẻ nhất)</h2>
+    <p>Các sân bay lớn của Nhật Bản nằm khá xa trung tâm thành phố, và tàu tốc hành có giá dành cho người vội. Các lựa chọn dưới đây là rẻ nhất và đơn giản nhất — những gì người địa phương thực sự dùng. Giá được kiểm tra tháng 12/2026.</p>
+    <ul class="body-list">
+      <li><strong>Narita (NRT) → Tokyo</strong>: xe buýt sân bay giá rẻ đến khu vực ga Tokyo khoảng <strong>¥1,300</strong>; tàu Keisei Access Express khoảng <strong>¥1,270</strong> về phía Asakusa và Ueno. Narita Express và Keisei Skyliner nhanh hơn nhưng đắt gấp hai đến ba lần — bỏ qua nếu ngân sách quan trọng.</li>
+      <li><strong>Haneda (HND) → Tokyo</strong>: Haneda gần trung tâm. Tuyến Keikyu (đến Shinagawa) hoặc Tokyo Monorail (đến Hamamatsucho) khoảng <strong>¥300</strong> — một trong những chuyến đi từ sân bay vào thành phố rẻ nhất nước.</li>
+      <li><strong>Kansai (KIX) → Osaka</strong>: tàu Nankai Airport Express đến Namba khoảng <strong>¥970</strong>, và là chuyến đi đơn giản rẻ nhất. Dịch vụ airport rapid của JR đến Tennoji và ga Osaka đắt hơn một chút.</li>
+      <li>Tại mọi sân bay, hãy đi theo biển "Trains" hoặc "Buses" ở tầng đến. Mua thẻ IC đi lại (Suica và các loại tương tự) tại ga sân bay sẽ giúp việc di chuyển trong thành phố dễ dàng hơn nhiều — xem mục ④.</li>
+    </ul>
+  </section>
+  <section id="local" aria-labelledby="local-h">
+    <h2 id="local-h">④ Ở Nhật Bản</h2>
+    <div class="subsec" id="atm">
+      <h3>Tiền mặt và ATM (thẻ nước ngoài)</h3>
+    <ul class="body-list">
+      <li>Hãy dùng <strong>ATM của Seven Bank</strong> — những cây ATM trong cửa hàng tiện lợi 7-Eleven. Chúng nhận hầu hết thẻ quốc tế (Visa, Mastercard, UnionPay và các loại khác), có menu tiếng Anh đầy đủ, và hầu hết mở 24 giờ. Ở bất kỳ thành phố nào, bạn hiếm khi phải đi quá vài phút để tìm một cây.</li>
+      <li><strong>ATM của Japan Post Bank</strong> (tại bưu điện, có dấu ゆうちょ / JP Bank) cũng nhận nhiều thẻ phát hành ở nước ngoài.</li>
+      <li>Cảnh báo: nhiều ATM của các ngân hàng Nhật Bản thông thường <strong>không</strong> nhận thẻ phát hành ngoài Nhật Bản. Nếu một máy từ chối thẻ của bạn, đừng hoảng — hãy đi đến 7-Eleven gần nhất.</li>
+      <li>Hạn mức mỗi lần rút cho thẻ nước ngoài thường vào khoảng ¥50,000–¥100,000, và ngân hàng phát hành của bạn có thể thu phí riêng. Nếu máy đề nghị tính tiền bằng tiền tệ nước bạn, hãy từ chối và chọn yên (JPY) — tỷ giá của máy thường tệ hơn.</li>
+    </ul>
+    <p class="note">(Kiểm tra tháng 12/2026. Phí và hạn mức thay đổi — hãy hỏi ngân hàng của bạn trước khi khởi hành.)</p>
+    </div>
+    <div class="subsec" id="sim">
+      <h3>SIM và eSIM</h3>
+    <ul class="body-list">
+      <li>Cách đơn giản nhất: mua <strong>eSIM</strong> trực tuyến trước khi đến và kích hoạt khi hạ cánh. Không xếp hàng, không quầy, không giấy tờ.</li>
+      <li>SIM dữ liệu dạng thẻ cũng được bán tại quầy sân bay và cửa hàng điện máy. SIM dành cho du khách hầu như luôn <strong>chỉ có dữ liệu</strong> (không có số điện thoại Nhật Bản) — đủ cho bản đồ, dịch thuật và ứng dụng nhắn tin.</li>
+      <li>Wi-Fi miễn phí có tại sân bay, ga tàu và cửa hàng tiện lợi, nhưng không phủ khắp. Hãy coi đó là phần thưởng thêm, không phải kết nối chính của bạn.</li>
+    </ul>
+    </div>
+    <div class="subsec" id="stay">
+      <h3>Nơi ở</h3>
+    <ul class="body-list">
+      <li>Các lựa chọn tiết kiệm tiêu chuẩn là <strong>hostel và nhà khách, khách sạn con nhộng, và các chuỗi khách sạn business</strong> — sạch sẽ và an toàn là điều mặc định, ngay cả ở mức rẻ nhất.</li>
+      <li>Ở gần một ga lớn thường tốt hơn ở trong khu du lịch nổi tiếng: rẻ hơn, đi lại dễ hơn, và xung quanh là các quán ăn mà người địa phương thực sự lui tới.</li>
+    </ul>
+    </div>
+    <div class="subsec" id="food">
+      <h3>Ăn uống</h3>
+    <p>Nước máy an toàn ở mọi nơi, nên thử thách ăn uống ở Nhật Bản không phải vệ sinh — mà là sự lựa chọn. Bắt đầu từ đây:</p>
+    <div class="dishes">
+      <h4>Cứ ăn những món này: 3 lựa chọn an toàn</h4>
+      <p class="dishes-lead">Rẻ, có ở hầu hết mọi nơi, và dễ gọi ngay cả khi bạn không biết tiếng Nhật. Bắt đầu với những món này và bạn sẽ không bao giờ bị đói.</p>
+      <div class="dish">
+        <p><span class="dish-local">牛丼</span> <span class="dish-read">(gyūdon)</span><br>
+        <span class="dish-name">Gyudon (Cơm bò)</span> <span class="dish-price">¥400–¥550</span></p>
+        <p>Thịt bò thái mỏng và hành tây hầm trong nước sốt xì dầu ngọt, chan lên cơm. Các chuỗi như Yoshinoya, Sukiya và Matsuya có ở khắp nơi, mở cửa khuya, và cơm của bạn đến trong vòng một hoặc hai phút sau khi gọi.</p>
+      </div>
+      <div class="dish">
+        <p><span class="dish-local">回転寿司</span> <span class="dish-read">(kaiten-zushi)</span><br>
+        <span class="dish-name">Sushi băng chuyền</span> <span class="dish-price">from about ¥120 per plate</span></p>
+        <p>Lấy đĩa từ băng chuyền đi ngang, hoặc gọi qua màn hình cảm ứng (thường có menu tiếng Anh). Bạn trả tiền theo số đĩa lúc cuối, nên ngân sách dễ kiểm soát.</p>
+      </div>
+      <div class="dish">
+        <p><span class="dish-local">ラーメン</span> <span class="dish-read">(rāmen)</span><br>
+        <span class="dish-name">Mì ramen</span> <span class="dish-price">¥800–¥1,200</span></p>
+        <p>Hầu hết các quán có máy bán vé ở lối vào: bỏ tiền mặt, nhấn nút cho bát mì bạn muốn, và đưa vé cho nhân viên. Không cần tiếng Nhật ngoài việc chỉ vào nút có hình.</p>
+      </div>
+    </div>
+    </div>
+    <div class="subsec" id="manners">
+      <h3>Phép ứng xử và điều nên tránh</h3>
+    <ul class="body-list">
+      <li>Trên tàu, để điện thoại ở chế độ im lặng (ở Nhật gọi là "manner mode") và <strong>đừng nghe điện thoại trên tàu</strong>. Nói chuyện nhỏ nhẹ thì được.</li>
+      <li><strong>Không bo</strong>, ở bất cứ đâu. (Xem mục ①.)</li>
+      <li>Thùng rác công cộng rất ít. Mang rác theo người và vứt tại khách sạn hoặc cửa hàng tiện lợi.</li>
+      <li>Cởi giày ở bất cứ nơi nào bạn thấy lối vào được nâng cao, chiếu tatami, hoặc một hàng dép được chuẩn bị sẵn cho bạn — và không bao giờ bước lên tatami khi đang đi dép.</li>
+      <li>Thang cuốn: đứng <strong>bên trái ở Tokyo</strong> và miền đông Nhật Bản, <strong>bên phải ở Osaka</strong> và miền tây. Khi không chắc, hãy làm theo người phía trước.</li>
+      <li>Trên sân ga, xếp hàng tại các vạch kẻ trên mặt đất, và để mọi người xuống tàu hết trước khi bạn lên.</li>
+    </ul>
+    </div>
+    <div class="subsec" id="videos">
+      <h3>Video</h3>
+    <div class="link-cards">
+      <a class="link-card" href="https://www.youtube.com/playlist?list=PLABNkLv99jM4" target="_blank" rel="noopener">
+        <span class="lc-title">Okinawa (Naha) — danh sách phát video</span>
+        <p class="lc-desc">Danh sách phát YouTube (RANTAU)</p>
+      </a>
+    </div>
+    </div>
+    <div class="subsec" id="booking">
+      <h3>Đặt chuyến đi và nơi ở</h3>
+    <div class="booking-box">
+      <p>Chuyến bay, tàu hỏa và khách sạn trên khắp Nhật Bản có thể được so sánh và đặt ở một nơi tại Trip.com.</p>
+      <a class="btn" href="https://jp.trip.com/?Allianceid=4156342&SID=334940355" target="_blank" rel="sponsored noopener">Tìm trên Trip.com</a>
+    </div>
+    </div>
+  </section>
+  <section id="emergency" aria-labelledby="emergency-h">
+    <h2 id="emergency-h">⑤ Số khẩn cấp</h2>
+    <p class="emg-lead">Hai số điện thoại xử lý gần như mọi việc ở Nhật Bản. Chạm vào một số để gọi. Tiếng Nhật được viết bên cạnh mỗi số — nếu bạn không thể giải thích tình huống, hãy cho người ở gần xem màn hình này và chỉ vào.</p>
+    <div class="emg-first">
+      <h3>Các bước đầu tiên (theo tình huống)</h3>
+      <div class="emg-case">
+        <p class="emg-case-t">Mất ví hoặc thẻ</p>
+        <ol>
+          <li>Khóa thẻ ngay trong ứng dụng ngân hàng, hoặc qua điện thoại.</li>
+          <li>Trình báo cảnh sát và lấy biên bản bằng văn bản (cần cho yêu cầu bảo hiểm).</li>
+          <li>Liên hệ đại sứ quán hoặc lãnh sự quán của bạn (xem bên dưới).</li>
+          <li>Sắp xếp tiền mặt tạm thời — thẻ dự phòng, dịch vụ chuyển tiền, hoặc bạn đồng hành.</li>
+        </ol>
+      </div>
+      <div class="emg-case">
+        <p class="emg-case-t">Mất hộ chiếu</p>
+        <ol>
+          <li>Trình báo cảnh sát và lấy biên bản bằng văn bản.</li>
+          <li>Đến đại sứ quán hoặc lãnh sự quán của bạn để xin giấy tờ đi lại khẩn cấp.</li>
+          <li>Liên hệ hãng hàng không về việc đặt lại chuyến bay về.</li>
+        </ol>
+      </div>
+      <div class="emg-case">
+        <p class="emg-case-t">Bệnh tật hoặc tai nạn</p>
+        <ol>
+          <li>Gọi 119 để gọi xe cứu thương (miễn phí ở Nhật Bản).</li>
+          <li>Liên hệ trung tâm hỗ trợ của bảo hiểm du lịch của bạn.</li>
+          <li>Xuất trình hộ chiếu và thông tin bảo hiểm tại bệnh viện.</li>
+        </ol>
+      </div>
+      <div class="emg-case">
+        <p class="emg-case-t">Mất điện thoại</p>
+        <ol>
+          <li>Dùng tính năng "tìm thiết bị" từ một thiết bị khác để định vị và khóa máy.</li>
+          <li>Yêu cầu nhà mạng khóa SIM.</li>
+          <li>Trình báo cảnh sát.</li>
+        </ol>
+      </div>
+    </div>
+    <ul class="emg-list">
+      <li><span class="emg-label">Cảnh sát<span class="emg-local">警察 (keisatsu)</span></span><a class="emg-num" href="tel:110" aria-label="Cảnh sát 110">110</a></li>
+      <li><span class="emg-label">Cứu hỏa / Xe cứu thương<span class="emg-local">消防・救急 (shōbō / kyūkyū)</span></span><a class="emg-num" href="tel:119" aria-label="Cứu hỏa và xe cứu thương 119">119</a></li>
+    </ul>
+    <p style="margin-top:14px">Cả hai số đều hoạt động trên toàn quốc và miễn phí. Với hộ chiếu bị mất hoặc sự cố lớn khác, đại sứ quán hoặc lãnh sự quán của nước bạn (hầu hết ở Tokyo) là nơi bạn tìm đến — hãy tra số của họ trước chuyến đi và lưu vào điện thoại.</p>
+    <div class="emg-nosim">
+      <h3>Không có SIM / không có sóng?</h3>
+      <ul>
+        <li>Cuộc gọi khẩn cấp miễn phí, và trên nhiều điện thoại, 110 và 119 hoạt động ngay cả khi không có thẻ SIM hay gói cước địa phương.</li>
+        <li>Nếu bạn không thể gọi, hãy nhờ bất kỳ ai ở gần — nhân viên ga, lễ tân khách sạn, nhân viên cửa hàng tiện lợi — gọi giúp bạn. Cho họ xem màn hình này.</li>
+        <li>Wi-Fi của sân bay, khách sạn và quán cà phê có thể mở trang này.</li>
+        <li>Lưu thẻ khẩn cấp bên dưới vào ảnh của bạn để bạn có các số này ngay cả khi không có kết nối nào cả.</li>
+      </ul>
+    </div>
+    <p class="emg-save">
+      <a class="btn btn-save" href="https://yuichiro-morimoto.github.io/rantau/emergency-jp.png" download>Lưu thẻ khẩn cấp (hình ảnh)</a>
+      <span class="cap" style="display:block">Giữ nó trong ứng dụng ảnh của bạn — hoạt động ngoại tuyến, không cần SIM.</span>
+    </p>
+    <p class="note">Số điện thoại: thông tin chính thức của chính phủ Nhật Bản (cảnh sát 110 / cứu hỏa và xe cứu thương 119, trên toàn quốc). Kiểm tra tháng 12/2026.</p>
+  </section>
+  <section id="question" aria-labelledby="question-h">
+    <h2 id="question-h">Câu hỏi về Nhật Bản</h2>
+    <div class="booking-box">
+      <p>Nếu có điều gì về du lịch Nhật Bản chưa được đề cập ở đây, hãy hỏi qua biểu mẫu. Các câu hỏi được dùng để quyết định nội dung bổ sung cho trang này. (Bản thân biểu mẫu bằng tiếng Nhật — cứ viết câu hỏi của bạn bằng tiếng Việt.)</p>
+      <a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLSfI6CfC6_WKhwnAaPkiQFoDnYqJyp2DiS-t7_hc_ntVtD770g/viewform?entry.915332069=%E6%97%A5%E6%9C%AC" target="_blank" rel="noopener">Đặt câu hỏi về Nhật Bản</a>
+    </div>
+  </section>
+</main>
+
+<a class="emg-bar" href="#emergency">🚨 Khẩn cấp</a>
+
+<footer class="site-footer">
+  <div class="site-footer-in">
+    <p class="foot-brand">RANTAU DATABASE</p>
+    <nav aria-label="Site links">
+      <a href="https://yuichiro-morimoto.github.io/">Trang chủ trang web chính thức (bản đồ thế giới)</a>
+      <a href="https://yuichiro-morimoto.github.io/rantau/">Trang chủ cơ sở dữ liệu RANTAU</a>
+      <a href="https://yuichiro-morimoto.github.io/rantau/japan/vi/">Nhật Bản (trang này)</a>
+      <a href="https://yuichiro-morimoto.github.io/rantau/vietnam/">Việt Nam</a>
+      <a href="https://yuichiro-morimoto.github.io/rantau/malaysia/">Malaysia</a>
+      <a href="https://yuichiro-morimoto.github.io/rantau/philippines/">Philippines</a>
+      <a href="https://yuichiro-morimoto.github.io/rantau/thailand/">Thái Lan</a>
+      <a href="https://yuichiro-morimoto.github.io/rantau/indonesia/">Indonesia</a>
+      <a href="https://yuichiro-morimoto.github.io/rantau/cambodia/">Campuchia</a>
+      <a href="https://yuichiro-morimoto.github.io/rantau/korea/">Hàn Quốc</a>
+      <a href="https://yuichiro-morimoto.github.io/lcc7kg/">Nanakiro (du lịch với 7 kg)</a>
+    </nav>
+    <p>Thông tin trên trang này được kiểm tra vào tháng 12/2026. Quy định thị thực, giá vé và lệ phí thay đổi thường xuyên — luôn xác nhận chi tiết mới nhất từ các nguồn chính thức có liên kết trên trang này trước khi đi.</p>
+  </div>
+</footer>
+
+</body>
+</html>
