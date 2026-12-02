@@ -246,6 +246,16 @@ body{padding-bottom:76px}
 .quick-jump a.qj-emg{border-color:var(--red);color:var(--red)}
 .quick-jump a.qj-emg:hover{background:#fdf3f2}
 
+/* ---------- visa conclusion cards (Japan page) ---------- */
+.visa-cards{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:18px 0 6px}
+.visa-card{
+  display:block;background:var(--card);border:1px solid var(--line);border-radius:12px;
+  padding:16px 18px;text-decoration:none;color:var(--ink);min-height:44px;
+}
+.visa-card:hover{border-color:var(--blue-dark)}
+.visa-card .vc-group{font-weight:800;font-size:0.875rem;color:var(--blue-dark);letter-spacing:.04em}
+.visa-card .vc-line{display:block;font-weight:700;font-size:1rem;margin-top:4px;line-height:1.6}
+
 /* ---------- fixed emergency bar (P1-1) ---------- */
 .emg-bar{
   position:fixed;left:50%;transform:translateX(-50%);bottom:14px;z-index:50;
@@ -280,7 +290,7 @@ body{padding-bottom:76px}
   .country-head{padding-top:32px}
   .conclusion{padding:20px}
   section h2{font-size:1.15625rem}
-  .link-cards,.country-grid{grid-template-columns:1fr}
+  .link-cards,.country-grid,.visa-cards{grid-template-columns:1fr}
   .booking-box{padding:20px}
   .emergency{padding:20px}
   .emg-num{font-size:1.5rem}
@@ -404,8 +414,8 @@ body{padding-bottom:76px}
       <a href="#preentry">Thị thực</a>
       <a href="#entry">Sân bay</a>
       <a href="#atm">ATM</a>
-      <a href="#stay">Nơi ở</a>
       <a href="#sim">SIM</a>
+      <a href="#stay">Nơi ở</a>
       <a href="#food">Ăn uống</a>
       <a href="#emergency" class="qj-emg">Khẩn cấp</a>
   </nav>
@@ -423,6 +433,13 @@ body{padding-bottom:76px}
   <section id="preentry" aria-labelledby="preentry-h">
     <h2 id="preentry-h">② Trước chuyến đi (thị thực và nhập cảnh)</h2>
     <p>Bạn có cần thị thực hay không hoàn toàn phụ thuộc vào quốc tịch — và đây là chỗ các chuyến đi Nhật Bản hay đổ vỡ nhất, vì ngay cả các nước láng giềng cũng thuộc những nhóm khác nhau. Tìm quốc tịch của bạn trong bảng, rồi đọc mục của nhóm mình. Mọi nội dung dưới đây được kiểm tra tháng 12/2026 từ các nguồn chính thức có liên kết ở cuối mục này.</p>
+    <nav class="visa-cards" aria-label="Kết luận thị thực theo nhóm">
+      <a class="visa-card" href="#visa-g1"><span class="vc-group">Nhóm 1</span><span class="vc-line">Miễn thị thực — 90 ngày</span></a>
+      <a class="visa-card" href="#visa-g2"><span class="vc-group">Nhóm 2</span><span class="vc-line">Miễn thị thực, lưu trú ngắn — Thái Lan 15 ngày · Brunei 30 ngày</span></a>
+      <a class="visa-card" href="#visa-g3"><span class="vc-group">Nhóm 3</span><span class="vc-line">Phải đăng ký trước — Indonesia · Qatar</span></a>
+      <a class="visa-card" href="#visa-g4"><span class="vc-group">Nhóm 4</span><span class="vc-line">JAPAN eVISA — nộp trực tuyến</span></a>
+      <a class="visa-card" href="#visa-g5"><span class="vc-group">Nhóm 5</span><span class="vc-line">Cần thị thực — nộp tại đại sứ quán hoặc lãnh sự quán</span></a>
+    </nav>
     <dl class="ess">
       <div><dt>Indonesia</dt><dd><strong>Nhóm 3 — bắt buộc đăng ký trước.</strong> 15 ngày. Cần hộ chiếu IC (hộ chiếu điện tử) và đăng ký hộ chiếu trước chuyến đi.</dd></div>
       <div><dt>Thái Lan</dt><dd><strong>Nhóm 2 — miễn thị thực 15 ngày.</strong> Cần hộ chiếu IC.</dd></div>
@@ -668,10 +685,21 @@ body{padding-bottom:76px}
     <p class="note">Số điện thoại: thông tin chính thức của chính phủ Nhật Bản (cảnh sát 110 / cứu hỏa và xe cứu thương 119, trên toàn quốc). Kiểm tra tháng 12/2026.</p>
   </section>
   <section id="question" aria-labelledby="question-h">
-    <h2 id="question-h">Câu hỏi về Nhật Bản</h2>
-    <div class="booking-box">
-      <p>Nếu có điều gì về du lịch Nhật Bản chưa được đề cập ở đây, hãy hỏi qua biểu mẫu. Các câu hỏi được dùng để quyết định nội dung bổ sung cho trang này. (Bản thân biểu mẫu bằng tiếng Nhật — cứ viết câu hỏi của bạn bằng tiếng Việt.)</p>
-      <a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLSfI6CfC6_WKhwnAaPkiQFoDnYqJyp2DiS-t7_hc_ntVtD770g/viewform?entry.915332069=%E6%97%A5%E6%9C%AC" target="_blank" rel="noopener">Đặt câu hỏi về Nhật Bản</a>
+    <h2 id="question-h">Câu hỏi, thông tin địa phương & yêu cầu</h2>
+    <p>Có ba biểu mẫu tùy theo nhu cầu của bạn. Biểu mẫu câu hỏi bằng tiếng Anh; hai biểu mẫu còn lại bằng tiếng Nhật, và cứ viết bằng tiếng Việt.</p>
+    <div class="link-cards">
+      <a class="link-card" href="https://docs.google.com/forms/d/e/1FAIpQLSdqQrAQ6Nk8TVKr-H0Det-RUOCMsBJ4S_jy21l0W4rkD0reuA/viewform" target="_blank" rel="noopener">
+        <span class="lc-title">Đặt câu hỏi</span>
+        <p class="lc-desc">Nếu có điều gì về du lịch Nhật Bản chưa được đề cập ở đây, hãy hỏi qua biểu mẫu. Các câu hỏi được dùng để quyết định nội dung bổ sung cho trang này.</p>
+      </a>
+      <a class="link-card" href="https://docs.google.com/forms/d/e/1FAIpQLSdgLXCk5-0XT47H9tyvn1JwHi-vpqzMW_DlWis5bz3hkWKInQ/viewform" target="_blank" rel="noopener">
+        <span class="lc-title">Gửi thông tin / đính chính</span>
+        <p class="lc-desc">Nếu bạn thấy điều gì đã thay đổi, hoặc có lỗi trên trang này, hãy cho chúng tôi biết qua biểu mẫu. Nếu thông tin của bạn được sử dụng, bút danh của bạn sẽ được ghi nhận là người đóng góp.</p>
+      </a>
+      <a class="link-card" href="https://forms.gle/zE4YzwwzfKtPaZGYA" target="_blank" rel="noopener">
+        <span class="lc-title">Yêu cầu quốc gia / địa điểm</span>
+        <p class="lc-desc">Yêu cầu một quốc gia hoặc địa điểm bạn muốn thấy trong cơ sở dữ liệu này. Các yêu cầu sẽ định hướng nội dung được bổ sung.</p>
+      </a>
     </div>
   </section>
 </main>
