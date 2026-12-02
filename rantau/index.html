@@ -246,6 +246,16 @@ body{padding-bottom:76px}
 .quick-jump a.qj-emg{border-color:var(--red);color:var(--red)}
 .quick-jump a.qj-emg:hover{background:#fdf3f2}
 
+/* ---------- visa conclusion cards (Japan page) ---------- */
+.visa-cards{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:18px 0 6px}
+.visa-card{
+  display:block;background:var(--card);border:1px solid var(--line);border-radius:12px;
+  padding:16px 18px;text-decoration:none;color:var(--ink);min-height:44px;
+}
+.visa-card:hover{border-color:var(--blue-dark)}
+.visa-card .vc-group{font-weight:800;font-size:0.875rem;color:var(--blue-dark);letter-spacing:.04em}
+.visa-card .vc-line{display:block;font-weight:700;font-size:1rem;margin-top:4px;line-height:1.6}
+
 /* ---------- fixed emergency bar (P1-1) ---------- */
 .emg-bar{
   position:fixed;left:50%;transform:translateX(-50%);bottom:14px;z-index:50;
@@ -280,7 +290,7 @@ body{padding-bottom:76px}
   .country-head{padding-top:32px}
   .conclusion{padding:20px}
   section h2{font-size:1.15625rem}
-  .link-cards,.country-grid{grid-template-columns:1fr}
+  .link-cards,.country-grid,.visa-cards{grid-template-columns:1fr}
   .booking-box{padding:20px}
   .emergency{padding:20px}
   .emg-num{font-size:1.5rem}
@@ -412,21 +422,6 @@ body{padding-bottom:76px}
     <p class="country-meta">日本人バックパッカーのための実地データベース。<strong>観光ではなく、サバイブするためのデータベース</strong>です。実際に旅した記録と、公式情報で確認した基礎情報をもとに、国ごとの実用情報（移動・ATM・宿・通信・食事・タブー）をまとめています。現地で困ったときにすぐ開ける、<strong>バックパッカーのお守り</strong>として使ってください。</p>
   </div>
 
-  <div class="japan-highlight" lang="en">
-    <p class="jh-kicker">FOR VISITORS TO JAPAN</p>
-    <h2 class="jh-title">Travelling to Japan?</h2>
-    <p class="jh-desc">Visa rules by nationality, the cheapest ways in from the airport, ATMs that accept foreign cards, everyday manners and emergency numbers — the minimum you need to get by in Japan, in English.</p>
-    <p class="jh-cta"><a class="btn" href="https://yuichiro-morimoto.github.io/rantau/japan/">Open the Japan guide</a></p>
-    <nav class="lang-switch" aria-label="Japan guide in other languages">
-      <span class="ls-label">Also in:</span>
-      <a href="https://yuichiro-morimoto.github.io/rantau/japan/id/">Bahasa Indonesia</a>
-      <a href="https://yuichiro-morimoto.github.io/rantau/japan/th/">ภาษาไทย</a>
-      <a href="https://yuichiro-morimoto.github.io/rantau/japan/vi/">Tiếng Việt</a>
-      <a href="https://yuichiro-morimoto.github.io/rantau/japan/km/">ភាសាខ្មែរ</a>
-    </nav>
-    <p class="jh-ja">日本を旅する外国人向けの英語ページです（各言語版もあります）。</p>
-  </div>
-
   <div class="tip-box">
     <p class="tip-title">出発前のひと手間がおすすめです</p>
     <p>出発前に各国のページを開いて、<strong>ホーム画面に追加</strong>しておくのがおすすめです。緊急連絡先は、各国ページの緊急セクションから<strong>画像でも保存</strong>できます。写真アプリに入れておけば、圏外・SIMなしでも見返せます。</p>
@@ -478,7 +473,7 @@ body{padding-bottom:76px}
       </a>
       <a class="country-card" href="https://yuichiro-morimoto.github.io/rantau/thailand/" data-search="タイ thailand ประเทศไทย tai タイランド 東南アジア とうなんあじあ">
         <span class="cc-name">タイ</span><span class="cc-en">THAILAND</span>
-        <p class="cc-desc">バンコクの移動（BTS）とATM手数料、マナー。宿・通信は2027年2月の再訪で更新予定。</p>
+        <p class="cc-desc">バンコクの移動（BTS）とATM手数料、マナー。宿・通信は公式情報ベースの暫定版を掲載中。</p>
       </a>
       <a class="country-card" href="https://yuichiro-morimoto.github.io/rantau/indonesia/" data-search="インドネシア indonesia indoneshia 東南アジア とうなんあじあ">
         <span class="cc-name">インドネシア</span><span class="cc-en">INDONESIA</span>
@@ -558,11 +553,38 @@ body{padding-bottom:76px}
     <p class="no-result" id="country-noresult" hidden>該当する国が見つかりませんでした。</p>
   </section>
 
-  <section id="request" aria-labelledby="request-h">
-    <div class="cta-box">
-      <h2 id="request-h">行ってほしい国・場所のリクエスト</h2>
-      <p>行ってほしい国や場所をリクエストできます。いただいたリクエストをもとに、このデータベースの情報を拡充していきます。</p>
-      <p style="margin-top:16px"><a class="btn" href="https://forms.gle/zE4YzwwzfKtPaZGYA" target="_blank" rel="noopener">リクエストフォームを開く</a></p>
+  <div class="japan-highlight" lang="en">
+    <p class="jh-kicker">FOR VISITORS TO JAPAN</p>
+    <h2 class="jh-title">Travelling to Japan?</h2>
+    <p class="jh-desc">Visa rules by nationality, the cheapest ways in from the airport, ATMs that accept foreign cards, everyday manners and emergency numbers — the minimum you need to get by in Japan, in English.</p>
+    <p class="jh-cta"><a class="btn" href="https://yuichiro-morimoto.github.io/rantau/japan/">Open the Japan guide</a></p>
+    <nav class="lang-switch" aria-label="Japan guide in other languages">
+      <span class="ls-label">Also in:</span>
+      <a href="https://yuichiro-morimoto.github.io/rantau/japan/id/">Bahasa Indonesia</a>
+      <a href="https://yuichiro-morimoto.github.io/rantau/japan/th/">ภาษาไทย</a>
+      <a href="https://yuichiro-morimoto.github.io/rantau/japan/vi/">Tiếng Việt</a>
+      <a href="https://yuichiro-morimoto.github.io/rantau/japan/km/">ភាសាខ្មែរ</a>
+    </nav>
+    <p class="jh-ja">日本を旅する外国人向けの英語ページです（各言語版もあります）。</p>
+  </div>
+
+  <section id="forms" aria-labelledby="forms-h">
+    <h2 id="forms-h">質問・情報提供・リクエスト</h2>
+    <p>各国について知りたいこと、現地で分かったこと、行ってほしい国・場所——用途に合わせて、3つのフォームから選んでください。</p>
+
+    <div class="link-cards">
+      <a class="link-card" href="https://docs.google.com/forms/d/e/1FAIpQLSfI6CfC6_WKhwnAaPkiQFoDnYqJyp2DiS-t7_hc_ntVtD770g/viewform" target="_blank" rel="noopener">
+        <span class="lc-title">質問する</span>
+        <p class="lc-desc">各国のページに載っていないことで知りたいことがあれば聞いてください。いただいた質問は、各国ページの追記に役立てます。</p>
+      </a>
+      <a class="link-card" href="https://docs.google.com/forms/d/e/1FAIpQLSdgLXCk5-0XT47H9tyvn1JwHi-vpqzMW_DlWis5bz3hkWKInQ/viewform" target="_blank" rel="noopener">
+        <span class="lc-title">現地情報・訂正を送る</span>
+        <p class="lc-desc">料金やルールの変更、間違いの指摘など、現地で分かったことを教えてください。採用された情報には、情報提供者のペンネームを表示します。</p>
+      </a>
+      <a class="link-card" href="https://forms.gle/zE4YzwwzfKtPaZGYA" target="_blank" rel="noopener">
+        <span class="lc-title">行ってほしい国・場所をリクエスト</span>
+        <p class="lc-desc">行ってほしい国や場所をリクエストできます。いただいたリクエストをもとに、このデータベースの情報を拡充していきます。</p>
+      </a>
     </div>
   </section>
 
@@ -573,22 +595,6 @@ body{padding-bottom:76px}
         <span class="lc-title">作者HP</span>
         <p class="lc-desc">訪問した国を地図でたどる、もりーの公式サイト</p>
       </a>
-    </div>
-  </section>
-
-  <section id="question" aria-labelledby="question-h">
-    <h2 id="question-h">国についての質問はこちら</h2>
-    <div class="booking-box">
-      <p>各国のページに載っていないことで知りたいことがあれば、フォームから聞いてください。いただいた質問は、各国ページの追記に役立てます。</p>
-      <a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLSfI6CfC6_WKhwnAaPkiQFoDnYqJyp2DiS-t7_hc_ntVtD770g/viewform" target="_blank" rel="noopener">質問フォームを開く</a>
-    </div>
-  </section>
-
-  <section id="share-info" aria-labelledby="share-info-h">
-    <h2 id="share-info-h">現地の情報を教えてください</h2>
-    <div class="booking-box">
-      <p>料金やルールの変更、間違いの指摘など、現地で分かった情報を投稿できます。採用された情報には、情報提供者のペンネームを表示します。</p>
-      <a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLSdgLXCk5-0XT47H9tyvn1JwHi-vpqzMW_DlWis5bz3hkWKInQ/viewform" target="_blank" rel="noopener">情報投稿フォームを開く</a>
     </div>
   </section>
 
