@@ -246,6 +246,16 @@ body{padding-bottom:76px}
 .quick-jump a.qj-emg{border-color:var(--red);color:var(--red)}
 .quick-jump a.qj-emg:hover{background:#fdf3f2}
 
+/* ---------- visa conclusion cards (Japan page) ---------- */
+.visa-cards{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:18px 0 6px}
+.visa-card{
+  display:block;background:var(--card);border:1px solid var(--line);border-radius:12px;
+  padding:16px 18px;text-decoration:none;color:var(--ink);min-height:44px;
+}
+.visa-card:hover{border-color:var(--blue-dark)}
+.visa-card .vc-group{font-weight:800;font-size:0.875rem;color:var(--blue-dark);letter-spacing:.04em}
+.visa-card .vc-line{display:block;font-weight:700;font-size:1rem;margin-top:4px;line-height:1.6}
+
 /* ---------- fixed emergency bar (P1-1) ---------- */
 .emg-bar{
   position:fixed;left:50%;transform:translateX(-50%);bottom:14px;z-index:50;
@@ -280,7 +290,7 @@ body{padding-bottom:76px}
   .country-head{padding-top:32px}
   .conclusion{padding:20px}
   section h2{font-size:1.15625rem}
-  .link-cards,.country-grid{grid-template-columns:1fr}
+  .link-cards,.country-grid,.visa-cards{grid-template-columns:1fr}
   .booking-box{padding:20px}
   .emergency{padding:20px}
   .emg-num{font-size:1.5rem}
@@ -404,8 +414,8 @@ body{padding-bottom:76px}
       <a href="#preentry">Visa</a>
       <a href="#entry">Airport</a>
       <a href="#atm">ATM</a>
-      <a href="#stay">Stay</a>
       <a href="#sim">SIM</a>
+      <a href="#stay">Stay</a>
       <a href="#food">Food</a>
       <a href="#emergency" class="qj-emg">Emergency</a>
   </nav>
@@ -423,6 +433,13 @@ body{padding-bottom:76px}
   <section id="preentry" aria-labelledby="preentry-h">
     <h2 id="preentry-h">② Before you go (visa & entry)</h2>
     <p>Whether you need a visa depends on your nationality — and this is where trips to Japan most often go wrong, because even neighbouring countries fall into different groups. Find your nationality in the table, then read your group's section. Everything below was checked in December 2026 against the official sources linked at the end of this section.</p>
+    <nav class="visa-cards" aria-label="Visa conclusions by group">
+      <a class="visa-card" href="#visa-g1"><span class="vc-group">Group 1</span><span class="vc-line">Visa-exempt — 90 days</span></a>
+      <a class="visa-card" href="#visa-g2"><span class="vc-group">Group 2</span><span class="vc-line">Visa-exempt, short stay — Thailand 15 days · Brunei 30 days</span></a>
+      <a class="visa-card" href="#visa-g3"><span class="vc-group">Group 3</span><span class="vc-line">Pre-registration required — Indonesia · Qatar</span></a>
+      <a class="visa-card" href="#visa-g4"><span class="vc-group">Group 4</span><span class="vc-line">JAPAN eVISA — apply online</span></a>
+      <a class="visa-card" href="#visa-g5"><span class="vc-group">Group 5</span><span class="vc-line">Visa required — apply at an embassy or consulate</span></a>
+    </nav>
     <dl class="ess">
       <div><dt>Indonesia</dt><dd><strong>Group 3 — pre-registration.</strong> 15 days. IC passport (e-passport) required, and you must register the passport in advance.</dd></div>
       <div><dt>Thailand</dt><dd><strong>Group 2 — visa-exempt, 15 days.</strong> IC passport required.</dd></div>
@@ -668,11 +685,21 @@ body{padding-bottom:76px}
     <p class="note">Numbers: official Japanese government information (police 110 / fire &amp; ambulance 119, nationwide), checked December 2026.</p>
   </section>
   <section id="question" aria-labelledby="question-h">
-    <h2 id="question-h">Questions about Japan</h2>
-    <div class="booking-box">
-      <p>If something about travelling in Japan is not covered on this page, ask via the form. Questions are used to decide what to add to this page next. (The form itself is in Japanese — writing your question in English is fine.)</p>
-      <a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLSfI6CfC6_WKhwnAaPkiQFoDnYqJyp2DiS-t7_hc_ntVtD770g/viewform?entry.915332069=%E6%97%A5%E6%9C%AC" target="_blank" rel="noopener">Ask a question about Japan</a>
-      <p style="margin-top:14px">If you spot something that has changed, or a mistake on this page, you can also <a href="https://docs.google.com/forms/d/e/1FAIpQLSdgLXCk5-0XT47H9tyvn1JwHi-vpqzMW_DlWis5bz3hkWKInQ/viewform" target="_blank" rel="noopener">share local information via the form</a>. If your information is used, your pen name will be credited as the contributor.</p>
+    <h2 id="question-h">Questions, local info & requests</h2>
+    <p>Three forms, depending on what you need. The question form is in English; the other two are in Japanese, and writing in English is fine.</p>
+    <div class="link-cards">
+      <a class="link-card" href="https://docs.google.com/forms/d/e/1FAIpQLSdqQrAQ6Nk8TVKr-H0Det-RUOCMsBJ4S_jy21l0W4rkD0reuA/viewform" target="_blank" rel="noopener">
+        <span class="lc-title">Ask a question</span>
+        <p class="lc-desc">If something about travelling in Japan is not covered on this page, ask via the form. Questions are used to decide what to add to this page next.</p>
+      </a>
+      <a class="link-card" href="https://docs.google.com/forms/d/e/1FAIpQLSdgLXCk5-0XT47H9tyvn1JwHi-vpqzMW_DlWis5bz3hkWKInQ/viewform" target="_blank" rel="noopener">
+        <span class="lc-title">Share local info / a correction</span>
+        <p class="lc-desc">If you spot something that has changed, or a mistake on this page, tell us via the form. If your information is used, your pen name will be credited as the contributor.</p>
+      </a>
+      <a class="link-card" href="https://forms.gle/zE4YzwwzfKtPaZGYA" target="_blank" rel="noopener">
+        <span class="lc-title">Request a country or place</span>
+        <p class="lc-desc">Request a country or place you would like to see covered. Requests guide what gets added to this database next.</p>
+      </a>
     </div>
   </section>
 </main>
