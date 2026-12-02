@@ -246,6 +246,16 @@ body{padding-bottom:76px}
 .quick-jump a.qj-emg{border-color:var(--red);color:var(--red)}
 .quick-jump a.qj-emg:hover{background:#fdf3f2}
 
+/* ---------- visa conclusion cards (Japan page) ---------- */
+.visa-cards{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:18px 0 6px}
+.visa-card{
+  display:block;background:var(--card);border:1px solid var(--line);border-radius:12px;
+  padding:16px 18px;text-decoration:none;color:var(--ink);min-height:44px;
+}
+.visa-card:hover{border-color:var(--blue-dark)}
+.visa-card .vc-group{font-weight:800;font-size:0.875rem;color:var(--blue-dark);letter-spacing:.04em}
+.visa-card .vc-line{display:block;font-weight:700;font-size:1rem;margin-top:4px;line-height:1.6}
+
 /* ---------- fixed emergency bar (P1-1) ---------- */
 .emg-bar{
   position:fixed;left:50%;transform:translateX(-50%);bottom:14px;z-index:50;
@@ -280,7 +290,7 @@ body{padding-bottom:76px}
   .country-head{padding-top:32px}
   .conclusion{padding:20px}
   section h2{font-size:1.15625rem}
-  .link-cards,.country-grid{grid-template-columns:1fr}
+  .link-cards,.country-grid,.visa-cards{grid-template-columns:1fr}
   .booking-box{padding:20px}
   .emergency{padding:20px}
   .emg-num{font-size:1.5rem}
@@ -404,8 +414,8 @@ body{padding-bottom:76px}
       <a href="#preentry">ទិដ្ឋាការ</a>
       <a href="#entry">អាកាសយានដ្ឋាន</a>
       <a href="#atm">ATM</a>
-      <a href="#stay">កន្លែងស្នាក់នៅ</a>
       <a href="#sim">ស៊ីម</a>
+      <a href="#stay">កន្លែងស្នាក់នៅ</a>
       <a href="#food">ម្ហូបអាហារ</a>
       <a href="#emergency" class="qj-emg">បន្ទាន់</a>
   </nav>
@@ -423,6 +433,13 @@ body{padding-bottom:76px}
   <section id="preentry" aria-labelledby="preentry-h">
     <h2 id="preentry-h">② មុនពេលធ្វើដំណើរ (ទិដ្ឋាការ និងការចូលប្រទេស)</h2>
     <p>ថាតើអ្នកត្រូវការទិដ្ឋាការឬអត់ គឺអាស្រ័យទាំងស្រុងលើសញ្ជាតិរបស់អ្នក — ហើយនេះជាកន្លែងដែលដំណើរទស្សនកិច្ចជប៉ុនភាគច្រើនដួលរលំ ពីព្រោះសូម្បីតែប្រទេសជិតខាងក៏ស្ថិតនៅក្នុងក្រុមផ្សេងគ្នាដែរ។ ស្វែងរកសញ្ជាតិរបស់អ្នកនៅក្នុងតារាង រួចអានផ្នែករបស់ក្រុមអ្នក។ អ្វីៗទាំងអស់ខាងក្រោមត្រូវបានត្រួតពិនិត្យនៅខែធ្នូ ឆ្នាំ២០២៦ ពីប្រភពផ្លូវការដែលមានតំណភ្ជាប់នៅចុងផ្នែកនេះ។</p>
+    <nav class="visa-cards" aria-label="សេចក្តីសន្និដ្ឋានទិដ្ឋាការតាមក្រុម">
+      <a class="visa-card" href="#visa-g1"><span class="vc-group">ក្រុមទី ១</span><span class="vc-line">លើកលែងទិដ្ឋាការ — ៩០ ថ្ងៃ</span></a>
+      <a class="visa-card" href="#visa-g2"><span class="vc-group">ក្រុមទី ២</span><span class="vc-line">លើកលែងទិដ្ឋាការ រយៈពេលខ្លី — ថៃ ១៥ ថ្ងៃ · ប្រ៊ុយណេ ៣០ ថ្ងៃ</span></a>
+      <a class="visa-card" href="#visa-g3"><span class="vc-group">ក្រុមទី ៣</span><span class="vc-line">ត្រូវចុះឈ្មោះជាមុន — ឥណ្ឌូនេស៊ី · កាតា</span></a>
+      <a class="visa-card" href="#visa-g4"><span class="vc-group">ក្រុមទី ៤</span><span class="vc-line">JAPAN eVISA — ដាក់ពាក្យតាមអ៊ីនធឺណិត</span></a>
+      <a class="visa-card" href="#visa-g5"><span class="vc-group">ក្រុមទី ៥</span><span class="vc-line">ត្រូវការទិដ្ឋាការ — ដាក់ពាក្យនៅស្ថានទូត ឬស្ថានកុងស៊ុល</span></a>
+    </nav>
     <dl class="ess">
       <div><dt>ឥណ្ឌូនេស៊ី</dt><dd><strong>ក្រុមទី ៣ — តម្រូវឲ្យចុះឈ្មោះជាមុន។</strong> ១៥ ថ្ងៃ។ ទាមទារលិខិតឆ្លងដែន IC (លិខិតឆ្លងដែនអេឡិចត្រូនិក) និងការចុះឈ្មោះលិខិតឆ្លងដែនជាមុន។</dd></div>
       <div><dt>ថៃ</dt><dd><strong>ក្រុមទី ២ — លើកលែងទិដ្ឋាការ ១៥ ថ្ងៃ។</strong> ទាមទារលិខិតឆ្លងដែន IC។</dd></div>
@@ -668,10 +685,21 @@ body{padding-bottom:76px}
     <p class="note">លេខ៖ ព័ត៌មានផ្លូវការរបស់រដ្ឋាភិបាលជប៉ុន (ប៉ូលិស 110 / អគ្គីភ័យ និងឡានពេទ្យ 119 ទូទាំងប្រទេស)។ បានត្រួតពិនិត្យ ខែធ្នូ ឆ្នាំ២០២៦។</p>
   </section>
   <section id="question" aria-labelledby="question-h">
-    <h2 id="question-h">សំណួរអំពីប្រទេសជប៉ុន</h2>
-    <div class="booking-box">
-      <p>ប្រសិនបើមានអ្វីមួយអំពីការទស្សនាប្រទេសជប៉ុនដែលមិនត្រូវបានគ្របដណ្តប់នៅទីនេះ សូមសួរតាមរយៈទម្រង់។ សំណួរត្រូវបានប្រើដើម្បីសម្រេចថាត្រូវបន្ថែមអ្វីទៅទំព័រនេះបន្ទាប់។ (ទម្រង់ខ្លួនវាជាភាសាជប៉ុន — សូមសរសេរសំណួររបស់អ្នកជាភាសាខ្មែរដោយសេរី។)</p>
-      <a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLSfI6CfC6_WKhwnAaPkiQFoDnYqJyp2DiS-t7_hc_ntVtD770g/viewform?entry.915332069=%E6%97%A5%E6%9C%AC" target="_blank" rel="noopener">សួរសំណួរអំពីប្រទេសជប៉ុន</a>
+    <h2 id="question-h">សំណួរ ព័ត៌មានក្នុងស្រុក និងសំណើ</h2>
+    <p>មានទម្រង់បី តាមតម្រូវការរបស់អ្នក។ ទម្រង់សំណួរ​ជា​ភាសាអង់គ្លេស ទម្រង់ពីរទៀតជាភាសាជប៉ុន សូមសរសេរជាភាសាខ្មែរដោយសេរី។</p>
+    <div class="link-cards">
+      <a class="link-card" href="https://docs.google.com/forms/d/e/1FAIpQLSdqQrAQ6Nk8TVKr-H0Det-RUOCMsBJ4S_jy21l0W4rkD0reuA/viewform" target="_blank" rel="noopener">
+        <span class="lc-title">សួរសំណួរ</span>
+        <p class="lc-desc">ប្រសិនបើមានអ្វីមួយអំពីការទស្សនាប្រទេសជប៉ុនដែលមិនត្រូវបានគ្របដណ្តប់នៅទីនេះ សូមសួរតាមរយៈទម្រង់។ សំណួរត្រូវបានប្រើដើម្បីសម្រេចថាត្រូវបន្ថែមអ្វីទៅទំព័រនេះបន្ទាប់។</p>
+      </a>
+      <a class="link-card" href="https://docs.google.com/forms/d/e/1FAIpQLSdgLXCk5-0XT47H9tyvn1JwHi-vpqzMW_DlWis5bz3hkWKInQ/viewform" target="_blank" rel="noopener">
+        <span class="lc-title">ផ្ញើព័ត៌មាន / ការកែតម្រូវ</span>
+        <p class="lc-desc">ប្រសិនបើអ្នកឃើញអ្វីដែលបានផ្លាស់ប្តូរ ឬកំហុសនៅលើទំព័រនេះ សូមប្រាប់យើងតាមរយៈទម្រង់។ ប្រសិនបើព័ត៌មានរបស់អ្នកត្រូវបានប្រើ ឈ្មោះប៊ិចរបស់អ្នកនឹងត្រូវបានបង្ហាញជាអ្នកចូលរួមចំណែក។</p>
+      </a>
+      <a class="link-card" href="https://forms.gle/zE4YzwwzfKtPaZGYA" target="_blank" rel="noopener">
+        <span class="lc-title">ស្នើប្រទេស / កន្លែង</span>
+        <p class="lc-desc">ស្នើប្រទេស ឬកន្លែងដែលអ្នកចង់ឃើញនៅក្នុងមូលដ្ឋានទិន្នន័យនេះ។ សំណើនឹងជាគោលការណ៍ណែនាំសម្រាប់ការបន្ថែមបន្ទាប់។</p>
+      </a>
     </div>
   </section>
 </main>
