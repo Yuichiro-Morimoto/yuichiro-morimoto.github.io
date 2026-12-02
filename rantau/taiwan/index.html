@@ -246,6 +246,16 @@ body{padding-bottom:76px}
 .quick-jump a.qj-emg{border-color:var(--red);color:var(--red)}
 .quick-jump a.qj-emg:hover{background:#fdf3f2}
 
+/* ---------- visa conclusion cards (Japan page) ---------- */
+.visa-cards{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:18px 0 6px}
+.visa-card{
+  display:block;background:var(--card);border:1px solid var(--line);border-radius:12px;
+  padding:16px 18px;text-decoration:none;color:var(--ink);min-height:44px;
+}
+.visa-card:hover{border-color:var(--blue-dark)}
+.visa-card .vc-group{font-weight:800;font-size:0.875rem;color:var(--blue-dark);letter-spacing:.04em}
+.visa-card .vc-line{display:block;font-weight:700;font-size:1rem;margin-top:4px;line-height:1.6}
+
 /* ---------- fixed emergency bar (P1-1) ---------- */
 .emg-bar{
   position:fixed;left:50%;transform:translateX(-50%);bottom:14px;z-index:50;
@@ -280,7 +290,7 @@ body{padding-bottom:76px}
   .country-head{padding-top:32px}
   .conclusion{padding:20px}
   section h2{font-size:1.15625rem}
-  .link-cards,.country-grid{grid-template-columns:1fr}
+  .link-cards,.country-grid,.visa-cards{grid-template-columns:1fr}
   .booking-box{padding:20px}
   .emergency{padding:20px}
   .emg-num{font-size:1.5rem}
@@ -374,11 +384,11 @@ body{padding-bottom:76px}
   </div>
 
   <nav class="quick-jump" aria-label="ページ内ジャンプ">
-      <a href="#preentry">入国前</a>
-      <a href="#entry">空港から市内</a>
-      <a href="#atm">現金・ATM</a>
-      <a href="#stay">宿</a>
+      <a href="#preentry">ビザ</a>
+      <a href="#entry">空港</a>
+      <a href="#atm">ATM</a>
       <a href="#sim">SIM</a>
+      <a href="#stay">宿</a>
       <a href="#food">食事</a>
       <a href="#emergency" class="qj-emg">緊急</a>
   </nav>
@@ -550,11 +560,21 @@ body{padding-bottom:76px}
     <p class="note">出典：外務省 海外安全ホームページ、日本台湾交流協会の緊急連絡先リストほか公式情報（2026年12月確認）。番号は変わることがあります。</p>
   </section>
   <section id="question" aria-labelledby="question-h">
-    <h2 id="question-h">この国について質問する</h2>
-    <div class="booking-box">
-      <p>台湾について、ページに載っていないことで知りたいことがあれば、フォームから聞いてください。いただいた質問は、ページの追記に役立てます。</p>
-      <a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLSfI6CfC6_WKhwnAaPkiQFoDnYqJyp2DiS-t7_hc_ntVtD770g/viewform?entry.915332069=%E5%8F%B0%E6%B9%BE" target="_blank" rel="noopener">台湾について質問する</a>
-      <p style="margin-top:14px">現地で分かったことや、料金・ルールの変更、間違いの指摘があれば、<a href="https://docs.google.com/forms/d/e/1FAIpQLSdgLXCk5-0XT47H9tyvn1JwHi-vpqzMW_DlWis5bz3hkWKInQ/viewform" target="_blank" rel="noopener">情報投稿フォーム</a>から教えてください。採用された情報には、情報提供者のペンネームを表示します。</p>
+    <h2 id="question-h">質問・情報提供・リクエスト</h2>
+    <p>台湾について知りたいこと、現地で分かったこと、行ってほしい場所——用途に合わせて、3つのフォームから選んでください。</p>
+    <div class="link-cards">
+      <a class="link-card" href="https://docs.google.com/forms/d/e/1FAIpQLSfI6CfC6_WKhwnAaPkiQFoDnYqJyp2DiS-t7_hc_ntVtD770g/viewform?entry.915332069=%E5%8F%B0%E6%B9%BE" target="_blank" rel="noopener">
+        <span class="lc-title">質問する</span>
+        <p class="lc-desc">台湾について、ページに載っていないことで知りたいことがあれば聞いてください。いただいた質問は、ページの追記に役立てます。</p>
+      </a>
+      <a class="link-card" href="https://docs.google.com/forms/d/e/1FAIpQLSdgLXCk5-0XT47H9tyvn1JwHi-vpqzMW_DlWis5bz3hkWKInQ/viewform" target="_blank" rel="noopener">
+        <span class="lc-title">現地情報・訂正を送る</span>
+        <p class="lc-desc">料金やルールの変更、間違いの指摘など、現地で分かったことを教えてください。採用された情報には、情報提供者のペンネームを表示します。</p>
+      </a>
+      <a class="link-card" href="https://forms.gle/zE4YzwwzfKtPaZGYA" target="_blank" rel="noopener">
+        <span class="lc-title">行ってほしい国・場所をリクエスト</span>
+        <p class="lc-desc">行ってほしい国や場所をリクエストできます。いただいたリクエストをもとに、このデータベースの情報を拡充していきます。</p>
+      </a>
     </div>
   </section>
 </main>
