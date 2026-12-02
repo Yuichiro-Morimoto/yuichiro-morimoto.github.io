@@ -246,6 +246,16 @@ body{padding-bottom:76px}
 .quick-jump a.qj-emg{border-color:var(--red);color:var(--red)}
 .quick-jump a.qj-emg:hover{background:#fdf3f2}
 
+/* ---------- visa conclusion cards (Japan page) ---------- */
+.visa-cards{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:18px 0 6px}
+.visa-card{
+  display:block;background:var(--card);border:1px solid var(--line);border-radius:12px;
+  padding:16px 18px;text-decoration:none;color:var(--ink);min-height:44px;
+}
+.visa-card:hover{border-color:var(--blue-dark)}
+.visa-card .vc-group{font-weight:800;font-size:0.875rem;color:var(--blue-dark);letter-spacing:.04em}
+.visa-card .vc-line{display:block;font-weight:700;font-size:1rem;margin-top:4px;line-height:1.6}
+
 /* ---------- fixed emergency bar (P1-1) ---------- */
 .emg-bar{
   position:fixed;left:50%;transform:translateX(-50%);bottom:14px;z-index:50;
@@ -280,7 +290,7 @@ body{padding-bottom:76px}
   .country-head{padding-top:32px}
   .conclusion{padding:20px}
   section h2{font-size:1.15625rem}
-  .link-cards,.country-grid{grid-template-columns:1fr}
+  .link-cards,.country-grid,.visa-cards{grid-template-columns:1fr}
   .booking-box{padding:20px}
   .emergency{padding:20px}
   .emg-num{font-size:1.5rem}
@@ -404,8 +414,8 @@ body{padding-bottom:76px}
       <a href="#preentry">Visa</a>
       <a href="#entry">Bandara</a>
       <a href="#atm">ATM</a>
-      <a href="#stay">Penginapan</a>
       <a href="#sim">SIM</a>
+      <a href="#stay">Penginapan</a>
       <a href="#food">Makanan</a>
       <a href="#emergency" class="qj-emg">Darurat</a>
   </nav>
@@ -423,6 +433,13 @@ body{padding-bottom:76px}
   <section id="preentry" aria-labelledby="preentry-h">
     <h2 id="preentry-h">② Sebelum berangkat (visa & masuk)</h2>
     <p>Perlu tidaknya visa bergantung pada kewarganegaraan Anda — dan di sinilah perjalanan ke Jepang paling sering bermasalah, karena negara-negara yang bertetangga pun bisa masuk kelompok yang berbeda. Temukan kewarganegaraan Anda di tabel, lalu baca bagian kelompok Anda. Semua isi di bawah ini diperiksa pada Desember 2026 berdasarkan sumber resmi yang tautannya ada di akhir bagian ini.</p>
+    <nav class="visa-cards" aria-label="Kesimpulan visa per kelompok">
+      <a class="visa-card" href="#visa-g1"><span class="vc-group">Kelompok 1</span><span class="vc-line">Bebas visa — 90 hari</span></a>
+      <a class="visa-card" href="#visa-g2"><span class="vc-group">Kelompok 2</span><span class="vc-line">Bebas visa, tinggal singkat — Thailand 15 hari · Brunei 30 hari</span></a>
+      <a class="visa-card" href="#visa-g3"><span class="vc-group">Kelompok 3</span><span class="vc-line">Wajib praregistrasi — Indonesia · Qatar</span></a>
+      <a class="visa-card" href="#visa-g4"><span class="vc-group">Kelompok 4</span><span class="vc-line">JAPAN eVISA — ajukan secara online</span></a>
+      <a class="visa-card" href="#visa-g5"><span class="vc-group">Kelompok 5</span><span class="vc-line">Perlu visa — ajukan di kedutaan atau konsulat</span></a>
+    </nav>
     <dl class="ess">
       <div><dt>Indonesia</dt><dd><strong>Kelompok 3 — praregistrasi.</strong> 15 hari. Wajib paspor IC (e-paspor), dan Anda harus mendaftarkan paspor terlebih dahulu.</dd></div>
       <div><dt>Thailand</dt><dd><strong>Kelompok 2 — bebas visa, 15 hari.</strong> Wajib paspor IC.</dd></div>
@@ -668,10 +685,21 @@ body{padding-bottom:76px}
     <p class="note">Nomor: informasi resmi pemerintah Jepang (polisi 110 / pemadam kebakaran &amp; ambulans 119, berlaku di seluruh Jepang), diperiksa Desember 2026.</p>
   </section>
   <section id="question" aria-labelledby="question-h">
-    <h2 id="question-h">Pertanyaan tentang Jepang</h2>
-    <div class="booking-box">
-      <p>Jika ada hal tentang bepergian di Jepang yang belum tercakup di halaman ini, tanyakan melalui formulir. Pertanyaan digunakan untuk memutuskan apa yang akan ditambahkan ke halaman ini berikutnya. (Formulirnya sendiri berbahasa Jepang — menulis pertanyaan Anda dalam Bahasa Indonesia tidak masalah.)</p>
-      <a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLSfI6CfC6_WKhwnAaPkiQFoDnYqJyp2DiS-t7_hc_ntVtD770g/viewform?entry.915332069=%E6%97%A5%E6%9C%AC" target="_blank" rel="noopener">Ajukan pertanyaan tentang Jepang</a>
+    <h2 id="question-h">Pertanyaan, Info Lokal & Permintaan</h2>
+    <p>Ada tiga formulir, sesuai kebutuhan Anda. Formulir pertanyaan berbahasa Inggris; dua formulir lainnya berbahasa Jepang, dan menulis dalam Bahasa Indonesia tidak masalah.</p>
+    <div class="link-cards">
+      <a class="link-card" href="https://docs.google.com/forms/d/e/1FAIpQLSdqQrAQ6Nk8TVKr-H0Det-RUOCMsBJ4S_jy21l0W4rkD0reuA/viewform" target="_blank" rel="noopener">
+        <span class="lc-title">Ajukan pertanyaan</span>
+        <p class="lc-desc">Jika ada hal tentang bepergian di Jepang yang belum tercakup di halaman ini, tanyakan melalui formulir. Pertanyaan digunakan untuk memutuskan apa yang akan ditambahkan ke halaman ini berikutnya.</p>
+      </a>
+      <a class="link-card" href="https://docs.google.com/forms/d/e/1FAIpQLSdgLXCk5-0XT47H9tyvn1JwHi-vpqzMW_DlWis5bz3hkWKInQ/viewform" target="_blank" rel="noopener">
+        <span class="lc-title">Kirim info lokal / koreksi</span>
+        <p class="lc-desc">Jika Anda menemukan sesuatu yang berubah, atau kesalahan di halaman ini, beri tahu kami melalui formulir. Jika informasi Anda digunakan, nama pena Anda akan dicantumkan sebagai kontributor.</p>
+      </a>
+      <a class="link-card" href="https://forms.gle/zE4YzwwzfKtPaZGYA" target="_blank" rel="noopener">
+        <span class="lc-title">Minta negara / tempat</span>
+        <p class="lc-desc">Minta negara atau tempat yang ingin Anda lihat dibahas di database ini. Permintaan menjadi panduan untuk penambahan berikutnya.</p>
+      </a>
     </div>
   </section>
 </main>
