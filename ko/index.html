@@ -194,7 +194,7 @@ header{
 .header-in{max-width:var(--maxw);margin:0 auto;padding:18px 24px;display:flex;align-items:center;justify-content:space-between;gap:16px}
 .logo{font-weight:700;letter-spacing:.08em;font-size:16px;color:var(--text)}
 .logo img{height:48px;width:auto;display:block}
-#header-cat{pointer-events:none}
+#header-cat{pointer-events:auto;cursor:pointer}
 .logo span{color:var(--ink)}
 nav{display:flex;flex-wrap:wrap;gap:14px 28px;font-size:12.5px;letter-spacing:.08em}
 nav a{color:var(--muted)}
@@ -1163,7 +1163,7 @@ details.law-fold[open]>summary::after,details.ach-fold[open]>summary::after{cont
       <p class="fee-note">강연·등단 의뢰: 1시간 50,000엔부터 (내용에 따라 상담해 주세요)</p>
       <p class="admin-note">답변은 1주일 이내를 목표로 하고 있습니다. 청구서는 개인사업자로 발행합니다.</p>
       <p class="format-note">단독 프레젠테이션 형식의 강연은 받지 않습니다. 라디오·팟캐스트 게스트 출연은 5만 엔 미만을 포함해 요금 상담이 가능합니다.</p>
-      <p class="speaking-note">등단 실적: 제60회 『선전회의상』 그랑프리 수상 / 제61회 『선전회의상』 킥오프 이벤트 게스트 출연</p>
+      <p class="speaking-note">등단 실적: 제60회 『선전회의상』 그랑프리 수상</p>
       <p class="sample-video"><a class="btn btn-ghost" href="https://www.youtube.com/playlist?list=PLPQCtXNqXQgmcmhrh1J-ALXb5xVnrxiyw" target="_blank" rel="noopener">말하는 모습 보기 (대담 영상)</a></p>
       </div>
       <p class="advisory-note">컨설팅: 조직을 위한 단발성 상담 서비스 (시간 단위)도 제공하고 있으나, 일본어로만 진행됩니다. 자세한 내용은 <a href="/#contact">일본어 페이지</a>를 참조해 주세요.</p>
@@ -1685,10 +1685,11 @@ function wmFitDots(svg, scale){
   if(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches)return;
   var B='/images/';
   var sit=B+'logo-cat.png';
+  var loaf=B+'cat-loaf.png';
   var wash=[B+'cat-wash-1.png',B+'cat-wash-2.png',B+'cat-wash-3.png',B+'cat-wash-2.png'];
   var walk=[B+'cat-walk-1.png',B+'cat-walk-3.png',B+'cat-walk-2.png',B+'cat-walk-3.png'];
-  [sit].concat(wash,walk).forEach(function(s){var i=new Image();i.src=s;});
-  var busy=false;
+  [sit,loaf].concat(wash,walk).forEach(function(s){var i=new Image();i.src=s;});
+  var busy=false,away=false;
   function play(frames,ms,rounds,done){
     var i=0,total=frames.length*rounds;
     var t=setInterval(function(){
@@ -1696,15 +1697,16 @@ function wmFitDots(svg, scale){
       if(i>=total){clearInterval(t);img.src=sit;if(done)done();}
     },ms);
   }
-  function doWash(){ if(busy||document.hidden)return; busy=true; play(wash,210,2,function(){busy=false;}); }
+  function doWash(){ if(busy||away||document.hidden)return; busy=true; play(wash,210,2,function(){busy=false;}); }
+  function doLoaf(){ if(busy||away||document.hidden)return; busy=true; img.src=loaf; setTimeout(function(){ img.src=sit; busy=false; },7000); }
   function doWalk(){
-    if(busy||document.hidden)return; busy=true;
+    if(busy||away||document.hidden)return; busy=true;
     var inner=img.closest('.header-in');
     var maxX=Math.max(40,(inner?inner.clientWidth:320)-150);
-    var dur=Math.max(2400,maxX*10),start=null,fi=0;
+    var dur=Math.max(3600,maxX*17),start=null,fi=0;
     img.style.position='relative'; img.style.zIndex=6;
     img.src=walk[0];
-    var ft=setInterval(function(){ img.src=walk[fi%walk.length]; fi++; },150);
+    var ft=setInterval(function(){ img.src=walk[fi%walk.length]; fi++; },190);
     function go(ts){
       if(!start)start=ts; var p=Math.min((ts-start)/dur,1);
       img.style.left=(maxX*p)+'px';
@@ -1720,9 +1722,43 @@ function wmFitDots(svg, scale){
     }
     setTimeout(function(){ requestAnimationFrame(go); },380);
   }
+  function flee(){
+    if(busy||away)return; busy=true; away=true;
+    img.style.position='relative'; img.style.zIndex=6;
+    img.style.transform='scale(1.18)';
+    setTimeout(function(){
+      img.style.transform='scaleX(-1)';
+      var fi=0; img.src=walk[0];
+      var ft=setInterval(function(){ img.src=walk[fi%walk.length]; fi++; },80);
+      var start=null;
+      function out(ts){
+        if(!start)start=ts; var p=Math.min((ts-start)/550,1);
+        img.style.left=(-180*p)+'px';
+        if(p<1){ requestAnimationFrame(out); return; }
+        clearInterval(ft); img.style.visibility='hidden';
+        setTimeout(function(){
+          img.style.left='-180px'; img.style.transform=''; img.style.visibility='visible';
+          var fi2=0; img.src=walk[0];
+          var ft2=setInterval(function(){ img.src=walk[fi2%walk.length]; fi2++; },150);
+          var s2=null;
+          function come(ts){
+            if(!s2)s2=ts; var p2=Math.min((ts-s2)/1100,1);
+            img.style.left=(-180*(1-p2))+'px';
+            if(p2<1){ requestAnimationFrame(come); return; }
+            clearInterval(ft2); img.src=sit; img.style.left=''; away=false; busy=false;
+          }
+          requestAnimationFrame(come);
+        },20000);
+      }
+      requestAnimationFrame(out);
+    },260);
+  }
+  img.addEventListener('click',flee);
   setTimeout(doWash,4000);
   setInterval(doWash,11000);
   setInterval(doWalk,45000);
+  setTimeout(doLoaf,30000);
+  setInterval(doLoaf,80000);
 })();
 </script>
 </body>
