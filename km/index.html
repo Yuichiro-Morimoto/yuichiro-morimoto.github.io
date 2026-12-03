@@ -839,7 +839,6 @@ details.law-fold[open]>summary::after,details.ach-fold[open]>summary::after{cont
       <h3>គាំទ្រ RANTAU</h3>
       <p>ប្រសិនបើអ្នកចង់គាំទ្រដំណើរនេះ អ្នកអាចធ្វើបានតាមរយៈសមាជិកភាព YouTube។ ក៏មានផ្លាកសញ្ញា និងអេម៉ូជីពិសេសសម្រាប់ប្រើក្នុងមតិយោបល់ផងដែរ។</p>
       <a class="b-link" href="https://www.youtube.com/channel/UC-xLx-75XGMt-rVkqOAJu-g/join" target="_blank" rel="noopener">គាំទ្រតាមរយៈសមាជិកភាព YouTube →</a>
-      <br><a class="b-link" href="https://www.youtube.com/watch?v=YT4lFdNipJI" target="_blank" rel="noopener">គាំទ្រតាម Super Thanks →</a>
       <p class="m-price">សមាជិក YouTube: ¥490/ខែ</p>
       </div>
       <img class="illo illo-support" src="/illo-piggybank-t.png" alt="រូបភាពនៃការគាំទ្រ">
@@ -988,7 +987,7 @@ details.law-fold[open]>summary::after,details.ach-fold[open]>summary::after{cont
     <div class="sec-label">Apps</div>
     <h2 class="sec-title">កម្មវិធី</h2>
     <p class="sec-lead">កម្មវិធីវេបតូចៗសម្រាប់ជីវិតប្រចាំថ្ងៃ។ ទាំងអស់ឥតគិតថ្លៃ និងប្រើបានភ្លាមៗក្នុងកម្មវិធីរុករក។</p>
-    <div class="support-progress" style="max-width:640px"><p>វឌ្ឍនភាពគម្រោងគាំទ្រកម្មវិធី<br>គោលដៅ៖ $25 (ការចុះឈ្មោះអ្នកអភិវឌ្ឍន៍ Google Play)<br>ការគាំទ្របច្ចុប្បន្ន៖ មិនទាន់មាន — ទើបតែចាប់ផ្តើម។<br>អ្នកគាំទ្រ (ឈ្មោះប៊ិច)៖ —</p></div>
+    <div class="support-progress" style="max-width:640px"><p>គម្រោងគាំទ្រកម្មវិធី — សម្រេចគោលដៅ!<br>គោលដៅ៖ $25 (ការចុះឈ្មោះអ្នកអភិវឌ្ឍន៍ Google Play)<br>បានទទួល៖ Super Thanks ¥11,800 (ពី @Matz_Shuhei)<br>ការប្រមូលបានបញ្ចប់។ សូមអរគុណ!</p></div>
     <div class="book-grid">
       <div class="book">
         <div class="b-tag">COFFEE</div>
@@ -1686,9 +1685,10 @@ function wmFitDots(svg, scale){
   var B='/images/';
   var sit=B+'logo-cat.png';
   var loaf=B+'cat-loaf.png';
+  var startle=B+'cat-startle.png';
   var wash=[B+'cat-wash-1.png',B+'cat-wash-2.png',B+'cat-wash-3.png',B+'cat-wash-2.png'];
   var walk=[B+'cat-walk-1.png',B+'cat-walk-3.png',B+'cat-walk-2.png',B+'cat-walk-3.png'];
-  [sit,loaf].concat(wash,walk).forEach(function(s){var i=new Image();i.src=s;});
+  [sit,loaf,startle].concat(wash,walk).forEach(function(s){var i=new Image();i.src=s;});
   var busy=false,away=false;
   function play(frames,ms,rounds,done){
     var i=0,total=frames.length*rounds;
@@ -1725,6 +1725,7 @@ function wmFitDots(svg, scale){
   function flee(){
     if(busy||away)return; busy=true; away=true;
     img.style.position='relative'; img.style.zIndex=6;
+    img.src=startle;
     img.style.transform='scale(1.18)';
     setTimeout(function(){
       img.style.transform='scaleX(-1)';
