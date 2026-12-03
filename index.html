@@ -890,7 +890,6 @@ details.law-fold[open]>summary::after,details.ach-fold[open]>summary::after{cont
       <p>旅の裏側は、YouTubeメンバーシップで。毎週土曜日に限定動画を出しています。旅費や旅動画の収益みたいな、ここだけの話も。コメントで使える限定バッジと絵文字もあります。</p>
       <a class="b-link" href="https://www.youtube.com/channel/UC-xLx-75XGMt-rVkqOAJu-g/join" target="_blank" rel="noopener">YouTubeメンバーシップで参加する →</a>
       <p class="m-price">YouTubeメンバーシップ「コーヒー1杯」月額490円</p>
-      <br><a class="b-link" href="https://www.youtube.com/watch?v=YT4lFdNipJI" target="_blank" rel="noopener">Super Thanksで支援する →</a>
       </div>
       <img class="illo illo-support" src="/illo-piggybank-t.png" alt="支援のイラスト">
     </div>
@@ -1015,7 +1014,7 @@ details.law-fold[open]>summary::after,details.ach-fold[open]>summary::after{cont
     <div class="sec-label">Apps</div>
     <h2 class="sec-title">アプリ</h2>
     <p class="sec-lead">暮らしの中でふと使える、小さなウェブアプリを作っています。いずれも無料で、ブラウザからそのまま使えます。</p>
-    <div class="support-progress" style="max-width:640px"><p>アプリ応援企画の進捗<br>目標：$25（Google Play開発者登録）<br>現在の応援：まだありません。これから集まります。<br>応援してくれた方（ペンネーム）：—</p></div>
+    <div class="support-progress" style="max-width:640px"><p>アプリ応援企画は目標達成しました<br>目標：$25（Google Play開発者登録）<br>応援：スーパーサンクス ¥11,800（@Matz_Shuhei さん）<br>募集は終了しました。ありがとうございました。</p></div>
     <div class="book-grid">
       <div class="book">
         <div class="b-tag">COFFEE</div>
@@ -2026,9 +2025,10 @@ jp:{name:"日本",
   var B='images/';
   var sit=B+'logo-cat.png';
   var loaf=B+'cat-loaf.png';
+  var startle=B+'cat-startle.png';
   var wash=[B+'cat-wash-1.png',B+'cat-wash-2.png',B+'cat-wash-3.png',B+'cat-wash-2.png'];
   var walk=[B+'cat-walk-1.png',B+'cat-walk-3.png',B+'cat-walk-2.png',B+'cat-walk-3.png'];
-  [sit,loaf].concat(wash,walk).forEach(function(s){var i=new Image();i.src=s;});
+  [sit,loaf,startle].concat(wash,walk).forEach(function(s){var i=new Image();i.src=s;});
   var busy=false,away=false;
   function play(frames,ms,rounds,done){
     var i=0,total=frames.length*rounds;
@@ -2065,6 +2065,7 @@ jp:{name:"日本",
   function flee(){
     if(busy||away)return; busy=true; away=true;
     img.style.position='relative'; img.style.zIndex=6;
+    img.src=startle;
     img.style.transform='scale(1.18)';
     setTimeout(function(){
       img.style.transform='scaleX(-1)';
