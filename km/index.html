@@ -193,11 +193,20 @@ header{
 }
 .header-in{max-width:var(--maxw);margin:0 auto;padding:18px 24px;display:flex;align-items:center;justify-content:space-between;gap:16px}
 .logo{font-weight:700;letter-spacing:.08em;font-size:16px;color:var(--text)}
+.logo img{height:48px;width:auto;display:block}
 .logo span{color:var(--ink)}
 nav{display:flex;flex-wrap:wrap;gap:14px 28px;font-size:12.5px;letter-spacing:.08em}
 nav a{color:var(--muted)}
 nav a:hover{color:var(--ink);text-decoration:none}
-@media(max-width:640px){nav{display:none}}
+.nav-toggle{display:none}
+@media(max-width:640px){
+  nav.main-nav{display:none}
+  .nav-toggle{display:flex;flex-direction:column;justify-content:center;gap:5px;width:40px;height:40px;padding:9px;background:none;border:0;cursor:pointer;margin-left:auto}
+  .nav-toggle span{display:block;height:2px;background:var(--text);border-radius:2px}
+  header.nav-open nav.main-nav{display:flex;flex-direction:column;flex-wrap:nowrap;gap:0;position:absolute;top:100%;left:0;right:0;background:rgba(255,255,255,.97);border-bottom:1px solid var(--line);padding:8px 24px 16px}
+  header.nav-open nav.main-nav a{padding:11px 0;border-bottom:1px solid var(--line);font-size:14px;color:var(--text)}
+  header.nav-open nav.main-nav a:last-child{border-bottom:0}
+}
 
 /* ---------- hero ---------- */
 .hero{
@@ -227,7 +236,7 @@ nav a:hover{color:var(--ink);text-decoration:none}
 .hobisaya-cat{width:132px;height:132px;object-fit:cover;border-radius:20px;flex:none}
 @media(max-width:640px){.hobisaya-cat{width:96px;height:96px}}
 .btn{
-  display:inline-block;padding:16px 38px;border-radius:0;font-weight:600;font-size:14px;letter-spacing:.14em;
+  display:inline-block;padding:16px 38px;border-radius:999px;font-weight:600;font-size:14px;letter-spacing:.14em;
   transition:background .2s ease,color .2s ease,box-shadow .2s ease;
 }
 .btn:hover{text-decoration:none}
@@ -697,8 +706,9 @@ details.law-fold[open]>summary::after,details.ach-fold[open]>summary::after{cont
 
 <header>
   <div class="header-in">
-    <div class="logo">もりー <span>/ Molly</span></div>
-    <nav>
+    <div class="logo"><img src="/images/logo-cat.png" alt="もりー / Molly"></div>
+    <button class="nav-toggle" type="button" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    <nav class="main-nav">
       <a href="#yobimizu">RANTAU</a>
       <a href="#hobisaya">HOBISAYA</a>
       <a href="#books">សៀវភៅ</a>
@@ -1654,5 +1664,18 @@ function wmFitDots(svg, scale){
 })();
 </script>
 
+<script>
+(function(){
+  var btn=document.querySelector('.nav-toggle'), header=document.querySelector('header');
+  if(!btn||!header)return;
+  btn.addEventListener('click',function(){
+    var open=header.classList.toggle('nav-open');
+    btn.setAttribute('aria-expanded',open?'true':'false');
+  });
+  header.querySelectorAll('nav.main-nav a').forEach(function(a){
+    a.addEventListener('click',function(){header.classList.remove('nav-open');btn.setAttribute('aria-expanded','false');});
+  });
+})();
+</script>
 </body>
 </html>
