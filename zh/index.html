@@ -839,7 +839,6 @@ details.law-fold[open]>summary::after,details.ach-fold[open]>summary::after{cont
       <h3>支持 RANTAU</h3>
       <p>若您想支持這趟旅程，歡迎透過 YouTube 會員加入。还有可在评论中使用的限定徽章和表情。</p>
       <a class="b-link" href="https://www.youtube.com/channel/UC-xLx-75XGMt-rVkqOAJu-g/join" target="_blank" rel="noopener">通過 YouTube 會員支持 →</a>
-      <br><a class="b-link" href="https://www.youtube.com/watch?v=YT4lFdNipJI" target="_blank" rel="noopener">透過 Super Thanks 支持 →</a>
       <p class="m-price">YouTube 會員：每月 490 日元</p>
       </div>
       <img class="illo illo-support" src="/illo-piggybank-t.png" alt="支持插图">
@@ -988,7 +987,7 @@ details.law-fold[open]>summary::after,details.ach-fold[open]>summary::after{cont
     <div class="sec-label">Apps</div>
     <h2 class="sec-title">应用</h2>
     <p class="sec-lead">为日常小场景做的小型网页应用。全部免费，在浏览器里就能直接使用。</p>
-    <div class="support-progress" style="max-width:640px"><p>應用程式應援企劃進度<br>目標：$25（Google Play 開發者註冊）<br>目前應援：尚無，即將開始募集。<br>應援者（筆名）：—</p></div>
+    <div class="support-progress" style="max-width:640px"><p>應用程式應援企劃——目標達成！<br>目標：$25（Google Play 開發者註冊）<br>收到：Super Thanks ¥11,800（來自 @Matz_Shuhei）<br>募集已結束，謝謝大家！</p></div>
     <div class="book-grid">
       <div class="book">
         <div class="b-tag">COFFEE</div>
@@ -1686,9 +1685,10 @@ function wmFitDots(svg, scale){
   var B='/images/';
   var sit=B+'logo-cat.png';
   var loaf=B+'cat-loaf.png';
+  var startle=B+'cat-startle.png';
   var wash=[B+'cat-wash-1.png',B+'cat-wash-2.png',B+'cat-wash-3.png',B+'cat-wash-2.png'];
   var walk=[B+'cat-walk-1.png',B+'cat-walk-3.png',B+'cat-walk-2.png',B+'cat-walk-3.png'];
-  [sit,loaf].concat(wash,walk).forEach(function(s){var i=new Image();i.src=s;});
+  [sit,loaf,startle].concat(wash,walk).forEach(function(s){var i=new Image();i.src=s;});
   var busy=false,away=false;
   function play(frames,ms,rounds,done){
     var i=0,total=frames.length*rounds;
@@ -1725,6 +1725,7 @@ function wmFitDots(svg, scale){
   function flee(){
     if(busy||away)return; busy=true; away=true;
     img.style.position='relative'; img.style.zIndex=6;
+    img.src=startle;
     img.style.transform='scale(1.18)';
     setTimeout(function(){
       img.style.transform='scaleX(-1)';
