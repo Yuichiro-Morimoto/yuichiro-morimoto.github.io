@@ -1703,6 +1703,7 @@ function wmFitDots(svg, scale){
     var maxX=Math.max(40,(inner?inner.clientWidth:320)-150);
     var dur=Math.max(2400,maxX*10),start=null,fi=0;
     img.style.position='relative'; img.style.zIndex=6;
+    img.src=walk[0];
     var ft=setInterval(function(){ img.src=walk[fi%walk.length]; fi++; },150);
     function bob(p){ return Math.sin(p*44)*1.6; }
     function go(ts){
@@ -1718,7 +1719,7 @@ function wmFitDots(svg, scale){
       if(p<1){ requestAnimationFrame(back); return; }
       clearInterval(ft); img.src=sit; img.style.left=''; img.style.transform=''; busy=false;
     }
-    requestAnimationFrame(go);
+    setTimeout(function(){ requestAnimationFrame(go); },380);
   }
   setTimeout(doWash,4000);
   setInterval(doWash,11000);
