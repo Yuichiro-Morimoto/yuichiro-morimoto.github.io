@@ -188,22 +188,22 @@ footer{border-top:1px solid var(--line);padding:26px 20px;text-align:center;colo
     var maxX=Math.max(40,(inner?inner.clientWidth:320)-150);
     var dur=Math.max(2400,maxX*10),start=null,fi=0;
     img.style.position='relative'; img.style.zIndex=6;
+    img.src=walk[0];
     var ft=setInterval(function(){ img.src=walk[fi%walk.length]; fi++; },150);
-    function bob(p){ return Math.sin(p*44)*1.6; }
     function go(ts){
       if(!start)start=ts; var p=Math.min((ts-start)/dur,1);
-      img.style.left=(maxX*p)+'px'; img.style.transform='translateY('+bob(p)+'px)';
+      img.style.left=(maxX*p)+'px';
       if(p<1){ requestAnimationFrame(go); return; }
       start=null; img.style.transform='scaleX(-1)';
       requestAnimationFrame(back);
     }
     function back(ts){
       if(!start)start=ts; var p=Math.min((ts-start)/dur,1);
-      img.style.left=(maxX*(1-p))+'px'; img.style.transform='scaleX(-1) translateY('+bob(p)+'px)';
+      img.style.left=(maxX*(1-p))+'px'; img.style.transform='scaleX(-1)';
       if(p<1){ requestAnimationFrame(back); return; }
       clearInterval(ft); img.src=sit; img.style.left=''; img.style.transform=''; busy=false;
     }
-    requestAnimationFrame(go);
+    setTimeout(function(){ requestAnimationFrame(go); },380);
   }
   setTimeout(doWash,4000);
   setInterval(doWash,11000);
