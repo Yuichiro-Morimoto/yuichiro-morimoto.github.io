@@ -194,7 +194,7 @@ header{
 .header-in{max-width:var(--maxw);margin:0 auto;padding:18px 24px;display:flex;align-items:center;justify-content:space-between;gap:16px}
 .logo{font-weight:700;letter-spacing:.08em;font-size:16px;color:var(--text)}
 .logo img{height:48px;width:auto;display:block}
-#header-cat{pointer-events:none}
+#header-cat{pointer-events:auto;cursor:pointer}
 .logo span{color:var(--ink)}
 nav{display:flex;flex-wrap:wrap;gap:14px 28px;font-size:12.5px;letter-spacing:.08em}
 nav a{color:var(--muted)}
@@ -1163,7 +1163,7 @@ details.law-fold[open]>summary::after,details.ach-fold[open]>summary::after{cont
       <p class="fee-note">ការបង្រៀន និងការនិយាយជាសាធារណៈ៖ ចាប់ពី ¥50,000 ក្នុងមួយម៉ោង (អាស្រ័យលើខ្លឹមសារ — សូមសាកសួរ)</p>
       <p class="admin-note">ខ្ញុំនឹងឆ្លើយតបក្នុងរយៈពេលមួយសប្តាហ៍។ វិក្កយបត្រចេញក្នុងនាមខ្ញុំជាអាជីវកម្មផ្ទាល់ខ្លួន។</p>
       <p class="format-note">ខ្ញុំមិនទទួលបាឋកថាតាមទម្រង់ធ្វើបទបង្ហាញតែម្នាក់ឯងទេ។ សម្រាប់ការចូលរួមជាភ្ញៀវក្នុងវិទ្យុ និងផតខាស់ តម្លៃអាចពិភាក្សាបាន — រួមទាំងក្រោម ¥50,000 ផងដែរ។</p>
-      <p class="speaking-note">កំណត់ត្រា៖ ម្ចាស់ជ័យលាភី Grand Prix នៃពានរង្វាន់ Senden Kaigi លើកទី៦០ / ភ្ញៀវក្នុងព្រឹត្តិការណ៍ចាប់ផ្តើម Senden Kaigi លើកទី៦១</p>
+      <p class="speaking-note">កំណត់ត្រា៖ ម្ចាស់ជ័យលាភី Grand Prix នៃពានរង្វាន់ Senden Kaigi លើកទី៦០</p>
       <p class="sample-video"><a class="btn btn-ghost" href="https://www.youtube.com/playlist?list=PLPQCtXNqXQgmcmhrh1J-ALXb5xVnrxiyw" target="_blank" rel="noopener">មើលខ្ញុំនិយាយ (វីដេអូសន្ទនា)</a></p>
       </div>
       <p class="advisory-note">ការប្រឹក្សា៖ ខ្ញុំក៏ផ្តល់ការប្រឹក្សាម្តងម្កាល (គិតថ្លៃតាមម៉ោង)សម្រាប់អង្គភាពផងដែរ ប៉ុន្តែជាភាសាជប៉ុនតែប៉ុណ្ណោះ។ សូមមើល <a href="/#contact">ទំព័រភាសាជប៉ុន</a> សម្រាប់ព័ត៌មានលម្អិត។</p>
@@ -1685,10 +1685,11 @@ function wmFitDots(svg, scale){
   if(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches)return;
   var B='/images/';
   var sit=B+'logo-cat.png';
+  var loaf=B+'cat-loaf.png';
   var wash=[B+'cat-wash-1.png',B+'cat-wash-2.png',B+'cat-wash-3.png',B+'cat-wash-2.png'];
   var walk=[B+'cat-walk-1.png',B+'cat-walk-3.png',B+'cat-walk-2.png',B+'cat-walk-3.png'];
-  [sit].concat(wash,walk).forEach(function(s){var i=new Image();i.src=s;});
-  var busy=false;
+  [sit,loaf].concat(wash,walk).forEach(function(s){var i=new Image();i.src=s;});
+  var busy=false,away=false;
   function play(frames,ms,rounds,done){
     var i=0,total=frames.length*rounds;
     var t=setInterval(function(){
@@ -1696,15 +1697,16 @@ function wmFitDots(svg, scale){
       if(i>=total){clearInterval(t);img.src=sit;if(done)done();}
     },ms);
   }
-  function doWash(){ if(busy||document.hidden)return; busy=true; play(wash,210,2,function(){busy=false;}); }
+  function doWash(){ if(busy||away||document.hidden)return; busy=true; play(wash,210,2,function(){busy=false;}); }
+  function doLoaf(){ if(busy||away||document.hidden)return; busy=true; img.src=loaf; setTimeout(function(){ img.src=sit; busy=false; },7000); }
   function doWalk(){
-    if(busy||document.hidden)return; busy=true;
+    if(busy||away||document.hidden)return; busy=true;
     var inner=img.closest('.header-in');
     var maxX=Math.max(40,(inner?inner.clientWidth:320)-150);
-    var dur=Math.max(2400,maxX*10),start=null,fi=0;
+    var dur=Math.max(3600,maxX*17),start=null,fi=0;
     img.style.position='relative'; img.style.zIndex=6;
     img.src=walk[0];
-    var ft=setInterval(function(){ img.src=walk[fi%walk.length]; fi++; },150);
+    var ft=setInterval(function(){ img.src=walk[fi%walk.length]; fi++; },190);
     function go(ts){
       if(!start)start=ts; var p=Math.min((ts-start)/dur,1);
       img.style.left=(maxX*p)+'px';
@@ -1720,9 +1722,43 @@ function wmFitDots(svg, scale){
     }
     setTimeout(function(){ requestAnimationFrame(go); },380);
   }
+  function flee(){
+    if(busy||away)return; busy=true; away=true;
+    img.style.position='relative'; img.style.zIndex=6;
+    img.style.transform='scale(1.18)';
+    setTimeout(function(){
+      img.style.transform='scaleX(-1)';
+      var fi=0; img.src=walk[0];
+      var ft=setInterval(function(){ img.src=walk[fi%walk.length]; fi++; },80);
+      var start=null;
+      function out(ts){
+        if(!start)start=ts; var p=Math.min((ts-start)/550,1);
+        img.style.left=(-180*p)+'px';
+        if(p<1){ requestAnimationFrame(out); return; }
+        clearInterval(ft); img.style.visibility='hidden';
+        setTimeout(function(){
+          img.style.left='-180px'; img.style.transform=''; img.style.visibility='visible';
+          var fi2=0; img.src=walk[0];
+          var ft2=setInterval(function(){ img.src=walk[fi2%walk.length]; fi2++; },150);
+          var s2=null;
+          function come(ts){
+            if(!s2)s2=ts; var p2=Math.min((ts-s2)/1100,1);
+            img.style.left=(-180*(1-p2))+'px';
+            if(p2<1){ requestAnimationFrame(come); return; }
+            clearInterval(ft2); img.src=sit; img.style.left=''; away=false; busy=false;
+          }
+          requestAnimationFrame(come);
+        },20000);
+      }
+      requestAnimationFrame(out);
+    },260);
+  }
+  img.addEventListener('click',flee);
   setTimeout(doWash,4000);
   setInterval(doWash,11000);
   setInterval(doWalk,45000);
+  setTimeout(doLoaf,30000);
+  setInterval(doLoaf,80000);
 })();
 </script>
 </body>
