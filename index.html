@@ -142,6 +142,8 @@ a{color:var(--ink);text-decoration:none}
 a:hover{text-decoration:underline;text-underline-offset:3px}
 .wrap{max-width:var(--maxw);margin:0 auto;padding:0 24px}
 section{padding:112px 0;border-top:1px solid var(--line)}
+#art{padding:64px 0 24px}
+#music{padding:24px 0 64px;border-top:none}
 .sec-label{
   font-size:11px;letter-spacing:.42em;color:var(--ink);
   font-weight:600;text-transform:uppercase;margin-bottom:14px;
@@ -520,6 +522,13 @@ html.jsa .rv.in{opacity:1;transform:none}
 .hobisaya-actions .btn{border:1px solid var(--line-dark);background:#fff;color:var(--text);box-shadow:none;padding:14px 30px}
 .hobisaya-actions .btn:hover{border-color:var(--ink);color:var(--ink);background:rgba(1,161,221,.06);box-shadow:none}
 .b-meta{font-size:12.5px;color:var(--muted);letter-spacing:.03em}
+details.law-item{border-top:1px solid var(--line-soft)}
+details.law-item>summary{cursor:pointer;font-weight:600;font-size:15px;letter-spacing:.03em;padding:11px 0;list-style:none;color:var(--ink)}
+details.law-item>summary::-webkit-details-marker{display:none}
+details.law-item>summary::after{content:" +";color:var(--muted)}
+details.law-item[open ]>summary::after{content:" -"}
+details.law-item .law-no{color:var(--blue,#01A1DD);font-weight:700;margin-right:10px;font-size:13.5px}
+details.law-item p{padding-bottom:14px}
 details.law-fold>summary,details.ach-fold>summary{cursor:pointer;color:var(--ink);font-weight:600;font-size:14.5px;letter-spacing:.05em;padding:12px 0 4px;list-style:none}
 details.law-fold>summary::-webkit-details-marker,details.ach-fold>summary::-webkit-details-marker{display:none}
 details.law-fold>summary::after,details.ach-fold>summary::after{content:" +"}
@@ -802,14 +811,13 @@ details.law-fold[open]>summary::after,details.ach-fold[open]>summary::after{cont
         <div class="career-row"><dt>2019</dt><dd>世界3大見本市ストックホルムファニチャーフェア出展</dd></div>
         <div class="career-row"><dt>2023</dt><dd>第60回「宣伝会議賞」グランプリ受賞</dd></div>
         <div class="career-row"><dt>2023</dt><dd>YouTubeで語学チャンネル「YellowPen」開始</dd></div>
-        <div class="career-row"><dt>2024</dt><dd>セブ、ベトナム初訪問</dd></div><div class="career-row"><dt>2025</dt><dd>マレーシア、バリ初訪問</dd></div><div class="career-row"><dt>2026</dt><dd>カンボジア初訪問</dd></div>
+        <div class="career-row"><dt>2024–2026</dt><dd>東南アジア各国を初訪問</dd></div>
       </dl>
     </div>
     <div class="stats">
       <div class="stat"><div class="num">500回超</div><div class="cap">ポッドキャスト「ホビサヤ」配信実績</div></div>
       <div class="stat"><div class="num">8万人超</div><div class="cap">YellowPen韓国語 登録者数</div></div>
       <div class="stat"><div class="num">12ヶ国</div><div class="cap">これまで旅した国</div></div>
-      <div class="stat"><div class="num">著書</div><div class="cap">自己啓発書2冊（英語版あり）</div></div>
     </div>
   </div>
 </section>
@@ -825,8 +833,6 @@ details.law-fold[open]>summary::after,details.ach-fold[open]>summary::after{cont
     <div class="world-map">
       <h3>訪れた都市</h3>
       <p class="wm-note">水色のドットや国名を選ぶと、その国のメモ・ベストシーズンと動画が開きます</p>
-      <p class="wm-nanakiro">荷物は7kg以内に：<a href="https://yuichiro-morimoto.github.io/lcc7kg/" target="_blank" rel="noopener">ナナキロ</a></p>
-      <p class="wm-nanakiro">行ってほしい国・場所の<a href="https://forms.gle/zE4YzwwzfKtPaZGYA" target="_blank" rel="noopener">リクエストはこちら</a>。いただいたリクエストをもとに、RANTAUデータベースの情報を拡充していきます</p>
       <div class="wm-actions"><button type="button" class="wm-expand" aria-haspopup="dialog"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.3 15.3 21 21"/><path d="M10.5 7.8v5.4M7.8 10.5h5.4"/></svg>地図を拡大</button></div>
       <svg viewBox="0 10 1000 415" role="img" aria-label="World map">
         <use href="#wm-land"></use>
@@ -895,7 +901,7 @@ details.law-fold[open]>summary::after,details.ach-fold[open]>summary::after{cont
     </div>
     <div class="letter-block">
       <h3>ホビサヤ Letter</h3>
-      <p>「ホビサヤ Letter」は週1回・無料のメールレター。今週のLAWと1週間のまとめ、もりーからの問いが届きます。</p>
+      <p>「ホビサヤ Letter」は週1回・無料のメールレター。今週のココロエと1週間のまとめ、もりーからの問いが届きます。</p>
       <p>登録すると、特典としてココロエ定義集PDF（全15の見方）が届きます。</p>
       <a class="btn btn-primary" href="https://hobisaya.beehiiv.com/" target="_blank" rel="noopener">Letterに登録する</a>
       <p class="sample-line"><a href="https://hobisaya.beehiiv.com/p/letter-2" target="_blank" rel="noopener">サンプル（#2）を読む</a></p>
@@ -928,47 +934,20 @@ details.law-fold[open]>summary::after,details.ach-fold[open]>summary::after{cont
             <h3 class="law-more">世界は「おままごと」</h3>
       <img class="illo law-illo big" src="/illo-law04-t.png" alt="『世界は「おままごと」』のイラスト">
       <p>「しまむら」より「エルメス」が高いのは、みんながそう決めたから。「どろだんご」が「カレー」になるように、世界は、互いに設定した「おままごと」の層で成り立っている</p>
-      <details class="law-fold"><summary>続きのLAWを見る</summary>
-      <h3 class="law-more">「頭が良い」という概念はない</h3>
-      <img class="illo law-illo" src="/illo-law05-t.png" alt="『「頭が良い」という概念はない』のイラスト">
-      <p>「頭が良い」を紐解くと、覚える力、応用する力、読み取る力、指す力はバラバラである。物差しが変われば評価も変わる。「頭が良い」という概念自体が幻想である</p>
-      <h3 class="law-more">平和とは凪ではなく均衡</h3>
-      <img class="illo law-illo" src="/illo-law06-t.png" alt="『平和とは凪ではなく均衡』のイラスト">
-      <p>平和とは、全てが落ち着いた「凪」ではない。世界は常に動き続けることで維持されている。いろいろな力が釣り合う「均衡」こそが、平和の及第点である</p>
-<h3 class="law-more">AでもBでもない場所がある</h3>
-      <img class="illo law-illo" src="/illo-law07-t.png" alt="『AでもBでもない場所がある』のイラスト">
-      <p>世の中は「AでなければB」と２つに分けたがるが、文系／理系のような区分は社会を回すための便宜にすぎず、本質ではない</p>
-      <h3 class="law-more">「生きる意味」より「与える影響」</h3>
-      <img class="illo law-illo" src="/illo-law08-t.png" alt="『「生きる意味」より「与える影響」』のイラスト">
-      <p>人が抱えているのは『生きる意味』ではなく、自分が周囲に与えてしまう『影響』である</p>
-      <h3 class="law-more">締め切りの数だけ作品ができる</h3>
-      <img class="illo law-illo" src="/illo-law09-t.png" alt="『締め切りの数だけ作品ができる』のイラスト">
-      <p>締め切りは、作品を「終わらせる」力。締め切りの数だけ、作品が出来上がる</p>
-      <h3 class="law-more">綺麗事は、心に余裕がある時にだけ言える</h3>
-      <img class="illo law-illo" src="/illo-law10-t.png" alt="『綺麗事は、心に余裕がある時にだけ言える』のイラスト">
-      <p>「世界が平和に」と言えるのは素敵なことです。でも、実社会は理想環境ではない。満員電車に揺られ、Suicaの残高が足りず、改札で後ろの人に舌打ちされる。その時でさえ「世界平和」と言えるか？そこが試されてると思うのです</p>
-      <h3 class="law-more">人は異なるOSを持っている</h3>
-      <img class="illo law-illo" src="/illo-law11-cat-t.png" alt="『人は異なるOSを持っている』のイラスト">
-      <p>相手のことが理解できなくても、それはOSが違うだけ、要は、文字化けを起こしているに過ぎない</p>
-      <h3 class="law-more">2割残しの法則</h3>
-      <img class="illo law-illo" src="/illo-law12-t.png" alt="『2割残しの法則』のイラスト">
-      <p>人生の「やりたくない2割」は、消してもどうせ現れる。であれば、あえて残しておくのも一手</p>
-      <h3 class="law-more">生きる意味は4種類</h3>
-      <img class="illo law-illo" src="/illo-law13-t.png" alt="『生きる意味は4種類』のイラスト">
-      <p>「生きる意味」は、由来の軸「先天／後天」と対象の軸「私個人として／人類の一員として」を掛け合わせた4象限で整理できる</p>
-    
-      <h3 class="law-more">短所には絶対値を取れ</h3>
-      <img class="illo law-illo" src="/illo-law14-cat-t.png" alt="『短所には絶対値を取れ』のイラスト">
-      <p>短所も絶対値を取れば「特徴の大きさ」に過ぎない。符号は評価する側が相対評価で勝手につけたもの。「特徴」を絶対評価する必要はない</p>
-      <h3 class="law-more">答えがある気でいると、決めつけが発生する</h3>
-      <img class="illo law-illo" src="/illo-law15-t.png" alt="『答えがある気でいると、決めつけが発生する』のイラスト">
-      <p>答えがないものに、答えがあるような感覚で挑むから、決めつけることになる</p>
-      <h3 class="law-more">人間も充電量と放電量のバランスが大事</h3>
-      <img class="illo law-illo" src="/illo-law16-t.png" alt="『人間も充電量と放電量のバランスが大事』のイラスト">
-      <p>スマホは充電しすぎると痛む。人間も同じで、充電量と放電量のバランスが取れないとストレスになる</p>
-      <h3 class="law-more">頭を下げる秒数に、本質的な価値はない</h3>
-      <img class="illo law-illo" src="/illo-law17-t.png" alt="『頭を下げる秒数に、本質的な価値はない』のイラスト">
-      <p>頭を5秒下げようが、1分下げようが、それが意味を持つのは文脈を共有している人同士だけで、本質的ではない</p>
+      <details class="law-fold"><summary>続きのココロエを見る</summary>
+      <details class="law-item"><summary><span class="law-no">05</span>「頭が良い」という概念はない</summary><img class="illo law-illo" src="/illo-law05-t.png" alt="『「頭が良い」という概念はない』のイラスト"><p>「頭が良い」を紐解くと、覚える力、応用する力、読み取る力、指す力はバラバラである。物差しが変われば評価も変わる。「頭が良い」という概念自体が幻想である</p></details>
+      <details class="law-item"><summary><span class="law-no">06</span>平和とは凪ではなく均衡</summary><img class="illo law-illo" src="/illo-law06-t.png" alt="『平和とは凪ではなく均衡』のイラスト"><p>平和とは、全てが落ち着いた「凪」ではない。世界は常に動き続けることで維持されている。いろいろな力が釣り合う「均衡」こそが、平和の及第点である</p></details>
+      <details class="law-item"><summary><span class="law-no">07</span>AでもBでもない場所がある</summary><img class="illo law-illo" src="/illo-law07-t.png" alt="『AでもBでもない場所がある』のイラスト"><p>世の中は「AでなければB」と２つに分けたがるが、文系／理系のような区分は社会を回すための便宜にすぎず、本質ではない</p></details>
+      <details class="law-item"><summary><span class="law-no">08</span>「生きる意味」より「与える影響」</summary><img class="illo law-illo" src="/illo-law08-t.png" alt="『「生きる意味」より「与える影響」』のイラスト"><p>人が抱えているのは『生きる意味』ではなく、自分が周囲に与えてしまう『影響』である</p></details>
+      <details class="law-item"><summary><span class="law-no">09</span>締め切りの数だけ作品ができる</summary><img class="illo law-illo" src="/illo-law09-t.png" alt="『締め切りの数だけ作品ができる』のイラスト"><p>締め切りは、作品を「終わらせる」力。締め切りの数だけ、作品が出来上がる</p></details>
+      <details class="law-item"><summary><span class="law-no">10</span>綺麗事は、心に余裕がある時にだけ言える</summary><img class="illo law-illo" src="/illo-law10-t.png" alt="『綺麗事は、心に余裕がある時にだけ言える』のイラスト"><p>「世界が平和に」と言えるのは素敵なことです。でも、実社会は理想環境ではない。満員電車に揺られ、Suicaの残高が足りず、改札で後ろの人に舌打ちされる。その時でさえ「世界平和」と言えるか？そこが試されてると思うのです</p></details>
+      <details class="law-item"><summary><span class="law-no">11</span>人は異なるOSを持っている</summary><img class="illo law-illo" src="/illo-law11-cat-t.png" alt="『人は異なるOSを持っている』のイラスト"><p>相手のことが理解できなくても、それはOSが違うだけ、要は、文字化けを起こしているに過ぎない</p></details>
+      <details class="law-item"><summary><span class="law-no">12</span>2割残しの法則</summary><img class="illo law-illo" src="/illo-law12-t.png" alt="『2割残しの法則』のイラスト"><p>人生の「やりたくない2割」は、消してもどうせ現れる。であれば、あえて残しておくのも一手</p></details>
+      <details class="law-item"><summary><span class="law-no">13</span>生きる意味は4種類</summary><img class="illo law-illo" src="/illo-law13-t.png" alt="『生きる意味は4種類』のイラスト"><p>「生きる意味」は、由来の軸「先天／後天」と対象の軸「私個人として／人類の一員として」を掛け合わせた4象限で整理できる</p></details>
+      <details class="law-item"><summary><span class="law-no">14</span>短所には絶対値を取れ</summary><img class="illo law-illo" src="/illo-law14-cat-t.png" alt="『短所には絶対値を取れ』のイラスト"><p>短所も絶対値を取れば「特徴の大きさ」に過ぎない。符号は評価する側が相対評価で勝手につけたもの。「特徴」を絶対評価する必要はない</p></details>
+      <details class="law-item"><summary><span class="law-no">15</span>答えがある気でいると、決めつけが発生する</summary><img class="illo law-illo" src="/illo-law15-t.png" alt="『答えがある気でいると、決めつけが発生する』のイラスト"><p>答えがないものに、答えがあるような感覚で挑むから、決めつけることになる</p></details>
+      <details class="law-item"><summary><span class="law-no">16</span>人間も充電量と放電量のバランスが大事</summary><img class="illo law-illo" src="/illo-law16-t.png" alt="『人間も充電量と放電量のバランスが大事』のイラスト"><p>スマホは充電しすぎると痛む。人間も同じで、充電量と放電量のバランスが取れないとストレスになる</p></details>
+      <details class="law-item"><summary><span class="law-no">17</span>頭を下げる秒数に、本質的な価値はない</summary><img class="illo law-illo" src="/illo-law17-t.png" alt="『頭を下げる秒数に、本質的な価値はない』のイラスト"><p>頭を5秒下げようが、1分下げようが、それが意味を持つのは文脈を共有している人同士だけで、本質的ではない</p></details>
     </details>
     </div>
   </div>
