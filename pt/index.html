@@ -194,6 +194,7 @@ header{
 .header-in{max-width:var(--maxw);margin:0 auto;padding:18px 24px;display:flex;align-items:center;justify-content:space-between;gap:16px}
 .logo{font-weight:700;letter-spacing:.08em;font-size:16px;color:var(--text)}
 .logo img{height:48px;width:auto;display:block}
+#header-cat{pointer-events:none}
 .logo span{color:var(--ink)}
 nav{display:flex;flex-wrap:wrap;gap:14px 28px;font-size:12.5px;letter-spacing:.08em}
 nav a{color:var(--muted)}
@@ -243,9 +244,9 @@ nav a:hover{color:var(--ink);text-decoration:none}
 .btn-primary{background:var(--ink);color:#fff}
 .btn-primary:hover{background:var(--ink-soft)}
 .hero .btn-primary{padding:21px 50px}
-.hero .btn-ghost{padding-top:21px;padding-bottom:21px;align-self:center}
-.btn-ghost{color:var(--text);padding-left:2px;padding-right:2px;box-shadow:inset 0 -1px 0 var(--text)}
-.btn-ghost:hover{color:var(--ink);box-shadow:inset 0 -1px 0 var(--ink)}
+.hero .btn-ghost{padding:19px 36px;align-self:center}
+.btn-ghost{color:var(--text);padding:13px 28px;border:1.5px solid var(--text);box-shadow:none;background:transparent}
+.btn-ghost:hover{color:var(--ink);border-color:var(--ink);background:#eef7fb}
 .waves{position:absolute;left:0;right:0;bottom:-4px;width:100%;height:70px;pointer-events:none}
 .waves svg{width:100%;height:100%;display:block}
 .waves svg path{fill:#e9eff7}
@@ -344,7 +345,7 @@ a:hover .app-icon{transform:translateY(-4px) scale(1.05);box-shadow:0 14px 28px 
 @media(max-width:640px){
 .hero .cta-row{margin-top:72px;gap:22px 30px}
 .hero .btn-primary{flex:1 1 100%;text-align:center;padding-left:24px;padding-right:24px}
-.hero .btn-ghost{white-space:nowrap;padding-top:8px;padding-bottom:8px}
+.hero .btn-ghost{white-space:nowrap;padding:11px 22px}
 .distill-diagram{overflow-x:auto;-webkit-overflow-scrolling:touch}
 .distill-diagram svg.distill{min-width:600px}
 .rantau-top-illo{width:150px;margin-bottom:22px}
@@ -706,7 +707,7 @@ details.law-fold[open]>summary::after,details.ach-fold[open]>summary::after{cont
 
 <header>
   <div class="header-in">
-    <div class="logo"><img src="/images/logo-cat.png" alt="もりー / Molly"></div>
+    <div class="logo"><img id="header-cat" src="/images/logo-cat.png" alt="もりー / Molly"></div>
     <button class="nav-toggle" type="button" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
     <nav class="main-nav">
       <a href="#yobimizu">RANTAU</a>
@@ -1675,6 +1676,53 @@ function wmFitDots(svg, scale){
   header.querySelectorAll('nav.main-nav a').forEach(function(a){
     a.addEventListener('click',function(){header.classList.remove('nav-open');btn.setAttribute('aria-expanded','false');});
   });
+})();
+</script>
+<script>
+(function(){
+  var img=document.getElementById('header-cat');
+  if(!img)return;
+  if(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+  var B='/images/';
+  var sit=B+'logo-cat.png';
+  var wash=[B+'cat-wash-1.png',B+'cat-wash-2.png',B+'cat-wash-3.png',B+'cat-wash-2.png'];
+  var walk=[B+'cat-walk-1.png',B+'cat-walk-3.png',B+'cat-walk-2.png',B+'cat-walk-3.png'];
+  [sit].concat(wash,walk).forEach(function(s){var i=new Image();i.src=s;});
+  var busy=false;
+  function play(frames,ms,rounds,done){
+    var i=0,total=frames.length*rounds;
+    var t=setInterval(function(){
+      img.src=frames[i%frames.length];i++;
+      if(i>=total){clearInterval(t);img.src=sit;if(done)done();}
+    },ms);
+  }
+  function doWash(){ if(busy||document.hidden)return; busy=true; play(wash,210,2,function(){busy=false;}); }
+  function doWalk(){
+    if(busy||document.hidden)return; busy=true;
+    var inner=img.closest('.header-in');
+    var maxX=Math.max(40,(inner?inner.clientWidth:320)-150);
+    var dur=Math.max(2400,maxX*10),start=null,fi=0;
+    img.style.position='relative'; img.style.zIndex=6;
+    var ft=setInterval(function(){ img.src=walk[fi%walk.length]; fi++; },150);
+    function bob(p){ return Math.sin(p*44)*1.6; }
+    function go(ts){
+      if(!start)start=ts; var p=Math.min((ts-start)/dur,1);
+      img.style.left=(maxX*p)+'px'; img.style.transform='translateY('+bob(p)+'px)';
+      if(p<1){ requestAnimationFrame(go); return; }
+      start=null; img.style.transform='scaleX(-1)';
+      requestAnimationFrame(back);
+    }
+    function back(ts){
+      if(!start)start=ts; var p=Math.min((ts-start)/dur,1);
+      img.style.left=(maxX*(1-p))+'px'; img.style.transform='scaleX(-1) translateY('+bob(p)+'px)';
+      if(p<1){ requestAnimationFrame(back); return; }
+      clearInterval(ft); img.src=sit; img.style.left=''; img.style.transform=''; busy=false;
+    }
+    requestAnimationFrame(go);
+  }
+  setTimeout(doWash,4000);
+  setInterval(doWash,11000);
+  setInterval(doWalk,45000);
 })();
 </script>
 </body>
