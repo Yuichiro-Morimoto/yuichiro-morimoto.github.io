@@ -1085,9 +1085,9 @@ details.law-fold[open]>summary::after,details.ach-fold[open]>summary::after{cont
         <h3>音楽</h3>
         <p>ギターは手弾き、他はGaragebandです</p>
         <p><a href="https://www.youtube.com/watch?v=CRaaA_H5hO4" target="_blank" rel="noopener">Maybe</a> ／ <a href="https://www.youtube.com/watch?v=iCCIdKJ0AQk" target="_blank" rel="noopener">bubble</a> ／ <a href="https://www.youtube.com/watch?v=ga8jqDqygR0" target="_blank" rel="noopener">October rain</a></p>
-        <div style="margin-top:10px;"><iframe width="320" height="180" style="max-width:100%;border:0;border-radius:8px;" src="https://www.youtube.com/embed/CRaaA_H5hO4" title="Maybe" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
-        <div style="margin-top:10px;"><iframe width="320" height="180" style="max-width:100%;border:0;border-radius:8px;" src="https://www.youtube.com/embed/iCCIdKJ0AQk" title="bubble" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
-        <div style="margin-top:10px;"><iframe width="320" height="180" style="max-width:100%;border:0;border-radius:8px;" src="https://www.youtube.com/embed/ga8jqDqygR0" title="October rain" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+        <div class="yt-facade" data-vid="CRaaA_H5hO4" role="button" aria-label="Maybeを再生" style="margin-top:10px;position:relative;width:320px;max-width:100%;aspect-ratio:16/9;border-radius:8px;overflow:hidden;cursor:pointer;background:#eee;"><img src="https://i.ytimg.com/vi/CRaaA_H5hO4/maxresdefault.jpg" alt="Maybe" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block;filter:grayscale(1);"><span style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:54px;height:38px;background:rgba(20,20,20,.72);border-radius:9px;"><span style="position:absolute;top:50%;left:50%;transform:translate(-42%,-50%);width:0;height:0;border-left:15px solid #fff;border-top:9px solid transparent;border-bottom:9px solid transparent;"></span></span></div>
+        <div class="yt-facade" data-vid="iCCIdKJ0AQk" role="button" aria-label="bubbleを再生" style="margin-top:10px;position:relative;width:320px;max-width:100%;aspect-ratio:16/9;border-radius:8px;overflow:hidden;cursor:pointer;background:#eee;"><img src="https://i.ytimg.com/vi/iCCIdKJ0AQk/maxresdefault.jpg" alt="bubble" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block;filter:grayscale(1);"><span style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:54px;height:38px;background:rgba(20,20,20,.72);border-radius:9px;"><span style="position:absolute;top:50%;left:50%;transform:translate(-42%,-50%);width:0;height:0;border-left:15px solid #fff;border-top:9px solid transparent;border-bottom:9px solid transparent;"></span></span></div>
+        <div class="yt-facade" data-vid="ga8jqDqygR0" role="button" aria-label="October rainを再生" style="margin-top:10px;position:relative;width:320px;max-width:100%;aspect-ratio:16/9;border-radius:8px;overflow:hidden;cursor:pointer;background:#eee;"><img src="https://i.ytimg.com/vi/ga8jqDqygR0/maxresdefault.jpg" alt="October rain" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block;filter:grayscale(1);"><span style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:54px;height:38px;background:rgba(20,20,20,.72);border-radius:9px;"><span style="position:absolute;top:50%;left:50%;transform:translate(-42%,-50%);width:0;height:0;border-left:15px solid #fff;border-top:9px solid transparent;border-bottom:9px solid transparent;"></span></span></div>
         <a class="b-link" href="https://www.youtube.com/playlist?list=PL0a3grFpJiXrEwKZR6JcAH6G2JrT3MY7c" target="_blank" rel="noopener">Molly's music（YouTube）→</a>
       </div>
     </div>
@@ -2045,7 +2045,7 @@ jp:{name:"日本",
     img.style.position='relative'; img.style.zIndex=6;
     img.src=walk[0];
     var ft=setInterval(function(){ img.src=walk[fi%walk.length]; fi++; },190);
-    function spd(){ return ((fi%4===1||fi%4===3)?0.5:1.0)/0.75; }
+    function spd(){ return ((fi%4===1||fi%4===3)?0.8:1.0)/0.75; }
     function go(ts){
       if(lastTs==null){ lastTs=ts; requestAnimationFrame(go); return; }
       dist+=(ts-lastTs)/dur*spd()*maxX; lastTs=ts;
@@ -2100,6 +2100,20 @@ jp:{name:"日本",
   setInterval(doWash,11000);
   setInterval(doWalk,45000);
 })();
+</script>
+
+<script>
+document.querySelectorAll('.yt-facade').forEach(function(el){
+  el.addEventListener('click',function(){
+    var f=document.createElement('iframe');
+    f.src='https://www.youtube.com/embed/'+el.getAttribute('data-vid')+'?autoplay=1&rel=0';
+    f.title=el.getAttribute('aria-label')||'';
+    f.setAttribute('allow','accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture');
+    f.setAttribute('allowfullscreen','');
+    f.style.cssText='width:100%;height:100%;border:0;display:block;';
+    el.innerHTML=''; el.style.cursor='default'; el.appendChild(f);
+  },{once:true});
+});
 </script>
 </body>
 </html>
