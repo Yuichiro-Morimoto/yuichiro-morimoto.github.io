@@ -1705,7 +1705,7 @@ function wmFitDots(svg, scale){
     img.style.position='relative'; img.style.zIndex=6;
     img.src=walk[0];
     var ft=setInterval(function(){ img.src=walk[fi%walk.length]; fi++; },190);
-    function spd(){ return ((fi%4===1||fi%4===3)?0.5:1.0)/0.75; }
+    function spd(){ return ((fi%4===1||fi%4===3)?0.8:1.0)/0.75; }
     function go(ts){
       if(lastTs==null){ lastTs=ts; requestAnimationFrame(go); return; }
       dist+=(ts-lastTs)/dur*spd()*maxX; lastTs=ts;
