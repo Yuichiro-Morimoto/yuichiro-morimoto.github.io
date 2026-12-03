@@ -2046,17 +2046,16 @@ jp:{name:"日本",
     img.style.position='relative'; img.style.zIndex=6;
     img.src=walk[0];
     var ft=setInterval(function(){ img.src=walk[fi%walk.length]; fi++; },150);
-    function bob(p){ return Math.sin(p*44)*1.6; }
     function go(ts){
       if(!start)start=ts; var p=Math.min((ts-start)/dur,1);
-      img.style.left=(maxX*p)+'px'; img.style.transform='translateY('+bob(p)+'px)';
+      img.style.left=(maxX*p)+'px';
       if(p<1){ requestAnimationFrame(go); return; }
       start=null; img.style.transform='scaleX(-1)';
       requestAnimationFrame(back);
     }
     function back(ts){
       if(!start)start=ts; var p=Math.min((ts-start)/dur,1);
-      img.style.left=(maxX*(1-p))+'px'; img.style.transform='scaleX(-1) translateY('+bob(p)+'px)';
+      img.style.left=(maxX*(1-p))+'px'; img.style.transform='scaleX(-1)';
       if(p<1){ requestAnimationFrame(back); return; }
       clearInterval(ft); img.src=sit; img.style.left=''; img.style.transform=''; busy=false;
     }
