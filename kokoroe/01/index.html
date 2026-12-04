@@ -175,7 +175,7 @@ footer{border-top:1px solid var(--line);padding:26px 20px;text-align:center;colo
   var wash=[B+'cat-wash-1.png',B+'cat-wash-2.png',B+'cat-wash-3.png',B+'cat-wash-2.png'];
   var walk=[B+'cat-walk-1.png',B+'cat-walk-2.png',B+'cat-walk-3.png',B+'cat-walk-2.png'];
   [sit,startle].concat(wash,walk).forEach(function(s){var i=new Image();i.src=s;});
-  var busy=false,away=false;
+  var busy=false,away=false,walkAnim=null;
   function play(frames,ms,rounds,done){
     var i=0,total=frames.length*rounds;
     var t=setInterval(function(){
@@ -192,8 +192,10 @@ footer{border-top:1px solid var(--line);padding:26px 20px;text-align:center;colo
     img.style.position='relative'; img.style.zIndex=6;
     img.src=walk[0];
     var ft=setInterval(function(){ img.src=walk[fi%walk.length]; fi++; },190);
+    var token={ft:ft,cancelled:false}; walkAnim=token;
     function spd(){ return ((fi%4===1||fi%4===3)?0.8:1.0)/0.75; }
     function go(ts){
+      if(token.cancelled)return;
       if(lastTs==null){ lastTs=ts; requestAnimationFrame(go); return; }
       dist+=(ts-lastTs)/dur*spd()*maxX; lastTs=ts;
       if(dist>=maxX){ img.style.left=maxX+'px'; lastTs=null; dist=maxX; img.style.transform='scaleX(-1)'; requestAnimationFrame(back); return; }
@@ -201,17 +203,22 @@ footer{border-top:1px solid var(--line);padding:26px 20px;text-align:center;colo
       requestAnimationFrame(go);
     }
     function back(ts){
+      if(token.cancelled)return;
       if(lastTs==null){ lastTs=ts; requestAnimationFrame(back); return; }
       dist-=(ts-lastTs)/dur*spd()*maxX; lastTs=ts;
       img.style.transform='scaleX(-1)';
-      if(dist<=0){ clearInterval(ft); img.src=sit; img.style.left=''; img.style.transform=''; busy=false; return; }
+      if(dist<=0){ clearInterval(ft); walkAnim=null; img.src=sit; img.style.left=''; img.style.transform=''; busy=false; return; }
       img.style.left=dist+'px';
       requestAnimationFrame(back);
     }
     setTimeout(function(){ requestAnimationFrame(go); },380);
   }
   function flee(){
-    if(busy||away)return; busy=true; away=true;
+    if(away)return;
+    if(walkAnim){ walkAnim.cancelled=true; clearInterval(walkAnim.ft); walkAnim=null; }
+    else if(busy)return;
+    busy=true; away=true;
+    var fromX=parseFloat(img.style.left)||0;
     img.style.position='relative'; img.style.zIndex=6;
     img.src=startle;
     img.style.transform='scale(1.18)';
@@ -220,9 +227,10 @@ footer{border-top:1px solid var(--line);padding:26px 20px;text-align:center;colo
       var fi=0; img.src=walk[0];
       var ft=setInterval(function(){ img.src=walk[fi%walk.length]; fi++; },80);
       var start=null;
+      var outDur=550*Math.max(1,(fromX+180)/180);
       function out(ts){
-        if(!start)start=ts; var p=Math.min((ts-start)/550,1);
-        img.style.left=(-180*p)+'px';
+        if(!start)start=ts; var p=Math.min((ts-start)/outDur,1);
+        img.style.left=(fromX+(-180-fromX)*p)+'px';
         if(p<1){ requestAnimationFrame(out); return; }
         clearInterval(ft); img.style.visibility='hidden';
         setTimeout(function(){
