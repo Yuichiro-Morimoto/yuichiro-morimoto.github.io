@@ -1,0 +1,8 @@
+# RANTAUデータベース（サブツリー用）
+# クローラーが実際に読む robots.txt はドメインルート側です。
+# このファイルはサブツリーの意図の明示として置いています。
+
+User-agent: *
+Allow: /
+
+Sitemap: https://yuichiro-morimoto.github.io/rantau/sitemap.xml
