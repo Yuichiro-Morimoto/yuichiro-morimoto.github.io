@@ -51,5 +51,6 @@ User-agent: DuckAssistBot
 Allow: /
 
 Sitemap: https://yuichiro-morimoto.github.io/sitemap.xml
+Sitemap: https://yuichiro-morimoto.github.io/rantau/sitemap.xml
 
 # AI向け要約ファイル: https://yuichiro-morimoto.github.io/llms.txt
