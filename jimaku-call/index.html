@@ -1,11 +1,265 @@
 <!DOCTYPE html>
 <html lang="ja">
 <head>
-<meta charset="utf-8">
-<title>placeholder</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>字幕を打てるビデオ通話｜耳が聞こえない親との通話に、大きな字幕を</title>
+<meta name="description" content="離れて暮らす、耳が聞こえない親とのビデオ通話に。家族がスマホで打った文字が、相手の画面に大きく表示されます。相手側は画面固定で、基本さわる必要はありません。合言葉コードで、招待した家族だけがつながります。">
+<meta property="og:type" content="website">
+<meta property="og:title" content="字幕を打てるビデオ通話">
+<meta property="og:description" content="耳が聞こえない親とのビデオ通話に、大きな字幕を打てます。家族が打った文字が、相手の画面に大きく出ます。">
+<meta property="og:image" content="icon.webp">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="icon.webp">
+<style>
+  :root{
+    --ink:#2b2b2b;
+    --sub:#5a5a5a;
+    --line:#e7e2da;
+    --bg:#fdfcfa;
+    --card:#ffffff;
+    --accent:#01A1DD;
+    --accent-soft:#eaf6fc;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  body{
+    font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans","Noto Sans JP",sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    font-size:19px;
+    line-height:1.9;
+    -webkit-text-size-adjust:100%;
+  }
+  .wrap{max-width:680px;margin:0 auto;padding:0 24px;}
+  section{padding:72px 0;}
+  h2{
+    font-size:30px;
+    line-height:1.5;
+    margin-bottom:32px;
+    letter-spacing:.02em;
+  }
+  p.lead{color:var(--sub);margin-bottom:24px;}
+
+  /* ヒーロー */
+  .hero{padding:80px 0 72px;text-align:center;}
+  .hero img.icon{
+    width:150px;height:150px;border-radius:34px;
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+    margin-bottom:36px;
+  }
+  .hero h1{
+    font-size:38px;
+    line-height:1.45;
+    margin-bottom:24px;
+    letter-spacing:.02em;
+  }
+  .hero .sub{
+    font-size:21px;
+    color:var(--sub);
+    line-height:1.9;
+    max-width:520px;
+    margin:0 auto;
+  }
+
+  /* カード */
+  .cards{display:flex;flex-direction:column;gap:20px;}
+  .card{
+    background:var(--card);
+    border:1px solid var(--line);
+    border-radius:20px;
+    padding:32px 28px;
+  }
+  .card h3{font-size:23px;margin-bottom:12px;line-height:1.6;}
+  .card p{color:var(--sub);}
+
+  /* ステップ */
+  .steps{display:flex;flex-direction:column;gap:20px;}
+  .step{
+    display:flex;gap:20px;align-items:flex-start;
+    background:var(--card);
+    border:1px solid var(--line);
+    border-radius:20px;
+    padding:28px;
+  }
+  .step .num{
+    flex:0 0 auto;
+    width:52px;height:52px;border-radius:50%;
+    background:var(--accent);color:#fff;
+    font-size:24px;font-weight:700;
+    display:flex;align-items:center;justify-content:center;
+    margin-top:4px;
+  }
+  .step h3{font-size:22px;margin-bottom:8px;line-height:1.6;}
+  .step p{color:var(--sub);}
+
+  /* 安心 */
+  .safe{background:var(--accent-soft);border-radius:24px;padding:40px 32px;}
+  .safe ul{list-style:none;}
+  .safe li{
+    font-size:20px;
+    padding:14px 0 14px 36px;
+    position:relative;
+    border-bottom:1px solid rgba(1,161,221,.15);
+  }
+  .safe li:last-child{border-bottom:none;}
+  .safe li::before{
+    content:"✓";
+    position:absolute;left:0;top:14px;
+    color:var(--accent);font-weight:700;
+  }
+  .safe li span{display:block;font-size:17px;color:var(--sub);}
+
+  /* FAQ */
+  .faq details{
+    background:var(--card);
+    border:1px solid var(--line);
+    border-radius:16px;
+    padding:24px 28px;
+    margin-bottom:16px;
+  }
+  .faq summary{
+    font-size:20px;font-weight:700;cursor:pointer;
+    line-height:1.7;
+  }
+  .faq details p{color:var(--sub);margin-top:12px;}
+
+  /* フッター */
+  footer{
+    border-top:1px solid var(--line);
+    padding:48px 0 64px;
+    text-align:center;
+    color:var(--sub);
+    font-size:16px;
+  }
+  footer .links{margin-bottom:24px;}
+  footer a{color:var(--accent);text-decoration:none;margin:0 12px;}
+  footer a:hover{text-decoration:underline;}
+
+  @media (max-width:480px){
+    body{font-size:18px;}
+    section{padding:56px 0;}
+    .hero{padding:64px 0 56px;}
+    .hero h1{font-size:32px;}
+    .hero .sub{font-size:19px;}
+    h2{font-size:26px;}
+  }
+</style>
 </head>
 <body>
-<!-- placeholder: replaced by upload -->
-</body>
-</html>html></body></title></head>
 
+  <!-- ① ヒーロー -->
+  <header class="hero">
+    <div class="wrap">
+      <img class="icon" src="icon.webp" alt="字幕を打てるビデオ通話のアイコン">
+      <h1>字幕を打てる<br>ビデオ通話</h1>
+      <p class="sub">耳が聞こえない親とのビデオ通話に、大きな字幕を打てます。</p>
+    </div>
+  </header>
+
+  <!-- ② できること -->
+  <section>
+    <div class="wrap">
+      <h2>できること</h2>
+      <div class="cards">
+        <div class="card">
+          <h3>打った文字が、大きく出ます</h3>
+          <p>家族側のスマホで文字を打つと、相手の画面に大きな字幕で表示されます。声が聞こえなくても、言いたいことがそのまま伝わります。</p>
+        </div>
+        <div class="card">
+          <h3>相手側は、さわらなくて大丈夫</h3>
+          <p>親御さんの側の画面は固定表示。ボタンを押したり、操作したりする必要は基本的にありません。置いておくだけで使えます。</p>
+        </div>
+        <div class="card">
+          <h3>合言葉コードで、すぐつながります</h3>
+          <p>つなぐときは、合言葉のコードを入れるだけ。毎回のログインや、むずかしい設定はいりません。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ③ 使い方の流れ -->
+  <section>
+    <div class="wrap">
+      <h2>使い方</h2>
+      <div class="steps">
+        <div class="step">
+          <div class="num">1</div>
+          <div>
+            <h3>合言葉を入れる</h3>
+            <p>家族で決めた合言葉コードを入れて、相手とつながります。</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="num">2</div>
+          <div>
+            <h3>電話をかける</h3>
+            <p>家族側のスマホから、大きなボタンを押して電話をかけます。</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="num">3</div>
+          <div>
+            <h3>文字を打って話す</h3>
+            <p>通話中に文字を打つと、相手の画面に大きく表示されます。顔を見ながら、字幕で会話できます。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ④ 安心ポイント -->
+  <section>
+    <div class="wrap">
+      <h2>安心して使えます</h2>
+      <div class="safe">
+        <ul>
+          <li>招待した家族だけがつながります
+            <span>合言葉を知らない人は、通話に入れません。</span>
+          </li>
+          <li>登録できる家族は3件まで
+            <span>見守る家族を決めて登録するので、知らない人が混ざりません。</span>
+          </li>
+          <li>相手側にむずかしい操作はありません
+            <span>画面は固定で、基本さわらなくてよい設計です。</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ⑤ よくある質問 -->
+  <section class="faq">
+    <div class="wrap">
+      <h2>よくある質問</h2>
+      <details>
+        <summary>親側の操作は、むずしくありませんか？</summary>
+        <p>親御さんの側は画面が固定されていて、基本的にさわる必要はありません。家族側から電話をかければ、そのまま顔を見て話せます。</p>
+      </details>
+      <details>
+        <summary>どうやって相手とつながりますか？</summary>
+        <p>家族で決めた「合言葉コード」を入れるだけです。毎回のログインやパスワード入力はいりません。</p>
+      </details>
+      <details>
+        <summary>家族は何人まで登録できますか？</summary>
+        <p>連絡先は3件まで登録できます。登録した家族だけが、通話でつながれます。</p>
+      </details>
+      <details>
+        <summary>文字はどれくらい大きく表示されますか？</summary>
+        <p>家族が打った文字は、相手の画面に大きな字幕として表示されます。遠くからでも読みやすい大きさです。</p>
+      </details>
+    </div>
+  </section>
+
+  <!-- ⑥ フッター -->
+  <footer>
+    <div class="wrap">
+      <div class="links">
+        <a href="https://yuichiro-morimoto.github.io/privacy/">プライバシーポリシー</a>
+        <a href="#">不具合の報告</a>
+      </div>
+      <p>運営：Molly（株式会社NEWPLAIN）</p>
+    </div>
+  </footer>
+
+</body>
+</html>
