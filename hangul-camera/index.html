@@ -1,11 +1,279 @@
 <!DOCTYPE html>
 <html lang="ja">
 <head>
-<meta charset="utf-8">
-<title>placeholder</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ハングルを解読するカメラ｜韓国の看板を撮ると読み方が分かります</title>
+<meta name="description" content="韓国の看板やメニューをスマホで撮るだけ。ハングルの文字を分解して、読み方と意味を表示します。登録不要・無料。写真は端末の中で処理するので外に出ません。">
+<meta property="og:type" content="website">
+<meta property="og:title" content="ハングルを解読するカメラ">
+<meta property="og:description" content="韓国の看板を撮ると、文字を分解して読み方が分かります。登録不要・無料で使えます。">
+<meta property="og:image" content="hangul-lens-icon.png">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="ハングルを解読するカメラ">
+<meta name="twitter:description" content="韓国の看板を撮ると、文字を分解して読み方が分かります。登録不要・無料で使えます。">
+<meta name="twitter:image" content="hangul-lens-icon.png">
+<link rel="icon" href="hangul-lens-icon.png">
+<style>
+  :root{
+    --ink:#33302c;
+    --ink-soft:#6b655c;
+    --bg:#faf7f2;
+    --card:#ffffff;
+    --accent:#b5541f;
+    --accent-soft:#f6e8dd;
+    --line:#e7ded2;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  body{
+    font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans","Noto Sans JP",sans-serif;
+    background:var(--bg);
+    color:var(--ink);
+    font-size:19px;
+    line-height:1.8;
+    -webkit-text-size-adjust:100%;
+  }
+  .wrap{max-width:720px;margin:0 auto;padding:0 20px;}
+  section{padding:56px 0;}
+  h2{
+    font-size:1.6rem;
+    line-height:1.4;
+    text-align:center;
+    margin-bottom:32px;
+    letter-spacing:.02em;
+  }
+  /* ヒーロー */
+  .hero{
+    text-align:center;
+    padding:64px 0 56px;
+  }
+  .hero img.icon{
+    width:150px;height:150px;
+    border-radius:32px;
+    box-shadow:0 8px 24px rgba(80,60,40,.18);
+  }
+  .hero h1{
+    font-size:2rem;
+    line-height:1.4;
+    margin:28px 0 16px;
+  }
+  .hero p.lead{
+    font-size:1.15rem;
+    color:var(--ink-soft);
+    margin-bottom:36px;
+  }
+  .btn{
+    display:inline-block;
+    background:var(--accent);
+    color:#fff;
+    font-size:1.2rem;
+    font-weight:bold;
+    text-decoration:none;
+    padding:18px 44px;
+    border-radius:999px;
+    box-shadow:0 6px 16px rgba(181,84,31,.35);
+  }
+  .btn:active{opacity:.85;}
+  .hero .note{
+    margin-top:18px;
+    font-size:.95rem;
+    color:var(--ink-soft);
+  }
+  /* ステップ */
+  .steps{display:grid;gap:20px;}
+  .step{
+    background:var(--card);
+    border:1px solid var(--line);
+    border-radius:20px;
+    padding:26px 24px;
+    display:flex;
+    gap:18px;
+    align-items:flex-start;
+  }
+  .step .num{
+    flex:0 0 auto;
+    width:52px;height:52px;
+    border-radius:50%;
+    background:var(--accent-soft);
+    color:var(--accent);
+    font-size:1.4rem;
+    font-weight:bold;
+    display:flex;align-items:center;justify-content:center;
+  }
+  .step h3{font-size:1.2rem;line-height:1.5;margin-bottom:6px;}
+  .step p{color:var(--ink-soft);font-size:1rem;}
+  /* 特徴 */
+  .features{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+  .feature-list{display:grid;gap:20px;}
+  .feature{
+    background:var(--bg);
+    border-radius:20px;
+    padding:26px 24px;
+    text-align:center;
+  }
+  .feature .emoji{font-size:2.2rem;display:block;margin-bottom:10px;}
+  .feature h3{font-size:1.2rem;margin-bottom:6px;}
+  .feature p{color:var(--ink-soft);font-size:1rem;}
+  /* 料金 */
+  .price-box{
+    background:var(--card);
+    border:1px solid var(--line);
+    border-radius:20px;
+    padding:32px 26px;
+    text-align:center;
+  }
+  .price-box .big{font-size:1.8rem;font-weight:bold;color:var(--accent);}
+  .price-box p{color:var(--ink-soft);margin-top:10px;}
+  /* FAQ */
+  .faq-item{
+    background:var(--card);
+    border:1px solid var(--line);
+    border-radius:16px;
+    padding:22px 24px;
+    margin-bottom:16px;
+  }
+  .faq-item h3{font-size:1.1rem;margin-bottom:8px;}
+  .faq-item h3::before{content:"Q. ";color:var(--accent);font-weight:bold;}
+  .faq-item p{color:var(--ink-soft);font-size:1rem;}
+  /* フッター */
+  footer{
+    border-top:1px solid var(--line);
+    padding:40px 0 56px;
+    text-align:center;
+    font-size:.95rem;
+    color:var(--ink-soft);
+  }
+  footer a{color:var(--ink-soft);}
+  footer .links{margin:14px 0;line-height:2.2;}
+  @media (max-width:480px){
+    body{font-size:18px;}
+    .hero h1{font-size:1.7rem;}
+    h2{font-size:1.4rem;}
+    .btn{width:100%;text-align:center;padding:18px 20px;}
+    .step{flex-direction:column;gap:12px;}
+  }
+</style>
 </head>
 <body>
-<!-- placeholder: replaced by upload -->
-</body>
-</html>html></body></title></head>
 
+<!-- ① ヒーロー -->
+<header class="hero">
+  <div class="wrap">
+    <img class="icon" src="hangul-lens-icon.png" alt="ハングルを解読するカメラのアイコン">
+    <h1>ハングルを解読するカメラ</h1>
+    <p class="lead">韓国の看板を撮ると、文字を分解して読み方が分かります</p>
+    <a class="btn" href="https://yuichiro-morimoto.github.io/yepen-lens/">無料で使ってみる</a>
+    <p class="note">登録はいりません。そのままブラウザで使えます。</p>
+  </div>
+</header>
+
+<!-- ② 使い方 -->
+<section>
+  <div class="wrap">
+    <h2>使い方は、かんたん4ステップ</h2>
+    <div class="steps">
+      <div class="step">
+        <div class="num">1</div>
+        <div>
+          <h3>看板を撮る</h3>
+          <p>韓国で見かけた看板やメニューを、カメラで撮影します。手持ちの写真から選ぶこともできます。</p>
+        </div>
+      </div>
+      <div class="step">
+        <div class="num">2</div>
+        <div>
+          <h3>文字を分解</h3>
+          <p>ハングルは、部品の組み合わせでできています。アプリが文字を部品ごとに分解して見せます。</p>
+        </div>
+      </div>
+      <div class="step">
+        <div class="num">3</div>
+        <div>
+          <h3>読み方を表示</h3>
+          <p>分解した部品をもとに、読み方をアルファベットで表示。ハングルが初めてでも読めるようになります。</p>
+        </div>
+      </div>
+      <div class="step">
+        <div class="num">4</div>
+        <div>
+          <h3>意味も分かる</h3>
+          <p>読み方だけでなく、言葉の意味も表示します。お店の名前やメニューの内容がその場で分かります。</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ③ 特徴 -->
+<section class="features">
+  <div class="wrap">
+    <h2>安心して使える、3つの特徴</h2>
+    <div class="feature-list">
+      <div class="feature">
+        <span class="emoji">🔒</span>
+        <h3>写真が外に出ません</h3>
+        <p>写真の読み取りは、すべてあなたのスマホの中で処理します。写真がインターネットに送られることはありません。</p>
+      </div>
+      <div class="feature">
+        <span class="emoji">📖</span>
+        <h3>辞書622語を収録</h3>
+        <p>旅行でよく出会う言葉を中心に、622語の辞書を内蔵。通信がなくても意味を調べられます。</p>
+      </div>
+      <div class="feature">
+        <span class="emoji">✨</span>
+        <h3>登録不要・無料</h3>
+        <p>アカウント登録や面倒な設定は一切なし。ページを開いて、すぐ使い始められます。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ④ 料金 -->
+<section>
+  <div class="wrap">
+    <h2>料金</h2>
+    <div class="price-box">
+      <p class="big">基本は無料です</p>
+      <p>無料でお使いいただけます（広告が表示されます）。<br>
+      広告を消したい方には、買い切りの「広告オフ」もご用意しています。一度買えば、ずっと広告なしで使えます。</p>
+    </div>
+  </div>
+</section>
+
+<!-- ⑤ よくある質問 -->
+<section style="padding-top:0;">
+  <div class="wrap">
+    <h2>よくある質問</h2>
+    <div class="faq-item">
+      <h3>本当に無料ですか？</h3>
+      <p>はい、基本の機能はすべて無料です。広告を消す「広告オフ」だけが買い切りで有料ですが、買わなくても機能は変わりません。</p>
+    </div>
+    <div class="faq-item">
+      <h3>撮った写真はどこかに送られますか？</h3>
+      <p>いいえ。文字の読み取りはスマホの中で完結します。写真がサーバーに送られることはありませんので、安心してお使いください。</p>
+    </div>
+    <div class="faq-item">
+      <h3>韓国語がまったく分からなくても使えますか？</h3>
+      <p>大丈夫です。文字を部品に分解して読み方をアルファベットで示すので、ハングルを初めて見る方でも読めるようになっています。</p>
+    </div>
+    <div class="faq-item">
+      <h3>インターネットがなくても使えますか？</h3>
+      <p>辞書はアプリに内蔵されているため、調べものの中心機能はオフラインでも動作します。海外旅行中の通信が不安定な場所でもお使いいただけます。</p>
+    </div>
+  </div>
+</section>
+
+<!-- ⑥ フッター -->
+<footer>
+  <div class="wrap">
+    <p>運営：Molly（株式会社NEWPLAIN）</p>
+    <p class="links">
+      <a href="https://yuichiro-morimoto.github.io/privacy/">プライバシーポリシー</a><br>
+      <a href="#">不具合の報告・ご意見</a>
+    </p>
+    <p>&copy; Molly（株式会社NEWPLAIN）</p>
+  </div>
+</footer>
+
+</body>
+</html>
