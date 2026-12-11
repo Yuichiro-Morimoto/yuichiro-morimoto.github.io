@@ -37,6 +37,14 @@
 - インドネシア： https://yuichiro-morimoto.github.io/rantau/indonesia/
 - カンボジア： https://yuichiro-morimoto.github.io/rantau/cambodia/
 - 韓国： https://yuichiro-morimoto.github.io/rantau/korea/
+- シンガポール： https://yuichiro-morimoto.github.io/rantau/singapore/
+- スウェーデン： https://yuichiro-morimoto.github.io/rantau/sweden/
+- インド： https://yuichiro-morimoto.github.io/rantau/india/
+- 台湾： https://yuichiro-morimoto.github.io/rantau/taiwan/
+- アメリカ： https://yuichiro-morimoto.github.io/rantau/usa/
+- 香港： https://yuichiro-morimoto.github.io/rantau/hongkong/
+- オーストラリア： https://yuichiro-morimoto.github.io/rantau/australia/
+- 中国： https://yuichiro-morimoto.github.io/rantau/china/
 - 日本（外国人旅行者向け・英語。ビザは国籍グループ別）： https://yuichiro-morimoto.github.io/rantau/japan/
 - 日本ページの言語版（インドネシア語／タイ語／ベトナム語／クメール語。内容は英語版と同一）： https://yuichiro-morimoto.github.io/rantau/japan/id/ ／ https://yuichiro-morimoto.github.io/rantau/japan/th/ ／ https://yuichiro-morimoto.github.io/rantau/japan/vi/ ／ https://yuichiro-morimoto.github.io/rantau/japan/km/
 
@@ -72,6 +80,9 @@
 19. 「悪気なく」って言った時点で、「悪いって分かってたんでしょ」になる — https://yuichiro-morimoto.github.io/kokoroe/19/
 20. こだわりは、言い換えると頑固なだけ — https://yuichiro-morimoto.github.io/kokoroe/20/
 
+- ココロエ定義集PDF版： https://yuichiro-morimoto.github.io/laws-guide.pdf
+- ココロエ一覧： https://yuichiro-morimoto.github.io/kokoroe/
+
 ## Museの活用
 
 - もりーはAIアシスタント「Muse」を制作の相方として日常的に使い、動画・書籍・アプリ・サイトの制作をスタッフ0人で回している
@@ -80,11 +91,11 @@
 
 ## アプリ
 
-- アサノネ（Dawn Atlas）：世界の朝の実録音が毎回変わるアラームアプリ https://yuichiro-morimoto.github.io/asanone/
+- 世界の朝の音で起きるアラーム（Dawn Atlas）：世界の朝の実録音が毎回変わるアラームアプリ https://yuichiro-morimoto.github.io/asanone/
 - AIもりー：ココロエをもとに白猫が相談に答える無料・登録不要のチャットアプリ https://yuichiro-morimoto.github.io/hobisaya-ai/
-- ハングルレンズ：看板の写真からハングルを分解して読みと意味を返すアプリ（2027年1月 Google Play公開予定） https://yuichiro-morimoto.github.io/yepen-lens/
-- マメ×マメ：味の好み（6軸）からコーヒー豆とブレンド比率を提案するアプリ https://yuichiro-morimoto.github.io/mamexmame/
-- オオモジ：耳の遠い高齢者との対面会話で、話した言葉を大きな文字で表示する文字起こしアプリ https://yuichiro-morimoto.github.io/big-transcribe/
+- ハングルを解読するカメラ：看板の写真からハングルを分解して読みと意味を返すアプリ（2027年1月 Google Play公開予定） https://yuichiro-morimoto.github.io/yepen-lens/
+- 好みで逆引きするコーヒーブレンダー：味の好み（6軸）からコーヒー豆とブレンド比率を提案するアプリ https://yuichiro-morimoto.github.io/mamexmame/
+- テレビ音を拾わない文字起こし：耳の遠い高齢者との対面会話で、スマホに向けて話した言葉だけを拾って大きな文字で表示する文字起こしアプリ https://yuichiro-morimoto.github.io/big-transcribe/
 - ナナキロ：7kgのパッキング管理アプリ（公式HPのアプリ一覧を参照）
 
 ## 著書
