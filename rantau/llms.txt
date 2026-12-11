@@ -1,8 +1,9 @@
 # RANTAUデータベース
 
-日本人バックパッカーのための実地情報データベース。著者のもりー（Molly）が実際に各国を旅して記録した実地メモと、公式情報で確認した基礎情報をもとに、国ごとに「空港から市内への移動」「ATM・現金の作り方（手数料の実態）」「宿エリアと選び方」「SIM・通信」「食事と水」「現地のタブー」「緊急連絡先」をまとめている。一般論の寄せ集めではなく、実際に現地で確認した情報だけを載せる方針で、価格・手数料・入国要件など変わりやすい情報には確認時点（2026年12月）を明記している。
+日本人バックパッカーのための実地情報データベース。著者のもりー（Molly）が実際に各国を旅して記録した実地メモと、公式情報で確認した基礎情報をもとに、国ごとに「空港から市内への移動」「ATM・現金の作り方（手数料の実態）」「宿エリアと選び方」「SIM・通信」「食事と水」「現地のタブー」「緊急連絡先」をまとめている。一般論の寄せ集めではなく、実際に現地で確認した情報だけを載せる方針で、価格・手数料・入国要件など変わりやすい情報には確認時点を明記している。
 
 著者: もりー（Molly） — 実際に東南アジアを中心に各国をバックパックで旅し、現地のATM手数料・移動手段・宿エリアを実地で記録している。公式サイト: https://yuichiro-morimoto.github.io/
+最終更新: 2026-12-11
 
 ## ページ一覧
 
@@ -28,15 +29,26 @@
 - 日本（ベトナム語版）: https://yuichiro-morimoto.github.io/rantau/japan/vi/
 - 日本（クメール語版）: https://yuichiro-morimoto.github.io/rantau/japan/km/
 
-## サイト全体への代表的な質問
+## 各ページのよくある質問（本文の可視FAQと同一）
+
+### トップ（国一覧）（https://yuichiro-morimoto.github.io/rantau/）
 
 Q: RANTAUデータベースとは何？
 A: 日本人バックパッカー向けの実地情報データベースです。著者のもりー（Molly）が実際に旅した記録と、公式情報で確認した基礎情報をもとに、16ヶ国について、空港から市内への移動、ATM・現金の作り方、宿エリアの選び方、SIM・通信、食事と水、現地のタブー、緊急連絡先をまとめています。価格や手数料には確認時点を明記しています。
 
-Q: RANTAUデータベースの情報はいつのもの？
-A: 2026年12月に確認・整理した情報です。価格・手数料・入国要件など変わりやすい情報には確認時点を明記しています。
+Q: ベトナムで手数料無料のATMはある？
+A: あります。VPBank（緑と赤のロゴ）は海外カードでもATM側の手数料が無料の代表格で、1回の引き出し上限は1,000万ドンが目安です。ハノイ・ノイバイ空港の国際線ターミナル（T2）1階・到着側にもあります。
 
-## ベトナム（https://yuichiro-morimoto.github.io/rantau/vietnam/）
+Q: 海外で泊まるエリアはどう選べばいい？
+A: 各国ページの「宿エリアと選び方」に、実際に泊まったエリアの特徴と価格感をまとめています。一般に、観光の中心地より少し外れたローカル寄りのエリアの方が安く、空港アクセスの良い路線沿いが移動の起点にしやすいです。
+
+Q: 日本の旅行情報は英語で読める？
+A: はい。日本ページは日本を旅する外国人向けに英語で書かれていて、インドネシア語・タイ語・ベトナム語・クメール語版もあります。国籍別のビザ要件、空港からの最安移動、海外カードが使えるATM、緊急連絡先をまとめています。
+
+Q: RANTAUデータベースの情報はいつのもの？
+A: 2026年12月に確認・整理した情報です。価格・手数料・入国要件など変わりやすい情報には確認時点を明記しています。出発前には、各ページからリンクしている公式情報もあわせてご確認ください。
+
+### ベトナム（https://yuichiro-morimoto.github.io/rantau/vietnam/）
 
 Q: ベトナムの空港から市内へはどうやって移動する？
 A: 都市によって違います。ホーチミンは空港から市内まで徒歩でも行ける距離感です。ハノイはGrabが確実ですが、市バスも空港に乗り入れていて、市内から空港へは市バスを使いました。ダナンは比較的近いものの、基本はGrabです。帰りの便の日は、余裕を持って早めに空港へ向かうのが安心です。
@@ -62,7 +74,7 @@ A: 初めてなら旧市街（ホアンキエム湖の北側）が定番で、�
 Q: ダナン空港からホイアンへはどう行く？
 A: ホイアンに空港はないので、ダナン空港から向かいます。約30kmで、Grabなら40〜50分・25万〜35万ドン程度です。安く行くなら公共バス1番で3万ドン・60〜90分ほどです。（Web調査・2026年12月時点）
 
-## マレーシア（https://yuichiro-morimoto.github.io/rantau/malaysia/）
+### マレーシア（https://yuichiro-morimoto.github.io/rantau/malaysia/）
 
 Q: マレーシアの空港から市内へ一番安く移動するには？
 A: 空港からはバスが便利です。各社がバスを出しているので、時間が合うものをその場でスマホで取るのが実用的でした。予約時に座席指定のような表示が出ますが、守られないことも多く、乗ったもん勝ちに近いので注意してください。クアラルンプール国際空港（KLIA）からKLセントラルまではバスで15リンギット前後・約75分、KLIAエクスプレスなら約28分・55リンギット前後です。（Web調査・2026年12月時点）
@@ -85,7 +97,7 @@ A: もりーが現地で使ったのはTune TalkのSIMです。旅行者向けSI
 Q: マレーシアで食事・水で気をつけることは？
 A: 水道水はそのまま飲まず、ミネラルウォーターを買うのが基本です（500mlで2リンギット前後）。飲み物の氷は工場製の筒状の氷が主流で概ね安心です。ハラールと非ハラール（豚肉・酒）の区別は厳格なので、ハラールの店に持ち込まないでください。（Web調査・2026年12月時点）
 
-## フィリピン（https://yuichiro-morimoto.github.io/rantau/philippines/）
+### フィリピン（https://yuichiro-morimoto.github.io/rantau/philippines/）
 
 Q: フィリピン（セブ）の空港から市内へはどうやって移動する？
 A: セブ空港から市内は結構遠いので、Grabが現実的です。オスロブへは市内のターミナルからバスが出ています（クーラー有り・無しの2種類があります）。帰りは路上でバスを拾いました。
@@ -102,7 +114,7 @@ A: ほとんどの旅行者は日帰りです。ジンベイザメ以外に何�
 Q: フィリピンの水・食事で気をつけることは？
 A: 水道水は飲みませんでしたが、それでもお腹を壊したことがあります（帰国後も長引くレベルでした）。体感では「1段階ハイレベルな行き先」です。水と食事には、他の東南アジアの国より一段強く気をつけてください。
 
-## タイ（https://yuichiro-morimoto.github.io/rantau/thailand/）
+### タイ（https://yuichiro-morimoto.github.io/rantau/thailand/）
 
 Q: タイ（バンコク）の移動手段は？
 A: バンコクの市内移動は電車（BTS）が軸になります。空港からは、スワンナプームならエアポート・レールリンク（パヤータイまで45バーツ）、ドンムアンならSRTレッドライン（33バーツ）かエアポートバス（30〜50バーツ）が公式情報ベースの基本ルートです。実地メモは2027年2月の再訪で確認して追記予定です。
@@ -125,7 +137,7 @@ A: 水道水は飲めません。飲まないようにしていて、お腹を�
 Q: タイ入国にビザは必要？TDAC（デジタル到着カード）とは？
 A: 結論：日本国籍の観光旅行ならビザは不要で、ビザ免除で30日まで滞在できます。ただし、入国前にTDAC（タイ・デジタル到着カード）のオンライン提出が全員必須です。TDACは、到着の72時間前（3日前）から公式サイトで提出でき、無料です。空路・陸路・海路を問わず入国のたびに必要で、紙の入国カード（TM6）に代わるものです。ビザ免除は2026年9月に60日から30日へ変更されました。30日を超える滞在には、事前にe-Visaなどで観光ビザを取得してください。出典：タイ入国管理局 TDAC公式サイト https://tdac.immigration.go.th/ 時点：2026年12月時点
 
-## インドネシア（https://yuichiro-morimoto.github.io/rantau/indonesia/）
+### インドネシア（https://yuichiro-morimoto.github.io/rantau/indonesia/）
 
 Q: インドネシア（ジョグジャカルタ・バリ）の空港から市内へはどうやって移動する？
 A: ジョグジャカルタは空港から電車で行けます。券売機で券を買いますが、駅員が優しく教えてくれたので迷いませんでした。バリは空港から歩いて市内へ行ける距離感です（バックパッカー向け）。普通の旅行者はGrabが無難だと思います。
@@ -142,7 +154,7 @@ A: 街が狭く、宿エリアの選択肢自体が少ないのが実情です�
 Q: インドネシアの食事・水で気をつけることは？
 A: 水道水は絶対に飲まないでください。かなりローカルな店にも行きましたが、お腹は壊しませんでした。名物は大豆を発酵させたテンペ。ジョグジャカルタの料理はインドネシアの中でも辛くありません。
 
-## カンボジア（https://yuichiro-morimoto.github.io/rantau/cambodia/）
+### カンボジア（https://yuichiro-morimoto.github.io/rantau/cambodia/）
 
 Q: カンボジアの空港から市内へ一番安く移動するには？
 A: プノンペンもシェムリアップも、空港からはバスが必須です。安いのが助かります。タクシーは高いので注意してください。バスの担当者がチケットを売り歩いて声をかけてくれるので、乗り場で迷うことは少ないはずです。
@@ -156,7 +168,7 @@ A: お金はリエルの出番が多い印象です。ドルだけで乗り切�
 Q: カンボジアのビザはどうやって取る？
 A: オンラインのe-VISAで事前に取れます。入国カードもオンラインで事前登録できます。
 
-## 韓国（https://yuichiro-morimoto.github.io/rantau/korea/）
+### 韓国（https://yuichiro-morimoto.github.io/rantau/korea/）
 
 Q: 韓国入国に必要な手続きは？
 A: 観光は90日までビザ免除です。K-ETA（電子渡航認証）は日本国籍が一時免除中ですが、免除は2026年12月31日までで、2027年以降は申請が必要になる可能性があります。入国申告は紙の申告書が廃止され、「e-Arrival Card」のオンライン提出が全員必須です（到着を含む3日前から提出可・無料。K-ETAを持っている人は不要）。（2026年12月確認）
@@ -173,7 +185,7 @@ A: 警察は112、消防・救急は119、観光案内・通訳は1330です。�
 Q: 韓国の宿エリアのおすすめは？
 A: 滞在が少なく、正直まだ分かりません。このデータベースは「分からないことは分からないまま書く」方針なので、次回の滞在で実地に確認してから追記します。
 
-## シンガポール（https://yuichiro-morimoto.github.io/rantau/singapore/）
+### シンガポール（https://yuichiro-morimoto.github.io/rantau/singapore/）
 
 Q: シンガポールにビザは必要？
 A: 日本国籍は30日以内の滞在ならビザ免除です（実際にもらえる滞在期間は入国審査で決まり、14〜30日と幅があります）。ただし、全員が到着前にSGアライバルカードのオンライン提出をしなければなりません（到着日を含む3日前から・無料）。パスポートの残存期間は6か月以上が必要です。（2026年12月確認）
@@ -190,7 +202,7 @@ A: チューインガムは販売・持ち込みが原則禁止です。MRT・�
 Q: シンガポールの緊急連絡先は？
 A: 警察は999、消防・救急は995です。在シンガポール日本国大使館は6235-8855です。（2026年12月確認）
 
-## スウェーデン（https://yuichiro-morimoto.github.io/rantau/sweden/）
+### スウェーデン（https://yuichiro-morimoto.github.io/rantau/sweden/）
 
 Q: スウェーデンにビザは必要？ETIASは？
 A: 日本国籍はシェンゲン協定により、180日間のうち90日までビザなしで滞在できます（他シェンゲン国の滞在と合算）。ETIAS（電子渡航認証）はまだ始まっておらず、申請も受け付けていません。当初は2026年後半の開始予定でしたが延期され、開始日は未定です。2026年12月時点では申請不要なので、お金を取る代行サイト・偽サイトにご注意ください。開始時期は変わることがあるので、出発前に公式情報を確認してください。（2026年12月確認）
@@ -204,7 +216,7 @@ A: ほぼキャッシュレスの国で、現金お断りの店も珍しくあ�
 Q: スウェーデンの緊急連絡先は？
 A: 警察・消防・救急はすべて112です。緊急でない警察への連絡は114 14、医療相談は1177です。在スウェーデン日本国大使館は08-5793-5300です。（2026年12月確認）
 
-## インド（https://yuichiro-morimoto.github.io/rantau/india/）
+### インド（https://yuichiro-morimoto.github.io/rantau/india/）
 
 Q: インドにビザは必要？どうやって取る？
 A: 観光でもビザが必要です。基本は事前のe-Visaで、到着の4日前までに政府公式サイト（indianvisaonline.gov.in）で申請します（観光用は30日・1年・5年。日本国籍の30日ビザはUS$25、4〜6月はUS$10、＋決済手数料）。日本国籍には到着ビザ（最長60日・2,000ルピー）もありますが、デリーなど6空港だけで時間がかかることもあるため、e-Visaの事前取得がおすすめです。また、到着前72時間以内にe-Arrivalカードのオンライン提出も求められます。（2026年12月確認）
@@ -221,7 +233,7 @@ A: 物の受け渡しや食事に左手を使わないこと。寺院では靴�
 Q: インドの緊急連絡先は？
 A: 警察・消防・救急の統合番号は112です（消防101・救急102の個別番号も使えます）。在インド日本国大使館（ニューデリー）は011-4610-4610です。（2026年12月確認）
 
-## 台湾（https://yuichiro-morimoto.github.io/rantau/taiwan/）
+### 台湾（https://yuichiro-morimoto.github.io/rantau/taiwan/）
 
 Q: 台湾にビザは必要？入国カードは？
 A: 観光は90日までビザ免除です。入国カードは2025年10月から紙が廃止され、オンラインのTWAC（Taiwan Arrival Card）の提出が必須です（到着日を含む7日前から登録可・無料）。（2026年12月確認）
@@ -238,7 +250,7 @@ A: MRT・駅構内での飲食は禁止で、ガムや飲み物も罰金の対�
 Q: 台湾の緊急連絡先は？
 A: 警察は110、消防・救急は119で、日本と同じ番号です。日本台湾交流協会の台北事務所は02-2713-8000、高雄事務所は07-771-4008です。（2026年12月確認）
 
-## アメリカ（https://yuichiro-morimoto.github.io/rantau/usa/）
+### アメリカ（https://yuichiro-morimoto.github.io/rantau/usa/）
 
 Q: アメリカにビザは必要？ESTAとは？
 A: 日本国籍はビザ免除プログラム（VWP）で90日以内の滞在ならビザ不要ですが、渡航前にESTA（電子渡航認証）の承認が必須です。出発の72時間前までの申請が推奨され、料金は約US$40（2026年10月以降は物価調整でUS$40.62）です。有効期間は2年間（パスポートの有効期限まで）で、申請は公式サイト（esta.cbp.dhs.gov）からのみ行ってください。（2026年12月確認）
@@ -255,7 +267,7 @@ A: レストランでは税引前料金の15〜20%が目安です。カフェの
 Q: アメリカの緊急連絡先は？
 A: 警察・消防・救急はすべて911です。在ホノルル日本国総領事館は808-543-3111です。（2026年12月確認）
 
-## 香港（https://yuichiro-morimoto.github.io/rantau/hongkong/）
+### 香港（https://yuichiro-morimoto.github.io/rantau/hongkong/）
 
 Q: 香港にビザは必要？出入境カードは？
 A: 日本国籍は90日以内の滞在なら査証免除です。紙の出入境カードも2024年10月から不要になりました。パスポートの残存期間は「滞在期間＋1か月以上」が目安とされています。（2026年12月確認）
@@ -272,7 +284,7 @@ A: MTR・バス車内での飲食は禁止で、罰金（最大HK$2,000）の対
 Q: 香港の緊急連絡先は？
 A: 警察・消防・救急はすべて999です。在香港日本国総領事館は2522-1184です。（2026年12月確認）
 
-## オーストラリア（https://yuichiro-morimoto.github.io/rantau/australia/）
+### オーストラリア（https://yuichiro-morimoto.github.io/rantau/australia/）
 
 Q: オーストラリアにビザは必要？ETAとは？
 A: 日本国籍は観光ビザそのものは不要ですが、ETA（電子渡航許可、サブクラス601）の事前取得が必須です。申請は公式アプリ「Australian ETA」からのみで、手数料はA$20です。承認まで数日かかることもあるので、早めに申請してください。機内では入国カードへの記入も必要です。（2026年12月確認）
@@ -289,7 +301,7 @@ A: プラグはOタイプ（ハの字の2ピン＋アース）で、変換アダ
 Q: オーストラリアの緊急連絡先は？
 A: 警察・消防・救急はすべて000（トリプルゼロ）です。在シドニー日本国総領事館は02-9250-1000です。（2026年12月確認）
 
-## 中国（https://yuichiro-morimoto.github.io/rantau/china/）
+### 中国（https://yuichiro-morimoto.github.io/rantau/china/）
 
 Q: 中国にビザは必要？ビザ免除はいつまで？
 A: 日本国籍（一般旅券）は、観光などで30日以内の滞在ならビザ免除です。ただしこの措置は2026年12月31日（北京時間24時）までの時限措置で、2027年以降の延長は2026年12月時点では発表されていません。出発前に、在中国日本国大使館などの公式情報で最新の扱いを必ず確認してください。
@@ -306,7 +318,7 @@ A: 上海浦東空港からは地下鉄2号線が約7元で最安です（約1�
 Q: 中国の緊急連絡先は？
 A: 共通番号はなく、警察110・救急120・消防119と分かれています。在中国日本国大使館（北京）は010-8531-9800、在上海日本国総領事館は021-5257-4766です。（2026年12月確認）
 
-## 日本（外国人向け・英語）（https://yuichiro-morimoto.github.io/rantau/japan/）
+### 日本（外国人向け・英語）（https://yuichiro-morimoto.github.io/rantau/japan/）
 
 Q: Do I need a visa to visit Japan?
 A: It depends entirely on your nationality. Japan has visa-exemption arrangements with 74 countries and regions: most receive 90 days (Group 1), Thailand receives 15 days and Brunei 30 days (Group 2), and Indonesia and Qatar must register an IC passport in advance (Group 3). Nationalities without an exemption need a visa — online through JAPAN eVISA where eligible (Group 4), or at a Japanese embassy or consulate (Group 5). Always confirm on the official MOFA exemption list before booking. (Checked December 2026.)
@@ -328,3 +340,95 @@ A: Tap water is safe to drink everywhere. Tipping does not exist in Japan — in
 
 Q: Any manners I should know?
 A: A few small ones: keep trains quiet and don't take calls on board, queue on the platform, never stick chopsticks upright in rice, wash before entering an onsen bath, never open or eat shop products before paying, and carry your trash with you — public bins are rare. The full list is in ④, 'Manners & things not to do'.
+
+### 日本（インドネシア語版）（https://yuichiro-morimoto.github.io/rantau/japan/id/）
+
+Q: Apakah saya memerlukan visa untuk berkunjung ke Jepang?
+A: Tergantung sepenuhnya pada kewarganegaraan Anda. Jepang memiliki perjanjian pembebasan visa dengan 74 negara dan wilayah: sebagian besar menerima 90 hari (Kelompok 1), Thailand menerima 15 hari dan Brunei 30 hari (Kelompok 2), dan Indonesia serta Qatar harus mendaftarkan paspor IC terlebih dahulu (Kelompok 3). Kewarganegaraan tanpa pembebasan memerlukan visa — secara online melalui JAPAN eVISA jika memenuhi syarat (Kelompok 4), atau di kedutaan besar atau konsulat Jepang (Kelompok 5). Selalu pastikan melalui daftar pembebasan resmi MOFA sebelum memesan. (Diperiksa Desember 2026.)
+
+Q: Apakah Visit Japan Web itu visa?
+A: Bukan. Visit Japan Web adalah situs web pemerintah gratis yang dikelola Digital Agency, hanya untuk prosedur kedatangan: Anda mendaftarkan paspor, penerbangan, dan deklarasi bea cukai terlebih dahulu dan menunjukkan satu kode QR di bandara. Ini tidak ada hubungannya dengan perlu tidaknya Anda visa. Tidak ada aplikasi resmi — waspadalah terhadap tiruan berbayar.
+
+Q: ATM mana di Jepang yang menerima kartu asing?
+A: ATM Seven Bank di dalam toko serba ada 7-Eleven adalah pilihan bawaan yang dapat diandalkan: menerima sebagian besar kartu luar negeri, memiliki menu berbahasa Inggris, dan tersedia sepanjang waktu. ATM Japan Post Bank juga menerima banyak kartu asing. Banyak ATM bank Jepang biasa tidak menerima kartu yang diterbitkan di luar negeri.
+
+Q: Apa cara termurah dari Bandara Narita ke Tokyo?
+A: Bus bandara murah ke area Stasiun Tokyo berharga sekitar ¥1.300, dan kereta Keisei Access Express berharga sekitar ¥1.270 menuju Asakusa dan Ueno. Narita Express dan Keisei Skyliner lebih cepat tetapi harganya dua hingga tiga kali lipat. (Harga diperiksa Desember 2026.)
+
+Q: Apa nomor darurat di Jepang?
+A: Polisi: 110. Pemadam kebakaran dan ambulans: 119. Keduanya berlaku di seluruh Jepang dan gratis untuk ditelepon, dan di banyak ponsel tetap berfungsi bahkan tanpa kartu SIM.
+
+Q: Bisakah saya minum air keran di Jepang? Perlukah saya memberi tip?
+A: Air keran aman diminum di mana pun. Memberi tip tidak ada di Jepang — di restoran, taksi, dan hotel, cukup bayar tagihan apa adanya.
+
+Q: Adakah tata krama yang perlu saya ketahui?
+A: Beberapa hal kecil: jaga ketenangan di kereta dan jangan menelepon di dalamnya, antre di peron, jangan pernah menancapkan sumpit tegak lurus di nasi, cuci badan sebelum masuk ke bak onsen, jangan pernah membuka atau memakan produk toko sebelum membayar, dan bawa sampah Anda — tempat sampah umum jarang ditemukan. Daftar lengkapnya ada di ④, 'Tata krama & hal yang tidak boleh dilakukan'.
+
+### 日本（タイ語版）（https://yuichiro-morimoto.github.io/rantau/japan/th/）
+
+Q: ฉันต้องขอวีซ่าเพื่อเที่ยวญี่ปุ่นหรือไม่?
+A: ขึ้นอยู่กับสัญชาติของคุณทั้งหมด ญี่ปุ่นมีข้อตกลงยกเว้นวีซ่ากับ 74 ประเทศและภูมิภาค ส่วนใหญ่ได้รับ 90 วัน (กลุ่ม 1) ไทยได้รับ 15 วัน และบรูไน 30 วัน (กลุ่ม 2) และอินโดนีเซียกับกาตาร์ต้องลงทะเบียนพาสปอร์ต IC ล่วงหน้า (กลุ่ม 3) สัญชาติที่ไม่มีการยกเว้นต้องมีวีซ่า — ทางออนไลน์ผ่าน JAPAN eVISA หากมีสิทธิ์ (กลุ่ม 4) หรือที่สถานทูตหรือสถานกงสุลญี่ปุ่น (กลุ่ม 5) โปรดยืนยันจากรายชื่อยกเว้นอย่างเป็นทางการของ MOFA ก่อนจองเสมอ (ตรวจสอบเมื่อธันวาคม 2026)
+
+Q: Visit Japan Web คือวีซ่าหรือไม่?
+A: ไม่ใช่ Visit Japan Web เป็นเว็บไซต์รัฐบาลฟรีที่ดำเนินการโดย Digital Agency สำหรับขั้นตอนการเดินทางเข้าประเทศเท่านั้น คุณลงทะเบียนพาสปอร์ต เที่ยวบิน และใบสำแดงศุลกากล่วงหน้า แล้วแสดงคิวอาร์โค้ดเดียวที่สนามบิน ไม่เกี่ยวข้องกับว่าคุณต้องมีวีซ่าหรือไม่เลย ไม่มีแอปอย่างเป็นทางการ — ระวังของเลียนแบบที่เก็บเงิน
+
+Q: ตู้ ATM ใดในญี่ปุ่นที่รับบัตรต่างชาติ?
+A: ตู้ ATM ของ Seven Bank ในร้านสะดวกซื้อ 7-Eleven เป็นตัวเลือกพื้นฐานที่เชื่อถือได้ รับบัตรต่างประเทศส่วนใหญ่ มีเมนูภาษาอังกฤษ และใช้ได้ตลอดเวลา ตู้ ATM ของ Japan Post Bank ก็รับบัตรต่างชาติหลายชนิดเช่นกัน ตู้ ATM ของธนาคารญี่ปุ่นทั่วไปจำนวนมากไม่รับบัตรที่ออกในต่างประเทศ
+
+Q: วิธีที่ถูกที่สุดจากสนามบินนาริตะเข้าโตเกียวคืออะไร?
+A: รถบัสสนามบินราคาประหยัดไปย่านสถานีโตเกียวประมาณ ¥1,300 และรถไฟ Keisei Access Express ประมาณ ¥1,270 ไปทางอาซากุสะและอุเอโนะ ส่วน Narita Express และ Keisei Skyliner เร็วกว่าแต่แพงกว่าสองถึงสามเท่า (ราคาตรวจสอบเมื่อธันวาคม 2026)
+
+Q: หมายเลขฉุกเฉินของญี่ปุ่นคืออะไร?
+A: ตำรวจ: 110 ดับเพลิงและรถพยาบาล: 119 ทั้งสองหมายเลขใช้ได้ทั่วประเทศและโทรฟรี และในโทรศัพท์หลายรุ่นใช้ได้แม้ไม่มีซิมการ์ด
+
+Q: น้ำประปาในญี่ปุ่นดื่มได้ไหม? ต้องให้ทิปไหม?
+A: น้ำประปาดื่มได้อย่างปลอดภัยทุกที่ การให้ทิปไม่มีในญี่ปุ่น — ในร้านอาหาร แท็กซี่ และโรงแรม จ่ายตามบิลเท่านั้น
+
+Q: มีมารยาทอะไรที่ควรรู้ไหม?
+A: มีเรื่องเล็ก ๆ ไม่กี่อย่าง: รักษาความเงียบบนรถไฟและอย่ารับโทรศัพท์บนรถ ต่อคิวบนชานชาลา อย่าปักตะเกียบตั้งตรงในข้าว ล้างร่างกายก่อนลงออนเซ็น อย่าเปิดหรือกินสินค้าในร้านก่อนชำระเงิน และพกขยะของคุณไปด้วย — ถังขยะสาธารณะมีน้อยมาก รายการทั้งหมดอยู่ในข้อ ④ 'มารยาทและสิ่งที่ไม่ควรทำ'
+
+### 日本（ベトナム語版）（https://yuichiro-morimoto.github.io/rantau/japan/vi/）
+
+Q: Tôi có cần thị thực để thăm Nhật Bản không?
+A: Điều đó hoàn toàn phụ thuộc vào quốc tịch của bạn. Nhật Bản có thỏa thuận miễn thị thực với 74 quốc gia và vùng lãnh thổ; hầu hết nhận 90 ngày (Nhóm 1). Thái Lan nhận 15 ngày và Brunei 30 ngày (Nhóm 2), và Indonesia và Qatar phải đăng ký trước hộ chiếu IC (Nhóm 3). Các quốc tịch không được miễn trừ cần thị thực — trực tuyến qua JAPAN eVISA nếu đủ điều kiện (Nhóm 4) hoặc tại đại sứ quán hoặc lãnh sự quán Nhật Bản (Nhóm 5). Luôn xác nhận từ danh sách miễn trừ chính thức của MOFA trước khi đặt vé. (Kiểm tra tháng 12/2026.)
+
+Q: Visit Japan Web có phải là thị thực không?
+A: Không. Visit Japan Web là trang web miễn phí của chính phủ do Digital Agency vận hành, chỉ dành cho thủ tục nhập cảnh: bạn đăng ký trước hộ chiếu, chuyến bay và tờ khai hải quan, rồi trình một mã QR tại sân bay. Nó không liên quan gì đến việc bạn có cần thị thực hay không. Không có ứng dụng chính thức — hãy cẩn thận với các bản sao thu phí.
+
+Q: ATM nào ở Nhật Bản nhận thẻ nước ngoài?
+A: ATM của Seven Bank trong cửa hàng tiện lợi 7-Eleven là lựa chọn mặc định đáng tin cậy: chúng nhận hầu hết thẻ quốc tế, có menu tiếng Anh, và hoạt động suốt ngày đêm. ATM của Japan Post Bank cũng nhận nhiều thẻ nước ngoài. Nhiều ATM của ngân hàng Nhật Bản thông thường không nhận thẻ phát hành ở nước ngoài.
+
+Q: Cách rẻ nhất từ sân bay Narita vào Tokyo là gì?
+A: Xe buýt sân bay giá rẻ đến khu vực ga Tokyo khoảng ¥1,300, và tàu Keisei Access Express khoảng ¥1,270 về phía Asakusa và Ueno. Narita Express và Keisei Skyliner nhanh hơn nhưng đắt gấp hai đến ba lần. (Giá kiểm tra tháng 12/2026.)
+
+Q: Số khẩn cấp của Nhật Bản là gì?
+A: Cảnh sát: 110. Cứu hỏa và xe cứu thương: 119. Cả hai đều hoạt động trên toàn quốc, miễn phí, và trên nhiều điện thoại hoạt động ngay cả khi không có thẻ SIM.
+
+Q: Nước máy ở Nhật Bản có uống được không? Tôi có cần bo không?
+A: Nước máy an toàn để uống ở mọi nơi. Tiền bo không tồn tại ở Nhật Bản — không ở nhà hàng, taxi hay khách sạn. Chỉ cần trả đúng số tiền trên hóa đơn.
+
+Q: Có phép ứng xử nào tôi nên biết không?
+A: Một vài điều nhỏ: giữ yên tĩnh trên tàu và đừng nghe điện thoại trên tàu, xếp hàng trên sân ga, đừng bao giờ cắm đũa thẳng đứng vào cơm, tắm rửa trước khi xuống bồn onsen, đừng bao giờ mở hoặc ăn sản phẩm trong cửa hàng trước khi thanh toán, và mang rác theo người — thùng rác công cộng rất hiếm. Danh sách đầy đủ nằm ở mục ④, 'Phép ứng xử và điều nên tránh'.
+
+### 日本（クメール語版）（https://yuichiro-morimoto.github.io/rantau/japan/km/）
+
+Q: តើខ្ញុំត្រូវការទិដ្ឋាការដើម្បីទស្សនាប្រទេសជប៉ុនដែរឬទេ?
+A: វាអាស្រ័យទាំងស្រុងលើសញ្ជាតិរបស់អ្នក។ ប្រទេសជប៉ុនមានកិច្ចព្រមព្រៀងលើកលែងទិដ្ឋាការជាមួយ ៧៤ ប្រទេស និងតំបន់។ ភាគច្រើនទទួលបាន ៩០ ថ្ងៃ (ក្រុមទី ១)។ ថៃទទួលបាន ១៥ ថ្ងៃ និងប្រ៊ុយណេ ៣០ ថ្ងៃ (ក្រុមទី ២) ហើយឥណ្ឌូនេស៊ី និងកាតាត្រូវចុះឈ្មោះលិខិតឆ្លងដែន IC ជាមុន (ក្រុមទី ៣)។ សញ្ជាតិដែលមិនត្រូវបានលើកលែងត្រូវការទិដ្ឋាការ — តាមអ៊ីនធឺណិតតាមរយៈ JAPAN eVISA ប្រសិនបើមានសិទ្ធិ (ក្រុមទី ៤) ឬនៅស្ថានទូត ឬស្ថានកុងស៊ុលជប៉ុន (ក្រុមទី ៥)។ សូមបញ្ជាក់ពីបញ្ជីលើកលែងផ្លូវការរបស់ MOFA ជានិច្ច មុនពេលកក់។ (បានត្រួតពិនិត្យ ខែធ្នូ ឆ្នាំ២០២៦។)
+
+Q: តើ Visit Japan Web ជាទិដ្ឋាការដែរឬទេ?
+A: ទេ។ Visit Japan Web គឺជាគេហទំព័ររដ្ឋាភិបាលឥតគិតថ្លៃដែលដំណើរការដោយ Digital Agency សម្រាប់តែនីតិវិធីចូលប្រទេសប៉ុណ្ណោះ៖ អ្នកចុះឈ្មោះលិខិតឆ្លងដែន ជើងហោះហើរ និងសេចក្តីប្រកាសគយរបស់អ្នកជាមុន រួចបង្ហាញកូដ QR តែមួយនៅអាកាសយានដ្ឋាន។ វាមិនមានអ្វីទាក់ទងនឹងថាតើអ្នកត្រូវការទិដ្ឋាការឬអត់ឡើយ។ គ្មានកម្មវិធីផ្លូវការទេ — សូមប្រុងប្រយ័ត្នចំពោះការចម្លងដែលគិតថ្លៃ។
+
+Q: តើម៉ាស៊ីន ATM ណានៅក្នុងប្រទេសជប៉ុនទទួលកាតបរទេស?
+A: ម៉ាស៊ីន ATM របស់ Seven Bank នៅក្នុងហាងងាយស្រួល 7-Eleven គឺជាជម្រើសលំនាំដើមដែលអាចទុកចិត្តបាន៖ ពួកវាទទួលកាតអន្តរជាតិភាគច្រើន មានម៉ឺនុយភាសាអង់គ្លេស និងដំណើរការពេញមួយថ្ងៃ។ ម៉ាស៊ីន ATM របស់ Japan Post Bank ក៏ទទួលកាតបរទេសជាច្រើនផងដែរ។ ម៉ាស៊ីន ATM របស់ធនាគារជប៉ុនធម្មតាជាច្រើនមិនទទួលកាតដែលចេញនៅបរទេសទេ។
+
+Q: តើផ្លូវថោកបំផុតពីអាកាសយានដ្ឋាន Narita ទៅតូក្យូគឺជាអ្វី?
+A: ឡានក្រុងអាកាសយានដ្ឋានតម្លៃទាបទៅកាន់តំបន់ស្ថានីយ៍តូក្យូប្រហែល ¥1,300 ហើយរថភ្លើង Keisei Access Express ប្រហែល ¥1,270 ទៅកាន់ Asakusa និង Ueno។ Narita Express និង Keisei Skyliner លឿនជាង ប៉ុន្តែថ្លៃជាងពីរទៅបីដង។ (តម្លៃបានត្រួតពិនិត្យ ខែធ្នូ ឆ្នាំ២០២៦។)
+
+Q: តើលេខបន្ទាន់របស់ប្រទេសជប៉ុនគឺជាអ្វី?
+A: ប៉ូលិស៖ 110។ អគ្គីភ័យ និងឡានពេទ្យ៖ 119។ ទាំងពីរដំណើរការទូទាំងប្រទេស ឥតគិតថ្លៃ ហើយនៅលើទូរស័ព្ទជាច្រើនដំណើរការទោះបីជាគ្មានកាតស៊ីមក៏ដោយ។
+
+Q: តើទឹកម៉ាស៊ីននៅប្រទេសជប៉ុនអាចផឹកបានដែរឬទេ? តើខ្ញុំត្រូវឲ្យធីបដែរឬទេ?
+A: ទឹកម៉ាស៊ីនមានសុវត្ថិភាពក្នុងការផឹកនៅគ្រប់កន្លែង។ ការឲ្យធីបមិនមាននៅក្នុងប្រទេសជប៉ុនទេ — មិនថានៅភោជនីយដ្ឋាន តាក់ស៊ី ឬសណ្ឋាគារឡើយ។ គ្រាន់តែបង់ចំនួននៅលើវិក្កយបត្រប៉ុណ្ណោះ។
+
+Q: តើមានសីលធម៌អ្វីខ្លះដែលខ្ញុំគួរដឹង?
+A: មានរឿងតូចៗមួយចំនួន៖ រក្សាភាពស្ងប់ស្ងាត់នៅលើរថភ្លើង ហើយកុំទទួលទូរស័ព្ទនៅលើរថភ្លើង តម្រង់ជួរនៅលើវេទិកា កុំដោតចង្កឹះឲ្យឈរត្រង់នៅក្នុងបាយ លាងសម្អាតខ្លួនមុនពេលចុះអុនសេន កុំបើក ឬបរិភោគផលិតផលនៅក្នុងហាងមុនពេលបង់ប្រាក់ ហើយយកសំរាមរបស់អ្នកទៅជាមួយ — ធុងសំរាមសាធារណៈមានតិចតួចណាស់។ បញ្ជីពេញលេញមាននៅក្នុងផ្នែក ④ «សីលធម៌ និងអ្វីដែលត្រូវជៀសវាង»។
