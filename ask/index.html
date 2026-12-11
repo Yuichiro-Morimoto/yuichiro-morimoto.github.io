@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>もりーに聞く（実在コンテンツ検索）― 公式HP・ココロエ・RANTAUを横断検索</title>
+<meta name="description" content="質問を入れると、もりーの公式HP・ココロエ・RANTAUデータベースの中から、実在するページの原文だけを組み替えて提示します。答えを生成しないので、捏造がありません。">
+<link rel="canonical" href="https://yuichiro-morimoto.github.io/ask/">
+<style>
+:root{--blue:#01A1DD;--blue-dark:#01658c;--ink:#22303c;--muted:#54687a;--line:#dde6ec;--bg:#f7fafc;--card:#fff}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans","Noto Sans JP",sans-serif;color:var(--ink);background:var(--bg);line-height:1.8}
+.wrap{max-width:760px;margin:0 auto;padding:32px 20px 72px}
+.kicker{font-size:.78rem;letter-spacing:.24em;color:var(--blue-dark);font-weight:700}
+h1{font-size:1.7rem;line-height:1.4;margin:6px 0 10px}
+.lead{color:var(--muted);font-size:.95rem}
+.lead strong{color:var(--ink)}
+form{display:flex;gap:8px;margin:22px 0 10px}
+input[type=search]{flex:1;min-height:52px;padding:10px 18px;font-size:1rem;font-family:inherit;border:1.5px solid var(--line);border-radius:999px;background:var(--card);color:var(--ink);-webkit-appearance:none;appearance:none;min-width:0}
+input[type=search]:focus{outline:3px solid var(--blue-dark);outline-offset:2px;border-color:var(--blue-dark)}
+button[type=submit]{min-height:52px;padding:0 22px;border:0;border-radius:999px;background:var(--blue);color:#fff;font-size:1rem;font-weight:700;font-family:inherit;cursor:pointer}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 4px}
+.chip{border:1px solid var(--line);background:var(--card);border-radius:999px;padding:6px 14px;font-size:.86rem;font-family:inherit;color:var(--blue-dark);cursor:pointer}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 6px}
+.filters button{border:1px solid var(--line);background:transparent;border-radius:999px;padding:5px 14px;font-size:.86rem;font-family:inherit;color:var(--muted);cursor:pointer}
+.filters button[aria-pressed=true]{background:var(--blue);border-color:var(--blue);color:#fff;font-weight:700}
+.status{color:var(--muted);font-size:.88rem;margin:12px 2px}
+.card{display:block;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin:12px 0;text-decoration:none;color:var(--ink)}
+.card:hover{border-color:var(--blue)}
+.badge{display:inline-block;font-size:.72rem;font-weight:700;letter-spacing:.08em;color:var(--blue-dark);background:#eaf6fb;border-radius:999px;padding:2px 10px;margin-bottom:6px}
+.card h2{font-size:1.05rem;line-height:1.5;margin-bottom:4px}
+.card p{font-size:.93rem;color:#3c4a57}
+.card .src{font-size:.8rem;color:var(--muted);margin-top:8px;word-break:break-all}
+mark{background:#fff3b0;padding:0 1px;border-radius:2px}
+.empty{background:var(--card);border:1.5px dashed #b9cbd6;border-radius:14px;padding:20px;margin:12px 0;font-size:.95rem}
+.empty a{color:var(--blue-dark)}
+footer{margin-top:36px;font-size:.85rem;color:var(--muted)}
+footer a{color:var(--blue-dark)}
+</style>
+</head>
+<body>
+<main class="wrap">
+  <div class="kicker">ASK MOLLY</div>
+  <h1>もりーに聞く</h1>
+  <p class="lead">質問を入れると、公式HP・ココロエ・RANTAUデータベースの中から関係する場所を探して、<strong>実在するページの原文だけ</strong>を組み替えて出します。答えをAIが生成する仕組みではないので、書いていないことは出てきません。</p>
+
+  <form id="f" role="search">
+    <input type="search" id="q" placeholder="例：ベトナムでATM手数料を安くしたい／人と比べてしまう" autocomplete="off" aria-label="質問">
+    <button type="submit">探す</button>
+  </form>
+  <div class="chips" id="chips" aria-label="質問の例"></div>
+
+  <div class="filters" id="filters" role="group" aria-label="絞り込み">
+    <button data-type="all" aria-pressed="true">すべて</button>
+    <button data-type="kokoroe" aria-pressed="false">ココロエ</button>
+    <button data-type="rantau" aria-pressed="false">RANTAU（旅）</button>
+    <button data-type="hp" aria-pressed="false">公式HP・Muse</button>
+  </div>
+
+  <p class="status" id="status" aria-live="polite"></p>
+  <div id="results"></div>
+
+  <footer>
+    <p>見つからないときは <a href="https://yuichiro-morimoto.github.io/kokoroe/">ココロエ一覧</a> ／ <a href="https://yuichiro-morimoto.github.io/rantau/">RANTAUデータベース</a> ／ <a href="https://yuichiro-morimoto.github.io/hobisaya-ai/">AIもりー（相談チャット）</a> ／ <a href="https://yuichiro-morimoto.github.io/">公式HPトップ</a> からどうぞ。</p>
+  </footer>
+</main>
+
+<script>
+"use strict";
+/* 清水亮型の最小形：LLMなし。静的インデックス（実在ページの原文切り抜き）を
+   クライアント側で採点し、カードとして組み替えて提示するだけ。
+   生成文・要約・言い換えは一切しない。 */
+var EXAMPLES = ["ベトナム ATM 手数料","人と比べてしまう","仕事を辞めたい","タイ SIM","Muse 料金","登壇の依頼","生きる意味","韓国 空港から市内"];
+/* 質問語 → 検索語の言い換え（本文は変えず、探し方だけ広げる） */
+var SYNONYMS = {
+  "比べて":["比較","短所","長所"],"比較":["比べて","短所"],"自信":["短所","長所"],
+  "辞めたい":["主導権","与える影響","2割残し"],"つらい":["人間関係","充電"],"疲れた":["充電","2割残し"],"休みたい":["充電","2割残し"],
+  "お金":["ATM","現金","手数料"],"現金":["ATM"],"両替":["ATM","現金"],
+  "スマホ":["SIM","通信"],"ネット":["SIM","通信"],"宿":["泊まる","エリア"],"ホテル":["宿"],
+  "空港":["市内","移動"],"移動":["空港","市内"],"ごはん":["食事","食べ"],"食べ物":["食事"],
+  "マナー":["タブー"],"注意":["タブー","マナー"],"緊急":["連絡先","警察"],
+  "依頼":["ご依頼","登壇","出演"],"講演":["登壇","ご依頼"],"出演":["ご依頼","登壇"],
+  "本":["著書"],"アプリ":["アプリ"],"相談":["AIもりー","レター"],"意味":["生きる意味"]
+};
+var entries = [], filterType = "all";
+
+function norm(s){return (s||"").toLowerCase().replace(/[\s　、。・「」『』（）()？?！!：:｜|／\/\-ー]/g,"");}
+function bigrams(s){var out=[];for(var i=0;i<s.length-1;i++)out.push(s.substr(i,2));return out;}
+
+function queryTerms(q){
+  var raw = q.trim().split(/[\s　]+/).filter(Boolean);
+  var terms = raw.slice();
+  Object.keys(SYNONYMS).forEach(function(k){
+    if(q.indexOf(k) !== -1) terms = terms.concat(SYNONYMS[k]);
+  });
+  return terms;
+}
+
+function score(e, q, terms){
+  var title = norm(e.title), body = norm(e.title + e.excerpt + e.keywords);
+  var s = 0, nq = norm(q);
+  if(nq.length >= 2 && body.indexOf(nq) !== -1) s += 40;
+  terms.forEach(function(t){
+    var nt = norm(t); if(!nt) return;
+    if(title.indexOf(nt) !== -1) s += 18;
+    else if(body.indexOf(nt) !== -1) s += 8;
+    else { /* 部分一致：文字バイグラムの重なり */
+      var bg = bigrams(nt), hit = 0;
+      bg.forEach(function(b){ if(body.indexOf(b) !== -1) hit++; });
+      if(bg.length && hit / bg.length >= 0.6) s += 3;
+    }
+  });
+  return s;
+}
+
+function esc(s){return s.replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];});}
+function highlight(text, terms){
+  var out = esc(text);
+  terms.slice().sort(function(a,b){return b.length-a.length;}).forEach(function(t){
+    if(t.length < 2) return;
+    out = out.split(esc(t)).join("<mark>" + esc(t) + "</mark>");
+  });
+  return out;
+}
+
+function render(q){
+  var box = document.getElementById("results"), status = document.getElementById("status");
+  if(!q.trim()){ box.innerHTML = ""; status.textContent = entries.length ? "質問を入れると、実在するページだけが出てきます。" : "読み込み中…"; return; }
+  var terms = queryTerms(q);
+  var hits = entries
+    .filter(function(e){ return filterType === "all" || e.type === filterType; })
+    .map(function(e){ return {e:e, s:score(e,q,terms)}; })
+    .filter(function(x){ return x.s >= 8; })
+    .sort(function(a,b){ return b.s - a.s; })
+    .slice(0, 8);
+  if(!hits.length){
+    status.textContent = "";
+    box.innerHTML = '<div class="empty">この質問に合うページは、まだ書かれていないようです。'
+      + '書いていないことを作って答えることはしません。言葉を変えて探すか、'
+      + '<a href="https://yuichiro-morimoto.github.io/kokoroe/">ココロエ一覧</a>・'
+      + '<a href="https://yuichiro-morimoto.github.io/rantau/">RANTAUデータベース</a>を直接どうぞ。</div>';
+    return;
+  }
+  status.textContent = "実在するページから " + hits.length + " 件（原文の切り抜きです）";
+  box.innerHTML = hits.map(function(x){
+    var e = x.e;
+    return '<a class="card" href="' + esc(e.url) + '">'
+      + '<span class="badge">' + esc(e.label) + '</span>'
+      + '<h2>' + highlight(e.title, terms) + '</h2>'
+      + '<p>' + highlight(e.excerpt, terms) + '</p>'
+      + '<div class="src">' + esc(e.url) + '</div></a>';
+  }).join("");
+}
+
+var input = document.getElementById("q");
+document.getElementById("f").addEventListener("submit", function(ev){
+  ev.preventDefault();
+  var q = input.value;
+  history.replaceState(null, "", q ? "?q=" + encodeURIComponent(q) : location.pathname);
+  render(q);
+});
+input.addEventListener("input", function(){ render(input.value); });
+
+var chips = document.getElementById("chips");
+EXAMPLES.forEach(function(ex){
+  var b = document.createElement("button");
+  b.className = "chip"; b.type = "button"; b.textContent = ex;
+  b.addEventListener("click", function(){ input.value = ex; render(ex); input.focus(); });
+  chips.appendChild(b);
+});
+document.getElementById("filters").addEventListener("click", function(ev){
+  var b = ev.target.closest("button"); if(!b) return;
+  filterType = b.dataset.type;
+  this.querySelectorAll("button").forEach(function(x){ x.setAttribute("aria-pressed", x === b ? "true" : "false"); });
+  render(input.value);
+});
+
+fetch("search-index.json").then(function(r){ return r.json(); }).then(function(d){
+  entries = d.entries || [];
+  var q = new URLSearchParams(location.search).get("q") || "";
+  if(q) input.value = q;
+  render(q);
+}).catch(function(){
+  document.getElementById("status").textContent = "検索データを読み込めませんでした。公式HPトップからどうぞ。";
+});
+</script>
+</body>
+</html>
