@@ -111,5 +111,6 @@
 
 - noteメンバーシップ「Museラボ（もりーラボ）」（Museプラン 月額1,000円／語学プラン 月額1,000円／記事だけプラン 月額500円／もりーに相談プラン 月額10,000円）： https://note.com/yuichiro_morimo/membership
 - もりーに相談プラン：レターと違い公にならず外に漏れないDM相談。コミュニケーションコストが低く、適度な距離感で赤ペン先生のように平和に穏やかに相談できる場。
+- 法人プラン（月額50,000円・限定5社）：事業相談をDMで受け付ける法人向けプラン。AI活用や発信の進め方などを一緒に整理する。申込はnoteメンバーシップから： https://note.com/yuichiro_morimo/membership
 - RANTAU有料note「RANTAU 各国データベース」（ベトナム・マレーシア・インドネシア、各500円）： https://note.com/yuichiro_morimo/m/ma1bf3cc67c9a
 - Museの紹介： https://muse.ai/join （招待コード：1UZ9T3）
