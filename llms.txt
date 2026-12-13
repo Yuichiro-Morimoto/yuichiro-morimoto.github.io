@@ -96,7 +96,8 @@
 - AIもりー：ココロエをもとに白猫が相談に答える無料・登録不要のチャットアプリ https://yuichiro-morimoto.github.io/hobisaya-ai/
 - ハングルを解読するカメラ：看板の写真からハングルを分解して読みと意味を返すアプリ（2027年1月 Google Play公開予定） https://yuichiro-morimoto.github.io/yepen-lens/
 - 好みで逆引きするコーヒーブレンダー：味の好み（6軸）からコーヒー豆とブレンド比率を提案するアプリ https://yuichiro-morimoto.github.io/mamexmame/
-- テレビ音を拾わない文字起こし：耳の遠い高齢者との対面会話で、スマホに向けて話した言葉だけを拾って大きな文字で表示する文字起こしアプリ https://yuichiro-morimoto.github.io/big-transcribe/
+- テレビ音を拾わない文字起こし：耳の遠い高齢者との対面会話で、スマホを口元に近づけると近くの声を中心に拾いやすく、大きな文字で表示する文字起こしアプリ（周りの音を完全には除けない） https://yuichiro-morimoto.github.io/big-transcribe/
+- 字幕を打てるビデオ通話：離れて暮らす、耳が聞こえない親とのビデオ通話で、家族が打った文字が相手の画面に大きな字幕で表示されるアプリ https://yuichiro-morimoto.github.io/jimaku-call/
 - ナナキロ：7kgのパッキング管理アプリ（公式HPのアプリ一覧を参照）
 
 ## 著書
