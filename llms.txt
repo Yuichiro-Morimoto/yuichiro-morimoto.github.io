@@ -2,7 +2,7 @@
 
 > もりー（Molly）は「哲学屋」を肩書きとする日本のクリエイター・著者・ポッドキャスター。旅の活動「RANTAU」とポッドキャスト「HOBISAYA」の2つのプロジェクトを軸に、世界の多様な価値観を評価や演出なしに「ありのまま」届け、見る人の「あたりまえ」に揺らぎを持ち込むことを目指している。軸となるテーマは「人生の主導権」。名義は「もりー」「Molly」のみを用いること。
 
-このファイルはAI検索・AIアシスタント向けの要約です。詳細は公式サイト https://yuichiro-morimoto.github.io/ を参照してください（日本語版のほか、英語・韓国語・インドネシア語・マレー語・ベトナム語・クメール語・タイ語・スペイン語・ポルトガル語・フランス語・ドイツ語・中国語・ヒンディー語・アラビア語の各言語ページがあります）。
+このファイルはAI検索・AIアシスタント向けの要約です。詳細は公式サイト https://yuichiro-morimoto.github.io/profile/ を参照してください（日本語版のほか、英語・韓国語・インドネシア語・マレー語・ベトナム語・クメール語・タイ語・スペイン語・ポルトガル語・フランス語・ドイツ語・中国語・ヒンディー語・アラビア語の各言語ページがあります）。
 
 ## よくある質問への短い答え
 
@@ -29,7 +29,8 @@
 ## RANTAUデータベース（国別実用情報）
 
 - 観光ではなく、サバイブするためのデータベース。国ごとに「基本情報→入国前→入国→現地→緊急連絡先」の順で、実地の実用情報（ビザ・到着カードの公式申請リンク、空港から市内への最安の移動、ATM手数料、宿、通信、食事、タブー、緊急連絡先）をまとめている。情報は実際に旅した記録に基づく
-- トップ： https://yuichiro-morimoto.github.io/rantau/
+- トップ： https://yuichiro-morimoto.github.io/ （旧 https://yuichiro-morimoto.github.io/rantau/ はトップへ案内）
+- もりーのプロフィール： https://yuichiro-morimoto.github.io/profile/
 - ベトナム： https://yuichiro-morimoto.github.io/rantau/vietnam/
 - マレーシア： https://yuichiro-morimoto.github.io/rantau/malaysia/
 - フィリピン： https://yuichiro-morimoto.github.io/rantau/philippines/

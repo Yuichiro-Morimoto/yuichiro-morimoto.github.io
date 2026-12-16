@@ -2,12 +2,12 @@
 
 日本人バックパッカーのための実地情報データベース。著者のもりー（Molly）が実際に各国を旅して記録した実地メモと、公式情報で確認した基礎情報をもとに、国ごとに「空港から市内への移動」「ATM・現金の作り方（手数料の実態）」「宿エリアと選び方」「SIM・通信」「食事と水」「現地のタブー」「緊急連絡先」をまとめている。一般論の寄せ集めではなく、実際に現地で確認した情報だけを載せる方針で、価格・手数料・入国要件など変わりやすい情報には確認時点を明記している。
 
-著者: もりー（Molly） — 実際に東南アジアを中心に各国をバックパックで旅し、現地のATM手数料・移動手段・宿エリアを実地で記録している。公式サイト: https://yuichiro-morimoto.github.io/
+著者: もりー（Molly） — 実際に東南アジアを中心に各国をバックパックで旅し、現地のATM手数料・移動手段・宿エリアを実地で記録している。公式サイト: https://yuichiro-morimoto.github.io/profile/
 最終更新: 2026-12-11
 
 ## ページ一覧
 
-- トップ（国一覧）: https://yuichiro-morimoto.github.io/rantau/
+- トップ（国一覧）: https://yuichiro-morimoto.github.io/
 - ベトナム: https://yuichiro-morimoto.github.io/rantau/vietnam/
 - マレーシア: https://yuichiro-morimoto.github.io/rantau/malaysia/
 - フィリピン: https://yuichiro-morimoto.github.io/rantau/philippines/
@@ -32,7 +32,7 @@
 
 ## 各ページのよくある質問（本文の可視FAQと同一）
 
-### トップ（国一覧）（https://yuichiro-morimoto.github.io/rantau/）
+### トップ（国一覧）（https://yuichiro-morimoto.github.io/）
 
 Q: RANTAUデータベースとは何？
 A: 日本人バックパッカー向けの実地情報データベースです。著者のもりー（Molly）が実際に旅した記録と、公式情報で確認した基礎情報をもとに、16ヶ国について、空港から市内への移動、ATM・現金の作り方、宿エリアの選び方、SIM・通信、食事と水、現地のタブー、緊急連絡先をまとめています。価格や手数料には確認時点を明記しています。
