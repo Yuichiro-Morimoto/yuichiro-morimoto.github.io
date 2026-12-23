@@ -123,6 +123,20 @@ h1{font-size:2.125rem;font-weight:800;letter-spacing:.04em;line-height:1.4}
 }
 .feelings-oneliner strong{font-size:0.8125rem;letter-spacing:.1em;color:var(--blue-dark)}
 .feelings .ess>div{grid-template-columns:11rem 1fr}
+.city-stars{margin-top:22px}
+.city-stars h3{font-size:1.0625rem;font-weight:800;margin-bottom:6px}
+.city-stars-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.city-stars table{border-collapse:collapse;width:100%;min-width:640px;font-size:0.875rem;line-height:1.6}
+.city-stars th,.city-stars td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+.city-stars th{background:var(--blue-pale);white-space:nowrap}
+.city-stars td.stars{white-space:nowrap;letter-spacing:.05em}
+.city-stars .unrecorded{color:var(--muted)}
+.city-radars{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:14px 0}
+.city-radar{margin:0;border:1px solid var(--line);border-radius:10px;padding:10px;text-align:center}
+.city-radar figcaption{font-weight:800;font-size:0.9375rem}
+.city-radar svg{width:100%;height:auto;display:block}
+.city-radar text{fill:var(--muted)}
+.city-radar .city-oneliner{font-size:0.8125rem;line-height:1.6;margin:4px 0 0}
 @media (max-width:640px){.feelings .ess>div{grid-template-columns:1fr;gap:2px}.feelings{padding:20px}}
 
 /* ---------- sections ---------- */
@@ -496,6 +510,103 @@ body{padding-bottom:76px}
       <div><dt>こんな人におすすめ</dt><dd>スーパーの近くで暮らすように連泊したい人。ホーカーやママッで安く食べたい人</dd></div>
       <div><dt>合わないかも</dt><dd>座席指定や順番がきっちり守られる前提で動きたい人。水道水はそのまま飲めない</dd></div>
     </dl>
+    <div class="city-stars">
+      <h3>街ごとの感触</h3>
+      <p class="feelings-note">街ごとに付けた★（居心地／物価感覚／また行きたいか／買い物／食事）。「もりーとの相性」で、街の優劣ではありません。コタキナバル（ボルネオ島）は別枠のためここには入れていません。ランカウイは大昔の訪問のため対象外です。</p>
+      <div class="city-radars">
+        <figure class="city-radar"><figcaption>クアラルンプール</figcaption>
+        <svg viewBox="0 0 160 152" role="img" aria-label="クアラルンプールの感触レーダーチャート">
+          <polygon points="80.0,62.8 88.7,69.2 85.4,79.4 74.6,79.4 71.3,69.2" fill="none" stroke="#d7e6ee" stroke-width="1"/>
+          <polygon points="80.0,53.6 97.5,66.3 90.8,86.9 69.2,86.9 62.5,66.3" fill="none" stroke="#d7e6ee" stroke-width="1"/>
+          <polygon points="80.0,44.4 106.2,63.5 96.2,94.3 63.8,94.3 53.8,63.5" fill="none" stroke="#d7e6ee" stroke-width="1"/>
+          <polygon points="80.0,35.2 115.0,60.6 101.6,101.8 58.4,101.8 45.0,60.6" fill="none" stroke="#d7e6ee" stroke-width="1"/>
+          <polygon points="80.0,26.0 123.7,57.8 107.0,109.2 53.0,109.2 36.3,57.8" fill="none" stroke="#d7e6ee" stroke-width="1"/>
+          <line x1="80" y1="72" x2="80.0" y2="26.0" stroke="#d7e6ee"/>
+          <text x="80" y="18.4" text-anchor="middle" font-size="9">居心地</text>
+          <line x1="80" y1="72" x2="123.7" y2="57.8" stroke="#d7e6ee"/>
+          <text x="133.8" y="57.5" text-anchor="start" font-size="9">物価</text>
+          <line x1="80" y1="72" x2="107.0" y2="109.2" stroke="#d7e6ee"/>
+          <text x="113.3" y="120.8" text-anchor="start" font-size="9">また行きたい</text>
+          <line x1="80" y1="72" x2="53.0" y2="109.2" stroke="#d7e6ee"/>
+          <text x="46.7" y="120.8" text-anchor="end" font-size="9">買い物</text>
+          <line x1="80" y1="72" x2="36.3" y2="57.8" stroke="#d7e6ee"/>
+          <text x="26.2" y="57.5" text-anchor="end" font-size="9">食事</text>
+          <polygon points="80.0,35.2 97.5,66.3 96.2,94.3 58.4,101.8 45.0,60.6" fill="rgba(27,127,168,.32)" stroke="none"/>
+        </svg>
+        </figure>
+        <figure class="city-radar"><figcaption>クアラトレンガヌ</figcaption>
+        <svg viewBox="0 0 160 152" role="img" aria-label="クアラトレンガヌの感触レーダーチャート">
+          <polygon points="80.0,62.8 88.7,69.2 85.4,79.4 74.6,79.4 71.3,69.2" fill="none" stroke="#d7e6ee" stroke-width="1"/>
+          <polygon points="80.0,53.6 97.5,66.3 90.8,86.9 69.2,86.9 62.5,66.3" fill="none" stroke="#d7e6ee" stroke-width="1"/>
+          <polygon points="80.0,44.4 106.2,63.5 96.2,94.3 63.8,94.3 53.8,63.5" fill="none" stroke="#d7e6ee" stroke-width="1"/>
+          <polygon points="80.0,35.2 115.0,60.6 101.6,101.8 58.4,101.8 45.0,60.6" fill="none" stroke="#d7e6ee" stroke-width="1"/>
+          <polygon points="80.0,26.0 123.7,57.8 107.0,109.2 53.0,109.2 36.3,57.8" fill="none" stroke="#d7e6ee" stroke-width="1"/>
+          <line x1="80" y1="72" x2="80.0" y2="26.0" stroke="#d7e6ee"/>
+          <text x="80" y="18.4" text-anchor="middle" font-size="9">居心地</text>
+          <line x1="80" y1="72" x2="123.7" y2="57.8" stroke="#d7e6ee"/>
+          <text x="133.8" y="57.5" text-anchor="start" font-size="9">物価</text>
+          <line x1="80" y1="72" x2="107.0" y2="109.2" stroke="#d7e6ee"/>
+          <text x="113.3" y="120.8" text-anchor="start" font-size="9">また行きたい</text>
+          <line x1="80" y1="72" x2="53.0" y2="109.2" stroke="#d7e6ee"/>
+          <text x="46.7" y="120.8" text-anchor="end" font-size="9">買い物</text>
+          <line x1="80" y1="72" x2="36.3" y2="57.8" stroke="#d7e6ee"/>
+          <text x="26.2" y="57.5" text-anchor="end" font-size="9">食事</text>
+          <polygon points="80.0,35.2 115.0,60.6 96.2,94.3 63.8,94.3 45.0,60.6" fill="rgba(27,127,168,.32)" stroke="none"/>
+        </svg>
+        </figure>
+        <figure class="city-radar"><figcaption>イポー</figcaption>
+        <svg viewBox="0 0 160 152" role="img" aria-label="イポーの感触レーダーチャート">
+          <polygon points="80.0,62.8 88.7,69.2 85.4,79.4 74.6,79.4 71.3,69.2" fill="none" stroke="#d7e6ee" stroke-width="1"/>
+          <polygon points="80.0,53.6 97.5,66.3 90.8,86.9 69.2,86.9 62.5,66.3" fill="none" stroke="#d7e6ee" stroke-width="1"/>
+          <polygon points="80.0,44.4 106.2,63.5 96.2,94.3 63.8,94.3 53.8,63.5" fill="none" stroke="#d7e6ee" stroke-width="1"/>
+          <polygon points="80.0,35.2 115.0,60.6 101.6,101.8 58.4,101.8 45.0,60.6" fill="none" stroke="#d7e6ee" stroke-width="1"/>
+          <polygon points="80.0,26.0 123.7,57.8 107.0,109.2 53.0,109.2 36.3,57.8" fill="none" stroke="#d7e6ee" stroke-width="1"/>
+          <line x1="80" y1="72" x2="80.0" y2="26.0" stroke="#d7e6ee"/>
+          <text x="80" y="18.4" text-anchor="middle" font-size="9">居心地</text>
+          <line x1="80" y1="72" x2="123.7" y2="57.8" stroke="#d7e6ee"/>
+          <text x="133.8" y="57.5" text-anchor="start" font-size="9">物価</text>
+          <line x1="80" y1="72" x2="107.0" y2="109.2" stroke="#d7e6ee"/>
+          <text x="113.3" y="120.8" text-anchor="start" font-size="9">また行きたい</text>
+          <line x1="80" y1="72" x2="53.0" y2="109.2" stroke="#d7e6ee"/>
+          <text x="46.7" y="120.8" text-anchor="end" font-size="9">買い物</text>
+          <line x1="80" y1="72" x2="36.3" y2="57.8" stroke="#d7e6ee"/>
+          <text x="26.2" y="57.5" text-anchor="end" font-size="9">食事</text>
+          <polygon points="80.0,53.6 106.2,63.5 90.8,86.9 63.8,94.3 45.0,60.6" fill="rgba(27,127,168,.32)" stroke="none"/>
+        </svg>
+        </figure>
+        <figure class="city-radar"><figcaption>ペナン</figcaption>
+        <svg viewBox="0 0 160 152" role="img" aria-label="ペナンの感触レーダーチャート">
+          <polygon points="80.0,62.8 88.7,69.2 85.4,79.4 74.6,79.4 71.3,69.2" fill="none" stroke="#d7e6ee" stroke-width="1"/>
+          <polygon points="80.0,53.6 97.5,66.3 90.8,86.9 69.2,86.9 62.5,66.3" fill="none" stroke="#d7e6ee" stroke-width="1"/>
+          <polygon points="80.0,44.4 106.2,63.5 96.2,94.3 63.8,94.3 53.8,63.5" fill="none" stroke="#d7e6ee" stroke-width="1"/>
+          <polygon points="80.0,35.2 115.0,60.6 101.6,101.8 58.4,101.8 45.0,60.6" fill="none" stroke="#d7e6ee" stroke-width="1"/>
+          <polygon points="80.0,26.0 123.7,57.8 107.0,109.2 53.0,109.2 36.3,57.8" fill="none" stroke="#d7e6ee" stroke-width="1"/>
+          <line x1="80" y1="72" x2="80.0" y2="26.0" stroke="#d7e6ee"/>
+          <text x="80" y="18.4" text-anchor="middle" font-size="9">居心地</text>
+          <line x1="80" y1="72" x2="123.7" y2="57.8" stroke="#d7e6ee"/>
+          <text x="133.8" y="57.5" text-anchor="start" font-size="9">物価</text>
+          <line x1="80" y1="72" x2="107.0" y2="109.2" stroke="#d7e6ee"/>
+          <text x="113.3" y="120.8" text-anchor="start" font-size="9">また行きたい</text>
+          <line x1="80" y1="72" x2="53.0" y2="109.2" stroke="#d7e6ee"/>
+          <text x="46.7" y="120.8" text-anchor="end" font-size="9">買い物</text>
+          <line x1="80" y1="72" x2="36.3" y2="57.8" stroke="#d7e6ee"/>
+          <text x="26.2" y="57.5" text-anchor="end" font-size="9">食事</text>
+          <polygon points="80.0,44.4 115.0,60.6 101.6,101.8 63.8,94.3 36.3,57.8" fill="rgba(27,127,168,.32)" stroke="none"/>
+        </svg><p class="city-oneliner">ペナンは食の天国</p>
+        </figure>
+      </div>
+      <div class="city-stars-wrap">
+      <table>
+        <thead><tr><th>街</th><th>滞在</th><th>居心地</th><th>物価</th><th>また行きたい</th><th>買い物</th><th>食事</th><th>一言</th></tr></thead>
+        <tbody>
+          <tr><td>クアラルンプール</td><td>2025年</td><td class="stars">★★★★☆</td><td class="stars">★★☆☆☆</td><td class="stars">★★★☆☆</td><td class="stars">★★★★☆</td><td class="stars">★★★★☆</td><td class="unrecorded">未記録</td></tr>
+          <tr><td>クアラトレンガヌ</td><td>2025年</td><td class="stars">★★★★☆</td><td class="stars">★★★★☆</td><td class="stars">★★★☆☆</td><td class="stars">★★★☆☆</td><td class="stars">★★★★☆</td><td class="unrecorded">未記録</td></tr>
+          <tr><td>イポー</td><td>2025年</td><td class="stars">★★☆☆☆</td><td class="stars">★★★☆☆</td><td class="stars">★★☆☆☆</td><td class="stars">★★★☆☆</td><td class="stars">★★★★☆</td><td class="unrecorded">未記録</td></tr>
+          <tr><td>ペナン</td><td>2025年</td><td class="stars">★★★☆☆</td><td class="stars">★★★★☆</td><td class="stars">★★★★☆</td><td class="stars">★★★☆☆</td><td class="stars">★★★★★</td><td>ペナンは食の天国</td></tr>
+        </tbody>
+      </table>
+      </div>
+    </div>
   </section>
 
   <div class="summary30">
