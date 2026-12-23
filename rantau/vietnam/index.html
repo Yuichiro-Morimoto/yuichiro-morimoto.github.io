@@ -124,6 +124,14 @@ h1{font-size:2.125rem;font-weight:800;letter-spacing:.04em;line-height:1.4}
 }
 .feelings-oneliner strong{font-size:0.8125rem;letter-spacing:.1em;color:var(--blue-dark)}
 .feelings .ess>div{grid-template-columns:11rem 1fr}
+.city-stars{margin-top:22px}
+.city-stars h3{font-size:1.0625rem;font-weight:800;margin-bottom:6px}
+.city-stars-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.city-stars table{border-collapse:collapse;width:100%;min-width:640px;font-size:0.875rem;line-height:1.6}
+.city-stars th,.city-stars td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+.city-stars th{background:var(--blue-pale);white-space:nowrap}
+.city-stars td.stars{white-space:nowrap;letter-spacing:.05em}
+.city-stars .unrecorded{color:var(--muted)}
 @media (max-width:640px){.feelings .ess>div{grid-template-columns:1fr;gap:2px}.feelings{padding:20px}}
 
 /* ---------- sections ---------- */
@@ -504,6 +512,23 @@ body{padding-bottom:76px}
       <div><dt>こんな人におすすめ</dt><dd>安くて辛くないローカル飯（フォー・バインミー・定食）で暮らすように滞在したい人。空港から徒歩圏のホーチミンは到着直後から歩ける</dd></div>
       <div><dt>合わないかも</dt><dd>静かな街並みと秩序だった交通を求める人。1区は観光用で高め、夜の食堂探しで消耗する日もある</dd></div>
     </dl>
+    <div class="city-stars">
+      <h3>街ごとの感触</h3>
+      <p class="feelings-note">街ごとに付けた★（居心地／物価感覚／また行きたいか／買い物／食事）。「もりーとの相性」で、街の優劣ではありません。「未記録」はまだ星を付けていない項目です。</p>
+      <div class="city-stars-wrap">
+      <table>
+        <thead><tr><th>街</th><th>滞在</th><th>居心地</th><th>物価</th><th>また行きたい</th><th>買い物</th><th>食事</th><th>一言</th></tr></thead>
+        <tbody>
+          <tr><td>ホーチミン</td><td>2025・2026年</td><td class="stars">★★★★☆</td><td class="stars">★★★★☆</td><td class="stars">★★★★☆</td><td class="unrecorded">未記録</td><td class="unrecorded">未記録</td><td>3区はローカル寄りで落ち着く。空港から徒歩圏</td></tr>
+          <tr><td>ダナン</td><td>2024・2026年</td><td class="stars">★★★★★</td><td class="stars">★★★★★</td><td class="stars">★★★★★</td><td class="stars">★★★★☆</td><td class="stars">★★★★★</td><td>川側は安く、ビーチ側は高い。移動は基本Grab</td></tr>
+          <tr><td>ハノイ</td><td>2024年</td><td class="stars">★★★★☆</td><td class="stars">★★★☆☆</td><td class="stars">★★★☆☆</td><td class="unrecorded">未記録</td><td class="unrecorded">未記録</td><td>クールな首都。ベトナムの中でも薄味</td></tr>
+          <tr><td>ダラット</td><td>2025年</td><td class="stars">★★★★☆</td><td class="stars">★★★★☆</td><td class="stars">★★★☆☆</td><td class="unrecorded">未記録</td><td class="unrecorded">未記録</td><td>コーヒーの街、標高1500mで上着必須</td></tr>
+          <tr><td>ホイアン</td><td>2024・2026年</td><td class="unrecorded">未記録</td><td class="stars">★★★☆☆</td><td class="unrecorded">未記録</td><td class="unrecorded">未記録</td><td class="unrecorded">未記録</td><td class="unrecorded">未記録</td></tr>
+          <tr><td>ブンタウ</td><td>2025年</td><td class="unrecorded">未記録</td><td class="stars">★★★★★</td><td class="unrecorded">未記録</td><td class="unrecorded">未記録</td><td class="unrecorded">未記録</td><td class="unrecorded">未記録</td></tr>
+        </tbody>
+      </table>
+      </div>
+    </div>
   </section>
 
   <div class="summary30">
