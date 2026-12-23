@@ -109,6 +109,22 @@ h1{font-size:2.125rem;font-weight:800;letter-spacing:.04em;line-height:1.4}
 .summary30 li{position:relative;padding-left:22px;margin:6px 0;font-size:0.96875rem;line-height:1.8}
 .summary30 li::before{content:"";position:absolute;left:2px;top:13px;width:7px;height:7px;border-radius:50%;background:var(--blue)}
 
+/* ---------- mori's feelings (2026-12-23) ---------- */
+.feelings{
+  margin:30px 0 8px;background:var(--card);
+  border:1px solid var(--line);border-left:4px solid var(--blue);
+  border-radius:12px;padding:24px 28px;
+}
+.feelings h2{font-size:1.3125rem;font-weight:800;letter-spacing:.03em;line-height:1.5;padding-bottom:10px;border-bottom:2px solid var(--blue);margin-bottom:14px}
+.feelings-note{font-size:0.875rem;color:var(--muted);line-height:1.8}
+.feelings-oneliner{
+  margin:16px 0;background:var(--blue-pale);border:1px solid #cfe9f5;
+  border-radius:12px;padding:16px 20px;font-size:1.0625rem;font-weight:700;line-height:1.8;
+}
+.feelings-oneliner strong{font-size:0.8125rem;letter-spacing:.1em;color:var(--blue-dark)}
+.feelings .ess>div{grid-template-columns:11rem 1fr}
+@media (max-width:640px){.feelings .ess>div{grid-template-columns:1fr;gap:2px}.feelings{padding:20px}}
+
 /* ---------- sections ---------- */
 section{margin-top:44px}
 section h2{
@@ -459,6 +475,27 @@ body{padding-bottom:76px}
     <p class="country-meta">実際に旅した記録をもとにした、マレーシアの実用情報です。情報の時点：<strong>2026年12月確認</strong>（訪問時の実地メモがもとになっています）</p>
     <p class="cities">訪れた都市：クアラルンプール／クアラトレンガヌ／イポー／ペナン／ランカウイ／コタキナバル</p>
   </div>
+
+
+  <section class="feelings" aria-labelledby="feelings-h">
+    <h2 id="feelings-h">もりーの感触</h2>
+    <p class="feelings-note">30代日本人が訪れたら、どう感じるか。実際に旅したもりーの感触の記録です。スコアは「もりーとの相性」で、国の優劣ではありません。<br>
+    滞在歴：2025年 クアラルンプール／クアラトレンガヌ／イポー／ペナン／コタキナバル</p>
+    <blockquote class="feelings-oneliner">
+      <strong>一言で言うと</strong><br>
+      暮らすように泊まれる場所が見つかる、生活のしやすさで選ぶ国
+    </blockquote>
+    <dl class="ess">
+      <div><dt>居心地</dt><dd>★★★★☆ 宿は値段と生活のしやすさ（近くにスーパーがあるか）で選ぶと、観光地のど真ん中より暮らすように泊まれた</dd></div>
+      <div><dt>物価感覚</dt><dd>★★★★☆ 空港バス15リンギット前後（≒570円）で市内へ。水1.5Lで3〜5リンギット前後。ただ、物価は上がっている感触もあった</dd></div>
+      <div><dt>日本との一番の差</dt><dd>物を指すときは親指。お金は左手で渡したり受け取ったりしない。作法の違いが日常の所作に出る</dd></div>
+      <div><dt>行く前の偏見 → 行ってどうなった</dt><dd>マレー系の国というイメージだったけど、実際は中華系・インド系の文化も街に溶け込んでいて、多民族の国だと実感した。物価も思ったより上がっていた</dd></div>
+      <div><dt>怖かった／困った瞬間</dt><dd>空港バスの座席指定は守られないことが多く、乗ったもん勝ちに近い。荷物の積み下ろしも自分でやる前提</dd></div>
+      <div><dt>また行きたいか</dt><dd>★★★☆☆ 都市ごとに空気が違う。生活のしやすさはあるけど、また行きたい度は中くらい</dd></div>
+      <div><dt>こんな人におすすめ</dt><dd>スーパーの近くで暮らすように連泊したい人。ホーカーやママッで安く食べたい人</dd></div>
+      <div><dt>合わないかも</dt><dd>座席指定や順番がきっちり守られる前提で動きたい人。水道水はそのまま飲めない</dd></div>
+    </dl>
+  </section>
 
   <div class="summary30">
     <h2>30秒サマリー</h2>
