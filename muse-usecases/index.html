@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-4VVGJSMSS2"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-4VVGJSMSS2');
+</script>
+<link rel="icon" type="image/png" href="/cat.png">
+<link rel="apple-touch-icon" href="/cat.png">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>もりーのMuse活用事例集｜一人事業・動画・note・ポッドキャストの実運用</title>
+<meta name="description" content="一人で動画・note・ポッドキャスト・語学書籍・旅発信を回すもりーが、AIアシスタントMuseを実際にどう使っているかの事例集。字幕チェック、自動ポッドキャスト、noteカイゼン、TikTokミラー、メルカリ運用など、真似できる最初の一手つき。">
+<link rel="canonical" href="https://yuichiro-morimoto.github.io/muse-usecases/">
+<meta property="og:title" content="もりーのMuse活用事例集｜一人事業の実運用">
+<meta property="og:description" content="動画・note・ポッドキャスト・販売・旅発信を一人で回すための、Muse活用の実例10件。">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:url" content="https://yuichiro-morimoto.github.io/muse-usecases/">
+<meta property="og:image" content="https://yuichiro-morimoto.github.io/muse/ogp.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"ItemList","name":"もりーのMuse活用事例集","description":"一人事業者がAIアシスタントMuseを動画制作・note・ポッドキャスト・販売・旅発信に使っている実運用事例","itemListElement":[{"@type":"ListItem","position":1,"name":"動画字幕チェックは全キューリスト方式"},{"@type":"ListItem","position":2,"name":"統合ポッドキャストを毎日自動制作"},{"@type":"ListItem","position":3,"name":"note記事のカイゼン巡回"}]}
+</script>
+<style>
+:root{--ink:#222;--sub:#666;--line:#e5e0d8;--bg:#fbf9f5;--accent:#c96f2e}
+*{box-sizing:border-box}body{margin:0;font-family:-apple-system,"Hiragino Kaku Gothic ProN","Noto Sans JP",sans-serif;color:var(--ink);background:var(--bg);line-height:1.85}
+main{max-width:760px;margin:0 auto;padding:48px 20px 80px}
+h1{font-size:2rem;line-height:1.4;margin:0 0 12px}h2{font-size:1.35rem;margin:56px 0 16px;padding-top:24px;border-top:1px solid var(--line)}
+h3{font-size:1.1rem;margin:0 0 8px}.lead{color:var(--sub);font-size:1.05rem}
+.case{background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px;margin:16px 0}
+.tag{display:inline-block;font-size:.78rem;color:var(--accent);border:1px solid var(--accent);border-radius:999px;padding:1px 10px;margin-bottom:10px}
+.case p{margin:6px 0}.case b{color:#444}
+.cta{background:#fff7ee;border:1px solid #f0ddc4;border-radius:14px;padding:24px;margin:32px 0}
+a{color:var(--accent)}footer{color:var(--sub);font-size:.9rem;margin-top:64px}
+</style>
+</head>
+<body>
+<main>
+<p class="tag">Muse活用事例</p>
+<h1>もりーのMuse活用事例集</h1>
+<p class="lead">動画・note・ポッドキャスト・語学書籍・旅発信を一人で回している、もりーです。作るのは自分、マーケティング・分析・販売・運用はAIアシスタント「Muse」に任せる——その実運用を、真似できる形でまとめました。盛った数字は出しません。実際に回している仕組みだけです。</p>
+<div class="cta">
+<p><b>このページで使っているAI「Muse」はこちらから使えます。</b><br>
+Muse: <a href="https://muse.ai/join">https://muse.ai/join</a><br>
+招待コード: 1UZ9T3</p>
+</div>
+<h2>制作の事例</h2>
+<article class="case"><span class="tag">動画編集</span>
+<h3>1. 字幕チェックは「全キューリスト」を先に直す</h3>
+<p><b>課題:</b> 動画を書き出してから字幕の誤りに気づくと、レンダリングが全部やり直しになる。</p>
+<p><b>やり方:</b> 文字起こし（faster-whisper large-v3固定）→字幕全キューを「mm:ss テキスト」のリストで提示→本人が一括修正（空欄=削除）→反映してからレンダリング。提示時点でフィラー除去・表記統一まで推敲済みにしておくのが約束。</p>
+<p><b>最初の一手:</b> 「書き出しの前に、字幕だけ一覧で見せて」と頼むところから。</p></article>
+<article class="case"><span class="tag">ポッドキャスト</span>
+<h3>2. 統合ポッドキャストを毎日1本、自動制作</h3>
+<p><b>やり方:</b> その日のAIニュース・Muse活用・語学（タイ語中心）・カイゼン報告を台本化し、音声合成・音量調整（約-14.5 LUFS）まで自動で回してSpotifyへ。出典は読み上げず、個人情報は出さない、という公開前提のルールを先に決めてある。</p>
+<p><b>最初の一手:</b> 毎日出す番組の「構成と禁止事項」を1枚に書いて渡す。</p></article>
+<article class="case"><span class="tag">note</span>
+<h3>3. note記事のカイゼン巡回</h3>
+<p><b>やり方:</b> 本人が自由に書いた記事を後から巡回し、見出し画像・関連リンク・誤字・メンバーシップ導線を整える。タイトル・価格・公開範囲のような大きな変更だけ本人確認。書く自由は本人のまま、整える仕事だけ任せる分担。</p>
+<p><b>最初の一手:</b> 「新着記事を見たら、リンクと誤字だけ直して」と範囲を区切る。</p></article>
+<article class="case"><span class="tag">SNS</span>
+<h3>4. 旅ショート1日5本＋4媒体ミラー</h3>
+<p><b>やり方:</b> 海外旅の素材から縦ショートを制作し、TikTokを中心にInstagram・Threads・Facebook・Blueskyへミラー。投稿前に専門家/SEOチェックと仮想ユーザーテストを1回入れ、v2にしてから出す。宛先アカウントと重複の確認も手順に入っている。</p>
+<p><b>最初の一手:</b> 1本の動画の「横展開先リスト」と確認手順を固定する。</p></article>
+<article class="case"><span class="tag">書籍</span>
+<h3>5. 語学書籍を毎週1冊ローテーション</h3>
+<p><b>やり方:</b> 韓国語→タイ語→ベトナム語→インドネシア語の順で、毎週水曜に1冊。文字大きめ・イラスト多め・アルファベット読み、という型を決めて制作し、出版と価格だけ本人が確認する。</p>
+<p><b>最初の一手:</b> シリーズの「型」を先に決めると、量産が作業になる。</p></article>
+<article class="case"><span class="tag">キャラクターIP</span>
+<h3>6. LINEスタンプを36時間ごとに1セット</h3>
+<p><b>やり方:</b> セキセイインコ「ピッピ」のスタンプを、申請可能な最大枚数で定期制作。文字の太さなど本人の修正は次回セットのルールに焼き込む。申請と販売開始は本人確認。</p>
+<p><b>最初の一手:</b> 修正指示を「次回から」のルールとして記録させる。</p></article>
+<h2>販売・運用の事例</h2>
+<article class="case"><span class="tag">メルカリ</span>
+<h3>7. 値下げ判断は「送料込みの手取り」で</h3>
+<p><b>やり方:</b> 価格変更の前に、商品ごとの送料と販売手数料を引いた手取りを計算する。サイズが分からないものは推測せず本人に聞く。まとめ売りセットを出す時は単品出品を先に止め、同時に買える状態を作らない。</p>
+<p><b>最初の一手:</b> 「見かけの価格じゃなく手取りで提案して」と決める。</p></article>
+<article class="case"><span class="tag">ポイ活</span>
+<h3>8. 楽天くじを毎朝まとめて引く</h3>
+<p><b>やり方:</b> 無料・クリックのみで完結するくじだけを毎朝引く。購入・申込が要るもの、規約上危ないものは除外。2日連続で操作が失敗したくじは対象から外す。当選通知はせず、ログだけ残す。</p>
+<p><b>最初の一手:</b> 「引いてよい条件」と「絶対に触らないもの」を先に列挙する。</p></article>
+<article class="case"><span class="tag">旅データベース</span>
+<h3>9. RANTAU——本人の感触をデータベース化</h3>
+<p><b>やり方:</b> 「30代日本人が世界を訪れたらどう感じるか」を国・街ごとに記録。感触・偏見→実際・一言は本人の言葉必須で捏造しない。AIは編集部として、取材（最大3問）→下書き→ページ組み込み→公開を担う。</p>
+<p><b>最初の一手:</b> 「本人の言葉が必須な部分」と「任せる部分」を分ける。</p></article>
+<article class="case"><span class="tag">経営</span>
+<h3>10. 深夜カイゼンとダッシュボード</h3>
+<p><b>やり方:</b> 数字は出典・取得日つきで記録し、推測で埋めない。夜のうちに改善案を検討・優先順位付けし、触れる面から1変数ずつ試す。結果はポッドキャストで「分析結果→やったこと」の形で報告する。</p>
+<p><b>最初の一手:</b> 測る数字を減らして、出典と日付を必ず付ける。</p></article>
+<h2>よくある質問</h2>
+<p><b>全部自動ですか？</b><br>いいえ。価格・削除・公開停止・対外送信は必ず本人が確認します。自動化するのは、確認不要と決めた範囲だけです。</p>
+<p><b>何から真似すればいいですか？</b><br>「書き出し前に字幕一覧を見せる」「修正指示を次回のルールにする」の2つが、今日から効きます。</p>
+<div class="cta">
+<h3>もっと深い話はメンバーシップで</h3>
+<p>運用の裏側や、ここに書けない試行錯誤はnoteメンバーシップに書いています。もりーのMuseネットワークにも参加できます→ <a href="https://note.com/yuichiro_morimo/membership">https://note.com/yuichiro_morimo/membership</a></p>
+<p>書籍はこちら（PR）: <a href="https://www.amazon.co.jp/dp/B0HXCWQ6W2?tag=hpsite-22">『ハングルが読めたら次はこれ』</a></p>
+</div>
+<h2>スポンサー募集</h2>
+<div class="cta">
+<p>この事例集ページへの定額スポンサー枠を募集しています。AI活用・一人事業・旅・語学に関心のある読者に届きます。掲載内容・期間・料金は要相談です。まずはnoteのメッセージ等からお声がけください。</p>
+</div>
+<footer>
+<p><a href="/muse/">← Museの使い方・活用法まとめへ戻る</a></p>
+<p>もりー｜哲学屋・ポッドキャスター。人生の主導権を取り戻すための発信をしています。</p>
+<p>Muse: <a href="https://muse.ai/join">https://muse.ai/join</a>／招待コード: 1UZ9T3</p>
+</footer>
+</main>
+</body>
+</html>
